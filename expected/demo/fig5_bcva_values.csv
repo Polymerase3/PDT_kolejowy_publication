@@ -1,0 +1,129 @@
+panel,label,statistic,value,type,mcse
+A,Responders,eyes,43,exact,NA
+A,Non-responders,eyes,32,exact,NA
+A,"Responders, baseline",median,0.3005581669,monte_carlo,0.001055
+A,"Non-responders, baseline",median,0.3018916654,monte_carlo,0.001732
+A,"Responders, week1",median,0.2838482472,monte_carlo,6.886e-4
+A,"Non-responders, week1",median,0.3020240723,monte_carlo,8.325e-4
+A,"Responders, month1",median,0.2394519035,monte_carlo,6.805e-4
+A,"Non-responders, month1",median,0.287596723,monte_carlo,0.001052
+A,"Responders, month3",median,0.2318555981,monte_carlo,8.358e-4
+A,"Non-responders, month3",median,0.2921777352,monte_carlo,0.001168
+A,"Responders, month6",median,0.1822793853,monte_carlo,7.935e-4
+A,"Non-responders, month6",median,0.2842429307,monte_carlo,9.729e-4
+A,"Responders, baseline",lower,0.2664854406,monte_carlo,0.001686
+A,"Non-responders, baseline",lower,0.2596922203,monte_carlo,0.00167
+A,"Responders, week1",lower,0.2482752355,monte_carlo,0.001567
+A,"Non-responders, week1",lower,0.2610908417,monte_carlo,0.001197
+A,"Responders, month1",lower,0.2049801175,monte_carlo,9.504e-4
+A,"Non-responders, month1",lower,0.2445580755,monte_carlo,0.001717
+A,"Responders, month3",lower,0.1960979965,monte_carlo,8.579e-4
+A,"Non-responders, month3",lower,0.2494979462,monte_carlo,0.001453
+A,"Responders, month6",lower,0.1454290517,monte_carlo,0.001506
+A,"Non-responders, month6",lower,0.2408954502,monte_carlo,0.001402
+A,"Responders, baseline",upper,0.3356338068,monte_carlo,0.00147
+A,"Non-responders, baseline",upper,0.3454753818,monte_carlo,0.00155
+A,"Responders, week1",upper,0.3180505286,monte_carlo,0.001333
+A,"Non-responders, week1",upper,0.3440876858,monte_carlo,0.001801
+A,"Responders, month1",upper,0.2735157065,monte_carlo,0.001028
+A,"Non-responders, month1",upper,0.3307335317,monte_carlo,0.001757
+A,"Responders, month3",upper,0.2663279673,monte_carlo,0.001071
+A,"Non-responders, month3",upper,0.3358847511,monte_carlo,0.001263
+A,"Responders, month6",upper,0.2184676375,monte_carlo,0.001396
+A,"Non-responders, month6",upper,0.3296401899,monte_carlo,0.001123
+A,"Responders, baseline",lower 99%,0.2516419836,monte_carlo,0.002432
+A,"Non-responders, baseline",lower 99%,0.2451716996,monte_carlo,0.003012
+A,"Responders, week1",lower 99%,0.2379498691,monte_carlo,0.002364
+A,"Non-responders, week1",lower 99%,0.2478614547,monte_carlo,0.002799
+A,"Responders, month1",lower 99%,0.1915385436,monte_carlo,0.002096
+A,"Non-responders, month1",lower 99%,0.2326126325,monte_carlo,0.00327
+A,"Responders, month3",lower 99%,0.1857672148,monte_carlo,0.001857
+A,"Non-responders, month3",lower 99%,0.2393160309,monte_carlo,0.003304
+A,"Responders, month6",lower 99%,0.1329918609,monte_carlo,0.001516
+A,"Non-responders, month6",lower 99%,0.2261896967,monte_carlo,0.002867
+A,"Responders, baseline",upper 99%,0.3481272536,monte_carlo,0.003216
+A,"Non-responders, baseline",upper 99%,0.3555374131,monte_carlo,0.002462
+A,"Responders, week1",upper 99%,0.3276637537,monte_carlo,0.002144
+A,"Non-responders, week1",upper 99%,0.3542945624,monte_carlo,0.002038
+A,"Responders, month1",upper 99%,0.2842186194,monte_carlo,0.00171
+A,"Non-responders, month1",upper 99%,0.3413181654,monte_carlo,0.002513
+A,"Responders, month3",upper 99%,0.2776192662,monte_carlo,0.001086
+A,"Non-responders, month3",upper 99%,0.3470112803,monte_carlo,0.00161
+A,"Responders, month6",upper 99%,0.2300285002,monte_carlo,0.002445
+A,"Non-responders, month6",upper 99%,0.3405255154,monte_carlo,0.001557
+A,"non-responders minus responders, baseline",median,0.001635618351,monte_carlo,0.002072
+A,"non-responders minus responders, week1",median,0.01856015621,monte_carlo,0.001091
+A,"non-responders minus responders, month1",median,0.04859847933,monte_carlo,0.001404
+A,"non-responders minus responders, month3",median,0.06106826386,monte_carlo,0.001307
+A,"non-responders minus responders, month6",median,0.1025604943,monte_carlo,0.001366
+A,"non-responders minus responders, baseline",lower,-0.05509407402,monte_carlo,0.001738
+A,"non-responders minus responders, week1",lower,-0.0360472652,monte_carlo,0.002108
+A,"non-responders minus responders, month1",lower,-0.008143355792,monte_carlo,0.002842
+A,"non-responders minus responders, month3",lower,0.004218155425,monte_carlo,0.002065
+A,"non-responders minus responders, month6",lower,0.04293455722,monte_carlo,0.002124
+A,"non-responders minus responders, baseline",upper,0.05864685145,monte_carlo,0.003003
+A,"non-responders minus responders, week1",upper,0.07364422126,monte_carlo,0.001922
+A,"non-responders minus responders, month1",upper,0.1046181882,monte_carlo,0.002267
+A,"non-responders minus responders, month3",upper,0.1164370501,monte_carlo,0.002165
+A,"non-responders minus responders, month6",upper,0.1613101166,monte_carlo,0.002409
+B,"Responders, week1",eyes,38,exact,NA
+B,"Non-responders, week1",eyes,31,exact,NA
+B,"Responders, month1",eyes,38,exact,NA
+B,"Non-responders, month1",eyes,29,exact,NA
+B,"Responders, month3",eyes,40,exact,NA
+B,"Non-responders, month3",eyes,27,exact,NA
+B,"Responders, month6",eyes,38,exact,NA
+B,"Non-responders, month6",eyes,28,exact,NA
+B,"Responders, week1",observed %,13.15789474,exact,NA
+B,"Non-responders, week1",observed %,12.90322581,exact,NA
+B,"Responders, month1",observed %,36.84210526,exact,NA
+B,"Non-responders, month1",observed %,24.13793103,exact,NA
+B,"Responders, month3",observed %,42.5,exact,NA
+B,"Non-responders, month3",observed %,29.62962963,exact,NA
+B,"Responders, month6",observed %,65.78947368,exact,NA
+B,"Non-responders, month6",observed %,25,exact,NA
+B,"Responders, week1",median,20.21292769,monte_carlo,0.1606
+B,"Non-responders, week1",median,12.66275515,monte_carlo,0.1124
+B,"Responders, month1",median,34.34324554,monte_carlo,0.1517
+B,"Non-responders, month1",median,24.69525252,monte_carlo,0.4833
+B,"Responders, month3",median,38.93506104,monte_carlo,0.1733
+B,"Non-responders, month3",median,28.42110639,monte_carlo,0.2776
+B,"Responders, month6",median,58.52409029,monte_carlo,0.1769
+B,"Non-responders, month6",median,27.33496298,monte_carlo,0.2109
+B,"Responders, week1",lower,11.08985144,monte_carlo,0.1444
+B,"Non-responders, week1",lower,5.073322025,monte_carlo,0.1219
+B,"Responders, month1",lower,22.39028073,monte_carlo,0.2409
+B,"Non-responders, month1",lower,11.96998262,monte_carlo,0.2235
+B,"Responders, month3",lower,26.13700688,monte_carlo,0.3131
+B,"Non-responders, month3",lower,14.31545288,monte_carlo,0.3223
+B,"Responders, month6",lower,44.68055129,monte_carlo,0.3378
+B,"Non-responders, month6",lower,14.07080843,monte_carlo,0.2944
+B,"Responders, week1",upper,31.35738477,monte_carlo,0.3111
+B,"Non-responders, week1",upper,23.9991193,monte_carlo,0.357
+B,"Responders, month1",upper,48.27302431,monte_carlo,0.3708
+B,"Non-responders, month1",upper,41.31071251,monte_carlo,0.4048
+B,"Responders, month3",upper,53.28594885,monte_carlo,0.5181
+B,"Non-responders, month3",upper,45.25972613,monte_carlo,0.4587
+B,"Responders, month6",upper,71.90081245,monte_carlo,0.3328
+B,"Non-responders, month6",upper,45.00293754,monte_carlo,0.4918
+not shown,"age, per decade",median,-0.005022087667,monte_carlo,5.879e-4
+not shown,men minus women,median,-0.03761849072,monte_carlo,0.001278
+not shown,"age, per decade",lower,-0.03068004183,monte_carlo,8.601e-4
+not shown,men minus women,lower,-0.09521894169,monte_carlo,0.002449
+not shown,"age, per decade",upper,0.01793391675,monte_carlo,9.285e-4
+not shown,men minus women,upper,0.01928065253,monte_carlo,0.00277
+not shown,"most likely group, non-responders minus responders, baseline",median,-0.00736797066,monte_carlo,0.002206
+not shown,"most likely group, non-responders minus responders, week1",median,0.01478973663,monte_carlo,0.002154
+not shown,"most likely group, non-responders minus responders, month1",median,0.03925636023,monte_carlo,0.001665
+not shown,"most likely group, non-responders minus responders, month3",median,0.05404827475,monte_carlo,0.002075
+not shown,"most likely group, non-responders minus responders, month6",median,0.09844192561,monte_carlo,0.002193
+not shown,"most likely group, non-responders minus responders, baseline",lower,-0.05880128998,monte_carlo,0.002735
+not shown,"most likely group, non-responders minus responders, week1",lower,-0.03908851166,monte_carlo,0.002188
+not shown,"most likely group, non-responders minus responders, month1",lower,-0.01466317683,monte_carlo,0.002967
+not shown,"most likely group, non-responders minus responders, month3",lower,-5.260040053e-4,monte_carlo,0.004493
+not shown,"most likely group, non-responders minus responders, month6",lower,0.0430741035,monte_carlo,0.003742
+not shown,"most likely group, non-responders minus responders, baseline",upper,0.04842842126,monte_carlo,0.004764
+not shown,"most likely group, non-responders minus responders, week1",upper,0.06818829649,monte_carlo,0.002948
+not shown,"most likely group, non-responders minus responders, month1",upper,0.09285801954,monte_carlo,0.00268
+not shown,"most likely group, non-responders minus responders, month3",upper,0.1092275988,monte_carlo,0.001954
+not shown,"most likely group, non-responders minus responders, month6",upper,0.1551480563,monte_carlo,0.002554

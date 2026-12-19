@@ -1,0 +1,13 @@
+# allow-list: code and demo data only
+*
+!R/**
+!tools/**
+!fonts/**
+!data/README.md
+!data/demo/**
+!expected/demo/**
+!run_all.R
+!renv.lock
+!README.md
+!LICENSE
+!CITATION.cff

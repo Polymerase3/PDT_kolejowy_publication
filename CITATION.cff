@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the article and the archived version of this repository."
+title: "Analysis code: half-dose photodynamic therapy for central serous chorioretinopathy"
+type: software
+authors:
+  - name: "The authors of the article"
+version: 1.0.0
+license: MIT

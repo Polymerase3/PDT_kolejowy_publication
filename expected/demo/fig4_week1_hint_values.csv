@@ -1,0 +1,175 @@
+panel,label,statistic,value,type,mcse
+A,week 1 0,eyes,6,exact,NA
+A,week 1 +,eyes,23,exact,NA
+A,week 1 ++,eyes,34,exact,NA
+A,week 1 +++,eyes,8,exact,NA
+A,"week 1, 0, month1, dry",median,57.81818415,monte_carlo,1.626
+A,"week 1, 0, month1, moderate",median,23.11637596,monte_carlo,1.341
+A,"week 1, 0, month3, dry",median,62.44430526,monte_carlo,1.011
+A,"week 1, 0, month3, moderate",median,22.26550237,monte_carlo,0.8487
+A,"week 1, 0, month6, dry",median,58.36334367,monte_carlo,0.5008
+A,"week 1, 0, month6, moderate",median,25.35003863,monte_carlo,0.6042
+A,"week 1, +, month1, dry",median,40.4848176,monte_carlo,0.8366
+A,"week 1, +, month1, moderate",median,37.10723097,monte_carlo,0.6461
+A,"week 1, +, month3, dry",median,56.60701639,monte_carlo,0.4958
+A,"week 1, +, month3, moderate",median,26.7674053,monte_carlo,0.465
+A,"week 1, +, month6, dry",median,56.35136045,monte_carlo,0.5131
+A,"week 1, +, month6, moderate",median,27.4477919,monte_carlo,0.3733
+A,"week 1, ++, month1, dry",median,27.4456586,monte_carlo,0.6484
+A,"week 1, ++, month1, moderate",median,51.28610627,monte_carlo,0.4379
+A,"week 1, ++, month3, dry",median,50.89482232,monte_carlo,0.4019
+A,"week 1, ++, month3, moderate",median,30.72706069,monte_carlo,0.296
+A,"week 1, ++, month6, dry",median,53.84617863,monte_carlo,0.2961
+A,"week 1, ++, month6, moderate",median,29.54093377,monte_carlo,0.3126
+A,"week 1, +++, month1, dry",median,18.33813814,monte_carlo,1.514
+A,"week 1, +++, month1, moderate",median,63.01074484,monte_carlo,2.112
+A,"week 1, +++, month3, dry",median,46.62801628,monte_carlo,0.7826
+A,"week 1, +++, month3, moderate",median,35.28728067,monte_carlo,0.8502
+A,"week 1, +++, month6, dry",median,51.48312706,monte_carlo,0.4768
+A,"week 1, +++, month6, moderate",median,31.69382606,monte_carlo,0.536
+A,"week 1, 0, month1, dry",lower,34.60830232,monte_carlo,1.541
+A,"week 1, 0, month1, moderate",lower,6.305430867,monte_carlo,0.9731
+A,"week 1, 0, month3, dry",lower,45.19979785,monte_carlo,1.079
+A,"week 1, 0, month3, moderate",lower,8.298400649,monte_carlo,0.8294
+A,"week 1, 0, month6, dry",lower,46.22199825,monte_carlo,1.035
+A,"week 1, 0, month6, moderate",lower,13.91484918,monte_carlo,1.321
+A,"week 1, +, month1, dry",lower,26.30150775,monte_carlo,0.3973
+A,"week 1, +, month1, moderate",lower,19.6346581,monte_carlo,0.9686
+A,"week 1, +, month3, dry",lower,42.97859661,monte_carlo,0.8269
+A,"week 1, +, month3, moderate",lower,16.50264329,monte_carlo,0.7772
+A,"week 1, +, month6, dry",lower,44.37854685,monte_carlo,0.7789
+A,"week 1, +, month6, moderate",lower,17.92525251,monte_carlo,0.5807
+A,"week 1, ++, month1, dry",lower,17.0720893,monte_carlo,0.8033
+A,"week 1, ++, month1, moderate",lower,39.27778876,monte_carlo,0.5013
+A,"week 1, ++, month3, dry",lower,38.70717241,monte_carlo,1.018
+A,"week 1, ++, month3, moderate",lower,21.2191594,monte_carlo,0.8941
+A,"week 1, ++, month6, dry",lower,42.65468632,monte_carlo,0.6707
+A,"week 1, ++, month6, moderate",lower,20.55239991,monte_carlo,0.5043
+A,"week 1, +++, month1, dry",lower,4.270298501,monte_carlo,0.8151
+A,"week 1, +++, month1, moderate",lower,37.62838851,monte_carlo,0.7329
+A,"week 1, +++, month3, dry",lower,25.26643726,monte_carlo,1.382
+A,"week 1, +++, month3, moderate",lower,22.50809826,monte_carlo,0.778
+A,"week 1, +++, month6, dry",lower,36.79536219,monte_carlo,0.779
+A,"week 1, +++, month6, moderate",lower,21.98450004,monte_carlo,0.8423
+A,"week 1, 0, month1, dry",upper,84.27227154,monte_carlo,1.74
+A,"week 1, 0, month1, moderate",upper,45.36532066,monte_carlo,1.203
+A,"week 1, 0, month3, dry",upper,81.72295386,monte_carlo,1.016
+A,"week 1, 0, month3, moderate",upper,37.83800529,monte_carlo,1.699
+A,"week 1, 0, month6, dry",upper,72.6102057,monte_carlo,1.39
+A,"week 1, 0, month6, moderate",upper,37.13647026,monte_carlo,0.5018
+A,"week 1, +, month1, dry",upper,59.35941374,monte_carlo,1.694
+A,"week 1, +, month1, moderate",upper,54.97614404,monte_carlo,0.6815
+A,"week 1, +, month3, dry",upper,69.96010554,monte_carlo,1.274
+A,"week 1, +, month3, moderate",upper,40.1405311,monte_carlo,1.513
+A,"week 1, +, month6, dry",upper,68.32145635,monte_carlo,0.6593
+A,"week 1, +, month6, moderate",upper,38.04840022,monte_carlo,0.6727
+A,"week 1, ++, month1, dry",upper,41.75990749,monte_carlo,1.039
+A,"week 1, ++, month1, moderate",upper,65.2111015,monte_carlo,1.349
+A,"week 1, ++, month3, dry",upper,63.04377474,monte_carlo,0.4801
+A,"week 1, ++, month3, moderate",upper,43.15223271,monte_carlo,0.5488
+A,"week 1, ++, month6, dry",upper,64.47917394,monte_carlo,0.3318
+A,"week 1, ++, month6, moderate",upper,40.19334102,monte_carlo,0.4688
+A,"week 1, +++, month1, dry",upper,45.47009911,monte_carlo,1.802
+A,"week 1, +++, month1, moderate",upper,87.8958884,monte_carlo,0.8919
+A,"week 1, +++, month3, dry",upper,60.30358407,monte_carlo,0.662
+A,"week 1, +++, month3, moderate",upper,56.02258035,monte_carlo,0.8057
+A,"week 1, +++, month6, dry",upper,63.20592295,monte_carlo,0.8193
+A,"week 1, +++, month6, moderate",upper,43.95899342,monte_carlo,0.7719
+A,"week 1, 0, month1, dry",observed %,50,exact,NA
+A,"week 1, 0, month1, moderate",observed %,16.66666667,exact,NA
+A,"week 1, 0, month3, dry",observed %,100,exact,NA
+A,"week 1, 0, month3, moderate",observed %,0,exact,NA
+A,"week 1, 0, month6, dry",observed %,83.33333333,exact,NA
+A,"week 1, 0, month6, moderate",observed %,16.66666667,exact,NA
+A,"week 1, +, month1, dry",observed %,50,exact,NA
+A,"week 1, +, month1, moderate",observed %,25,exact,NA
+A,"week 1, +, month3, dry",observed %,63.63636364,exact,NA
+A,"week 1, +, month3, moderate",observed %,13.63636364,exact,NA
+A,"week 1, +, month6, dry",observed %,61.9047619,exact,NA
+A,"week 1, +, month6, moderate",observed %,23.80952381,exact,NA
+A,"week 1, ++, month1, dry",observed %,30,exact,NA
+A,"week 1, ++, month1, moderate",observed %,53.33333333,exact,NA
+A,"week 1, ++, month3, dry",observed %,46.875,exact,NA
+A,"week 1, ++, month3, moderate",observed %,34.375,exact,NA
+A,"week 1, ++, month6, dry",observed %,53.33333333,exact,NA
+A,"week 1, ++, month6, moderate",observed %,36.66666667,exact,NA
+A,"week 1, +++, month1, dry",observed %,0,exact,NA
+A,"week 1, +++, month1, moderate",observed %,83.33333333,exact,NA
+A,"week 1, +++, month3, dry",observed %,0,exact,NA
+A,"week 1, +++, month3, moderate",observed %,100,exact,NA
+A,"week 1, +++, month6, dry",observed %,0,exact,NA
+A,"week 1, +++, month6, moderate",observed %,66.66666667,exact,NA
+B,week 1 0,eyes,6,exact,NA
+B,week 1 +,eyes,21,exact,NA
+B,week 1 ++,eyes,30,exact,NA
+B,week 1 +++,eyes,6,exact,NA
+B,week 1 0,observed %,83.33333333,exact,NA
+B,week 1 +,observed %,61.9047619,exact,NA
+B,week 1 ++,observed %,53.33333333,exact,NA
+B,week 1 +++,observed %,0,exact,NA
+B,"week 1, 0, Week 1 → month 6 model",median,72.08480492,monte_carlo,0.7561
+B,"week 1, 0, Visit-to-visit chain",median,58.36334367,monte_carlo,0.5008
+B,"week 1, +, Week 1 → month 6 model",median,62.65690657,monte_carlo,0.3573
+B,"week 1, +, Visit-to-visit chain",median,56.35136045,monte_carlo,0.5131
+B,"week 1, ++, Week 1 → month 6 model",median,50.287001,monte_carlo,0.3494
+B,"week 1, ++, Visit-to-visit chain",median,53.84617863,monte_carlo,0.2961
+B,"week 1, +++, Week 1 → month 6 model",median,19.08942875,monte_carlo,0.349
+B,"week 1, +++, Visit-to-visit chain",median,51.48312706,monte_carlo,0.4768
+B,"week 1, 0, Week 1 → month 6 model",lower,34.71804242,monte_carlo,1.151
+B,"week 1, 0, Visit-to-visit chain",lower,46.22199825,monte_carlo,1.035
+B,"week 1, +, Week 1 → month 6 model",lower,40.45829851,monte_carlo,1.028
+B,"week 1, +, Visit-to-visit chain",lower,44.37854685,monte_carlo,0.7789
+B,"week 1, ++, Week 1 → month 6 model",lower,34.43487967,monte_carlo,0.5069
+B,"week 1, ++, Visit-to-visit chain",lower,42.65468632,monte_carlo,0.6707
+B,"week 1, +++, Week 1 → month 6 model",lower,4.478988212,monte_carlo,0.3347
+B,"week 1, +++, Visit-to-visit chain",lower,36.79536219,monte_carlo,0.779
+B,"week 1, 0, Week 1 → month 6 model",upper,93.6587103,monte_carlo,0.5233
+B,"week 1, 0, Visit-to-visit chain",upper,72.6102057,monte_carlo,1.39
+B,"week 1, +, Week 1 → month 6 model",upper,80.48289106,monte_carlo,0.6153
+B,"week 1, +, Visit-to-visit chain",upper,68.32145635,monte_carlo,0.6593
+B,"week 1, ++, Week 1 → month 6 model",upper,67.28360547,monte_carlo,0.8549
+B,"week 1, ++, Visit-to-visit chain",upper,64.47917394,monte_carlo,0.3318
+B,"week 1, +++, Week 1 → month 6 model",upper,50.65358095,monte_carlo,1.696
+B,"week 1, +++, Visit-to-visit chain",upper,63.20592295,monte_carlo,0.8193
+C,"0, Same",median,65.86405359,monte_carlo,1.467
+C,"0, Worse",median,34.13594641,monte_carlo,1.437
+C,"+, Better",median,48.70460556,monte_carlo,0.4236
+C,"+, Same",median,20.35006199,monte_carlo,0.3319
+C,"+, Worse",median,29.83516363,monte_carlo,0.5424
+C,"++, Better",median,57.10604636,monte_carlo,0.6444
+C,"++, Same",median,34.47326203,monte_carlo,0.4109
+C,"++, Worse",median,8.417597113,monte_carlo,0.1528
+C,"+++, Better",median,86.3905181,monte_carlo,1.019
+C,"+++, Same",median,13.6094819,monte_carlo,1.016
+C,"0, Same",lower,46.39549993,monte_carlo,1.045
+C,"0, Worse",lower,15.2867783,monte_carlo,1.381
+C,"+, Better",lower,35.62308777,monte_carlo,0.6998
+C,"+, Same",lower,14.35567468,monte_carlo,0.3754
+C,"+, Worse",lower,17.92266654,monte_carlo,0.9208
+C,"++, Better",lower,43.13790794,monte_carlo,0.6723
+C,"++, Same",lower,25.08469239,monte_carlo,0.6802
+C,"++, Worse",lower,3.800263944,monte_carlo,0.1577
+C,"+++, Better",lower,62.58740894,monte_carlo,1.681
+C,"+++, Same",lower,4.183526228,monte_carlo,0.5147
+C,"0, Same",upper,84.7132217,monte_carlo,1.412
+C,"0, Worse",upper,53.60450007,monte_carlo,1.064
+C,"+, Better",upper,62.76513143,monte_carlo,0.6638
+C,"+, Same",upper,27.77513619,monte_carlo,0.4029
+C,"+, Worse",upper,44.51331821,monte_carlo,0.9672
+C,"++, Better",upper,69.09780114,monte_carlo,0.4684
+C,"++, Same",upper,45.95055724,monte_carlo,1.305
+C,"++, Worse",upper,15.56570274,monte_carlo,0.3341
+C,"+++, Better",upper,95.81647377,monte_carlo,0.4775
+C,"+++, Same",upper,37.41259106,monte_carlo,1.684
+C,"0, Same",observed %,80.95238095,exact,NA
+C,"0, Worse",observed %,19.04761905,exact,NA
+C,"+, Better",observed %,53.33333333,exact,NA
+C,"+, Same",observed %,17.77777778,exact,NA
+C,"+, Worse",observed %,28.88888889,exact,NA
+C,"++, Better",observed %,48.4375,exact,NA
+C,"++, Same",observed %,40.625,exact,NA
+C,"++, Worse",observed %,10.9375,exact,NA
+C,"+++, Better",observed %,70.58823529,exact,NA
+C,"+++, Same",observed %,29.41176471,exact,NA
+not shown,interaction minus additive model,elpd difference,-4.467844721,monte_carlo,0.8537
+not shown,interaction minus additive model,SE,2.512294881,monte_carlo,0.1252

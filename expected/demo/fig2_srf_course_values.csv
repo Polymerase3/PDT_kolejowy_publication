@@ -1,0 +1,39 @@
+panel,label,statistic,value,type,mcse
+A,Baseline: Baseline: SRF present,eyes,79,exact,NA
+A,Week 1: No fluid (0),eyes,6,exact,NA
+A,Week 1: Trace fluid (+),eyes,23,exact,NA
+A,Week 1: Moderate fluid (++),eyes,34,exact,NA
+A,Week 1: Extensive fluid (+++),eyes,8,exact,NA
+A,Week 1: No data,eyes,8,exact,NA
+A,Month 1: No fluid (0),eyes,24,exact,NA
+A,Month 1: Trace fluid (+),eyes,16,exact,NA
+A,Month 1: Moderate fluid (++),eyes,22,exact,NA
+A,Month 1: Extensive fluid (+++),eyes,7,exact,NA
+A,Month 1: No data,eyes,10,exact,NA
+A,Month 3: No fluid (0),eyes,39,exact,NA
+A,Month 3: Trace fluid (+),eyes,11,exact,NA
+A,Month 3: Moderate fluid (++),eyes,17,exact,NA
+A,Month 3: Extensive fluid (+++),eyes,4,exact,NA
+A,Month 3: No data,eyes,8,exact,NA
+A,Month 6: No fluid (0),eyes,39,exact,NA
+A,Month 6: Trace fluid (+),eyes,9,exact,NA
+A,Month 6: Moderate fluid (++),eyes,18,exact,NA
+A,Month 6: Extensive fluid (+++),eyes,3,exact,NA
+A,Month 6: No data,eyes,10,exact,NA
+A,Baseline: Baseline: SRF present,% of measured eyes,100,exact,NA
+A,Week 1: No fluid (0),% of measured eyes,8.450704225,exact,NA
+A,Week 1: Trace fluid (+),% of measured eyes,32.3943662,exact,NA
+A,Week 1: Moderate fluid (++),% of measured eyes,47.88732394,exact,NA
+A,Week 1: Extensive fluid (+++),% of measured eyes,11.26760563,exact,NA
+A,Month 1: No fluid (0),% of measured eyes,34.7826087,exact,NA
+A,Month 1: Trace fluid (+),% of measured eyes,23.1884058,exact,NA
+A,Month 1: Moderate fluid (++),% of measured eyes,31.88405797,exact,NA
+A,Month 1: Extensive fluid (+++),% of measured eyes,10.14492754,exact,NA
+A,Month 3: No fluid (0),% of measured eyes,54.92957746,exact,NA
+A,Month 3: Trace fluid (+),% of measured eyes,15.49295775,exact,NA
+A,Month 3: Moderate fluid (++),% of measured eyes,23.94366197,exact,NA
+A,Month 3: Extensive fluid (+++),% of measured eyes,5.633802817,exact,NA
+A,Month 6: No fluid (0),% of measured eyes,56.52173913,exact,NA
+A,Month 6: Trace fluid (+),% of measured eyes,13.04347826,exact,NA
+A,Month 6: Moderate fluid (++),% of measured eyes,26.08695652,exact,NA
+A,Month 6: Extensive fluid (+++),% of measured eyes,4.347826087,exact,NA

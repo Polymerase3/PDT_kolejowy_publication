@@ -1,0 +1,967 @@
+panel,label,statistic,value,type,mcse
+A,"MV, responder, baseline",eyes,40,exact,NA
+A,"MV, non-responder, baseline",eyes,31,exact,NA
+A,"MV, responder, week1",eyes,34,exact,NA
+A,"MV, non-responder, week1",eyes,33,exact,NA
+A,"MV, responder, month1",eyes,38,exact,NA
+A,"MV, non-responder, month1",eyes,28,exact,NA
+A,"MV, responder, month3",eyes,39,exact,NA
+A,"MV, non-responder, month3",eyes,27,exact,NA
+A,"MV, responder, month6",eyes,35,exact,NA
+A,"MV, non-responder, month6",eyes,29,exact,NA
+A,"MT, responder, baseline",eyes,40,exact,NA
+A,"MT, non-responder, baseline",eyes,31,exact,NA
+A,"MT, responder, week1",eyes,34,exact,NA
+A,"MT, non-responder, week1",eyes,33,exact,NA
+A,"MT, responder, month1",eyes,38,exact,NA
+A,"MT, non-responder, month1",eyes,28,exact,NA
+A,"MT, responder, month3",eyes,39,exact,NA
+A,"MT, non-responder, month3",eyes,27,exact,NA
+A,"MT, responder, month6",eyes,35,exact,NA
+A,"MT, non-responder, month6",eyes,29,exact,NA
+not shown,"MV − MT, responder, baseline",eyes,40,exact,NA
+not shown,"MV − MT, non-responder, baseline",eyes,31,exact,NA
+not shown,"MV − MT, responder, week1",eyes,34,exact,NA
+not shown,"MV − MT, non-responder, week1",eyes,33,exact,NA
+not shown,"MV − MT, responder, month1",eyes,38,exact,NA
+not shown,"MV − MT, non-responder, month1",eyes,28,exact,NA
+not shown,"MV − MT, responder, month3",eyes,39,exact,NA
+not shown,"MV − MT, non-responder, month3",eyes,27,exact,NA
+not shown,"MV − MT, responder, month6",eyes,35,exact,NA
+not shown,"MV − MT, non-responder, month6",eyes,29,exact,NA
+A,"MBR, responder, baseline",eyes,40,exact,NA
+A,"MBR, non-responder, baseline",eyes,31,exact,NA
+A,"MBR, responder, week1",eyes,34,exact,NA
+A,"MBR, non-responder, week1",eyes,33,exact,NA
+A,"MBR, responder, month1",eyes,38,exact,NA
+A,"MBR, non-responder, month1",eyes,28,exact,NA
+A,"MBR, responder, month3",eyes,39,exact,NA
+A,"MBR, non-responder, month3",eyes,27,exact,NA
+A,"MBR, responder, month6",eyes,35,exact,NA
+A,"MBR, non-responder, month6",eyes,29,exact,NA
+not shown,"Fluctuation, responder, baseline",eyes,40,exact,NA
+not shown,"Fluctuation, non-responder, baseline",eyes,31,exact,NA
+not shown,"Fluctuation, responder, week1",eyes,34,exact,NA
+not shown,"Fluctuation, non-responder, week1",eyes,33,exact,NA
+not shown,"Fluctuation, responder, month1",eyes,38,exact,NA
+not shown,"Fluctuation, non-responder, month1",eyes,28,exact,NA
+not shown,"Fluctuation, responder, month3",eyes,39,exact,NA
+not shown,"Fluctuation, non-responder, month3",eyes,27,exact,NA
+not shown,"Fluctuation, responder, month6",eyes,35,exact,NA
+not shown,"Fluctuation, non-responder, month6",eyes,29,exact,NA
+not shown,"Skew, responder, baseline",eyes,40,exact,NA
+not shown,"Skew, non-responder, baseline",eyes,31,exact,NA
+not shown,"Skew, responder, week1",eyes,34,exact,NA
+not shown,"Skew, non-responder, week1",eyes,33,exact,NA
+not shown,"Skew, responder, month1",eyes,38,exact,NA
+not shown,"Skew, non-responder, month1",eyes,28,exact,NA
+not shown,"Skew, responder, month3",eyes,39,exact,NA
+not shown,"Skew, non-responder, month3",eyes,27,exact,NA
+not shown,"Skew, responder, month6",eyes,35,exact,NA
+not shown,"Skew, non-responder, month6",eyes,29,exact,NA
+not shown,"BOS, responder, baseline",eyes,40,exact,NA
+not shown,"BOS, non-responder, baseline",eyes,31,exact,NA
+not shown,"BOS, responder, week1",eyes,34,exact,NA
+not shown,"BOS, non-responder, week1",eyes,33,exact,NA
+not shown,"BOS, responder, month1",eyes,38,exact,NA
+not shown,"BOS, non-responder, month1",eyes,28,exact,NA
+not shown,"BOS, responder, month3",eyes,39,exact,NA
+not shown,"BOS, non-responder, month3",eyes,27,exact,NA
+not shown,"BOS, responder, month6",eyes,35,exact,NA
+not shown,"BOS, non-responder, month6",eyes,29,exact,NA
+not shown,"BOT, responder, baseline",eyes,40,exact,NA
+not shown,"BOT, non-responder, baseline",eyes,31,exact,NA
+not shown,"BOT, responder, week1",eyes,34,exact,NA
+not shown,"BOT, non-responder, week1",eyes,33,exact,NA
+not shown,"BOT, responder, month1",eyes,38,exact,NA
+not shown,"BOT, non-responder, month1",eyes,28,exact,NA
+not shown,"BOT, responder, month3",eyes,39,exact,NA
+not shown,"BOT, non-responder, month3",eyes,27,exact,NA
+not shown,"BOT, responder, month6",eyes,35,exact,NA
+not shown,"BOT, non-responder, month6",eyes,29,exact,NA
+not shown,"RR, responder, baseline",eyes,40,exact,NA
+not shown,"RR, non-responder, baseline",eyes,31,exact,NA
+not shown,"RR, responder, week1",eyes,34,exact,NA
+not shown,"RR, non-responder, week1",eyes,33,exact,NA
+not shown,"RR, responder, month1",eyes,38,exact,NA
+not shown,"RR, non-responder, month1",eyes,28,exact,NA
+not shown,"RR, responder, month3",eyes,39,exact,NA
+not shown,"RR, non-responder, month3",eyes,27,exact,NA
+not shown,"RR, responder, month6",eyes,35,exact,NA
+not shown,"RR, non-responder, month6",eyes,29,exact,NA
+not shown,"FR, responder, baseline",eyes,40,exact,NA
+not shown,"FR, non-responder, baseline",eyes,31,exact,NA
+not shown,"FR, responder, week1",eyes,34,exact,NA
+not shown,"FR, non-responder, week1",eyes,33,exact,NA
+not shown,"FR, responder, month1",eyes,38,exact,NA
+not shown,"FR, non-responder, month1",eyes,28,exact,NA
+not shown,"FR, responder, month3",eyes,39,exact,NA
+not shown,"FR, non-responder, month3",eyes,27,exact,NA
+not shown,"FR, responder, month6",eyes,35,exact,NA
+not shown,"FR, non-responder, month6",eyes,29,exact,NA
+not shown,"FAI, responder, baseline",eyes,40,exact,NA
+not shown,"FAI, non-responder, baseline",eyes,31,exact,NA
+not shown,"FAI, responder, week1",eyes,34,exact,NA
+not shown,"FAI, non-responder, week1",eyes,33,exact,NA
+not shown,"FAI, responder, month1",eyes,38,exact,NA
+not shown,"FAI, non-responder, month1",eyes,28,exact,NA
+not shown,"FAI, responder, month3",eyes,39,exact,NA
+not shown,"FAI, non-responder, month3",eyes,27,exact,NA
+not shown,"FAI, responder, month6",eyes,35,exact,NA
+not shown,"FAI, non-responder, month6",eyes,29,exact,NA
+not shown,"ATI, responder, baseline",eyes,40,exact,NA
+not shown,"ATI, non-responder, baseline",eyes,31,exact,NA
+not shown,"ATI, responder, week1",eyes,34,exact,NA
+not shown,"ATI, non-responder, week1",eyes,33,exact,NA
+not shown,"ATI, responder, month1",eyes,38,exact,NA
+not shown,"ATI, non-responder, month1",eyes,28,exact,NA
+not shown,"ATI, responder, month3",eyes,39,exact,NA
+not shown,"ATI, non-responder, month3",eyes,27,exact,NA
+not shown,"ATI, responder, month6",eyes,35,exact,NA
+not shown,"ATI, non-responder, month6",eyes,29,exact,NA
+not shown,"RI, responder, baseline",eyes,40,exact,NA
+not shown,"RI, non-responder, baseline",eyes,31,exact,NA
+not shown,"RI, responder, week1",eyes,34,exact,NA
+not shown,"RI, non-responder, week1",eyes,33,exact,NA
+not shown,"RI, responder, month1",eyes,38,exact,NA
+not shown,"RI, non-responder, month1",eyes,28,exact,NA
+not shown,"RI, responder, month3",eyes,39,exact,NA
+not shown,"RI, non-responder, month3",eyes,27,exact,NA
+not shown,"RI, responder, month6",eyes,35,exact,NA
+not shown,"RI, non-responder, month6",eyes,29,exact,NA
+A,"ONH MBR, responder, baseline",eyes,40,exact,NA
+A,"ONH MBR, non-responder, baseline",eyes,31,exact,NA
+A,"ONH MBR, responder, week1",eyes,34,exact,NA
+A,"ONH MBR, non-responder, week1",eyes,33,exact,NA
+A,"ONH MBR, responder, month1",eyes,38,exact,NA
+A,"ONH MBR, non-responder, month1",eyes,28,exact,NA
+A,"ONH MBR, responder, month3",eyes,39,exact,NA
+A,"ONH MBR, non-responder, month3",eyes,27,exact,NA
+A,"ONH MBR, responder, month6",eyes,35,exact,NA
+A,"ONH MBR, non-responder, month6",eyes,29,exact,NA
+not shown,"MV − MT, responder, baseline",median,11.51572727,monte_carlo,0.03544
+not shown,"MV − MT, non-responder, baseline",median,11.41140927,monte_carlo,0.04102
+not shown,"MV − MT, responder, week1",median,11.61304263,monte_carlo,0.03433
+not shown,"MV − MT, non-responder, week1",median,10.89370371,monte_carlo,0.04641
+not shown,"MV − MT, responder, month1",median,11.23377509,monte_carlo,0.0377
+not shown,"MV − MT, non-responder, month1",median,11.09630027,monte_carlo,0.03031
+not shown,"MV − MT, responder, month3",median,11.22638708,monte_carlo,0.04036
+not shown,"MV − MT, non-responder, month3",median,10.84847693,monte_carlo,0.05087
+not shown,"MV − MT, responder, month6",median,11.13580796,monte_carlo,0.03422
+not shown,"MV − MT, non-responder, month6",median,10.73802861,monte_carlo,0.04087
+not shown,"Fluctuation, responder, baseline",median,12.99890934,monte_carlo,0.02281
+not shown,"Fluctuation, non-responder, baseline",median,12.96128244,monte_carlo,0.02937
+not shown,"Fluctuation, responder, week1",median,13.10287345,monte_carlo,0.02681
+not shown,"Fluctuation, non-responder, week1",median,12.67001728,monte_carlo,0.02337
+not shown,"Fluctuation, responder, month1",median,12.80384708,monte_carlo,0.02922
+not shown,"Fluctuation, non-responder, month1",median,12.86621803,monte_carlo,0.03201
+not shown,"Fluctuation, responder, month3",median,13.04776506,monte_carlo,0.02408
+not shown,"Fluctuation, non-responder, month3",median,13.12975381,monte_carlo,0.03348
+not shown,"Fluctuation, responder, month6",median,13.03913806,monte_carlo,0.02074
+not shown,"Fluctuation, non-responder, month6",median,12.55505228,monte_carlo,0.03455
+not shown,"Skew, responder, baseline",median,11.09997154,monte_carlo,0.01522
+not shown,"Skew, non-responder, baseline",median,11.41615087,monte_carlo,0.02207
+not shown,"Skew, responder, week1",median,11.32447655,monte_carlo,0.01527
+not shown,"Skew, non-responder, week1",median,11.47528607,monte_carlo,0.02471
+not shown,"Skew, responder, month1",median,11.52558298,monte_carlo,0.01831
+not shown,"Skew, non-responder, month1",median,11.55250099,monte_carlo,0.02436
+not shown,"Skew, responder, month3",median,11.29598751,monte_carlo,0.01717
+not shown,"Skew, non-responder, month3",median,11.44005345,monte_carlo,0.02388
+not shown,"Skew, responder, month6",median,11.53719789,monte_carlo,0.01815
+not shown,"Skew, non-responder, month6",median,11.41557268,monte_carlo,0.02612
+not shown,"BOS, responder, baseline",median,76.147215310000007,monte_carlo,0.05264
+not shown,"BOS, non-responder, baseline",median,77.34327976,monte_carlo,0.05943
+not shown,"BOS, responder, week1",median,75.96838155,monte_carlo,0.05677
+not shown,"BOS, non-responder, week1",median,77.69266003,monte_carlo,0.06789
+not shown,"BOS, responder, month1",median,76.14459217,monte_carlo,0.0489
+not shown,"BOS, non-responder, month1",median,77.06983357,monte_carlo,0.09145
+not shown,"BOS, responder, month3",median,76.09938929,monte_carlo,0.04342
+not shown,"BOS, non-responder, month3",median,77.02268532,monte_carlo,0.09376
+not shown,"BOS, responder, month6",median,76.65596572,monte_carlo,0.04926
+not shown,"BOS, non-responder, month6",median,76.63815761,monte_carlo,0.06671
+not shown,"BOT, responder, baseline",median,50.86086611,monte_carlo,0.04117
+not shown,"BOT, non-responder, baseline",median,50.45395251,monte_carlo,0.03838
+not shown,"BOT, responder, week1",median,50.42228843,monte_carlo,0.04079
+not shown,"BOT, non-responder, week1",median,50.50395632,monte_carlo,0.03123
+not shown,"BOT, responder, month1",median,51.01900309,monte_carlo,0.04284
+not shown,"BOT, non-responder, month1",median,50.0982822,monte_carlo,0.04306
+not shown,"BOT, responder, month3",median,50.71465462,monte_carlo,0.05584
+not shown,"BOT, non-responder, month3",median,50.84868231,monte_carlo,0.04121
+not shown,"BOT, responder, month6",median,50.93626073,monte_carlo,0.04213
+not shown,"BOT, non-responder, month6",median,49.47867451,monte_carlo,0.0376
+not shown,"RR, responder, baseline",median,12.80997257,monte_carlo,0.005874
+not shown,"RR, non-responder, baseline",median,12.63644894,monte_carlo,0.008707
+not shown,"RR, responder, week1",median,12.72150185,monte_carlo,0.006362
+not shown,"RR, non-responder, week1",median,12.59345069,monte_carlo,0.01139
+not shown,"RR, responder, month1",median,12.6624047,monte_carlo,0.006307
+not shown,"RR, non-responder, month1",median,12.586449,monte_carlo,0.01244
+not shown,"RR, responder, month3",median,12.85027463,monte_carlo,0.00771
+not shown,"RR, non-responder, month3",median,12.65011174,monte_carlo,0.01241
+not shown,"RR, responder, month6",median,12.64901644,monte_carlo,0.00803
+not shown,"RR, non-responder, month6",median,12.48910283,monte_carlo,0.01199
+not shown,"FR, responder, baseline",median,13.16436878,monte_carlo,0.008207
+not shown,"FR, non-responder, baseline",median,13.06905805,monte_carlo,0.009614
+not shown,"FR, responder, week1",median,13.38930438,monte_carlo,0.01315
+not shown,"FR, non-responder, week1",median,13.17721905,monte_carlo,0.008943
+not shown,"FR, responder, month1",median,13.22568948,monte_carlo,0.006533
+not shown,"FR, non-responder, month1",median,13.08726481,monte_carlo,0.008109
+not shown,"FR, responder, month3",median,13.08438198,monte_carlo,0.008057
+not shown,"FR, non-responder, month3",median,12.92746148,monte_carlo,0.008752
+not shown,"FR, responder, month6",median,13.22753069,monte_carlo,0.00773
+not shown,"FR, non-responder, month6",median,12.83970383,monte_carlo,0.01162
+not shown,"FAI, responder, baseline",median,2.351093155,monte_carlo,0.01009
+not shown,"FAI, non-responder, baseline",median,2.63208154,monte_carlo,0.009387
+not shown,"FAI, responder, week1",median,2.465286821,monte_carlo,0.008579
+not shown,"FAI, non-responder, week1",median,2.515893663,monte_carlo,0.008876
+not shown,"FAI, responder, month1",median,2.428816093,monte_carlo,0.008702
+not shown,"FAI, non-responder, month1",median,2.504564591,monte_carlo,0.008783
+not shown,"FAI, responder, month3",median,2.333226743,monte_carlo,0.009258
+not shown,"FAI, non-responder, month3",median,2.685318455,monte_carlo,0.01002
+not shown,"FAI, responder, month6",median,2.444888178,monte_carlo,0.008558
+not shown,"FAI, non-responder, month6",median,2.487152671,monte_carlo,0.006663
+not shown,"ATI, responder, baseline",median,29.98196222,monte_carlo,0.03255
+not shown,"ATI, non-responder, baseline",median,30.93327372,monte_carlo,0.03097
+not shown,"ATI, responder, week1",median,29.4980812,monte_carlo,0.03958
+not shown,"ATI, non-responder, week1",median,30.09611961,monte_carlo,0.02895
+not shown,"ATI, responder, month1",median,29.5807683,monte_carlo,0.02949
+not shown,"ATI, non-responder, month1",median,30.05728298,monte_carlo,0.03577
+not shown,"ATI, responder, month3",median,30.07268842,monte_carlo,0.03281
+not shown,"ATI, non-responder, month3",median,29.54992941,monte_carlo,0.03358
+not shown,"ATI, responder, month6",median,29.7518736,monte_carlo,0.02836
+not shown,"ATI, non-responder, month6",median,30.9606271,monte_carlo,0.029760000000000002
+not shown,"RI, responder, baseline",median,0.3385273072,monte_carlo,6.412e-4
+not shown,"RI, non-responder, baseline",median,0.3413072969,monte_carlo,8.595e-4
+not shown,"RI, responder, week1",median,0.3362121819,monte_carlo,5.788e-4
+not shown,"RI, non-responder, week1",median,0.3297600683,monte_carlo,7.745e-4
+not shown,"RI, responder, month1",median,0.3400204358,monte_carlo,6.016e-4
+not shown,"RI, non-responder, month1",median,0.3374790349,monte_carlo,8.254e-4
+not shown,"RI, responder, month3",median,0.3405837274,monte_carlo,6.784e-4
+not shown,"RI, non-responder, month3",median,0.3452632633,monte_carlo,7.155e-4
+not shown,"RI, responder, month6",median,0.332322165,monte_carlo,7.15e-4
+not shown,"RI, non-responder, month6",median,0.3313355276,monte_carlo,7.374e-4
+not shown,"MV − MT, responder, baseline",lower,10.71797459,monte_carlo,0.08307
+not shown,"MV − MT, non-responder, baseline",lower,10.67347031,monte_carlo,0.05541
+not shown,"MV − MT, responder, week1",lower,10.88620841,monte_carlo,0.0393
+not shown,"MV − MT, non-responder, week1",lower,10.19360452,monte_carlo,0.04991
+not shown,"MV − MT, responder, month1",lower,10.54608069,monte_carlo,0.04095
+not shown,"MV − MT, non-responder, month1",lower,10.34504009,monte_carlo,0.02432
+not shown,"MV − MT, responder, month3",lower,10.44819514,monte_carlo,0.03296
+not shown,"MV − MT, non-responder, month3",lower,10.11581392,monte_carlo,0.05112
+not shown,"MV − MT, responder, month6",lower,10.431967,monte_carlo,0.04368
+not shown,"MV − MT, non-responder, month6",lower,10.04217929,monte_carlo,0.03504
+not shown,"Fluctuation, responder, baseline",lower,12.27950385,monte_carlo,0.039
+not shown,"Fluctuation, non-responder, baseline",lower,12.15622876,monte_carlo,0.05733
+not shown,"Fluctuation, responder, week1",lower,12.3393596,monte_carlo,0.04649
+not shown,"Fluctuation, non-responder, week1",lower,11.8414972,monte_carlo,0.03512
+not shown,"Fluctuation, responder, month1",lower,12.09143587,monte_carlo,0.04401
+not shown,"Fluctuation, non-responder, month1",lower,11.9896372,monte_carlo,0.05835
+not shown,"Fluctuation, responder, month3",lower,12.32335371,monte_carlo,0.03189
+not shown,"Fluctuation, non-responder, month3",lower,12.22653012,monte_carlo,0.04871
+not shown,"Fluctuation, responder, month6",lower,12.29696569,monte_carlo,0.04683
+not shown,"Fluctuation, non-responder, month6",lower,11.71527434,monte_carlo,0.05663
+not shown,"Skew, responder, baseline",lower,10.64695065,monte_carlo,0.02777
+not shown,"Skew, non-responder, baseline",lower,10.88405242,monte_carlo,0.01523
+not shown,"Skew, responder, week1",lower,10.82884044,monte_carlo,0.03153
+not shown,"Skew, non-responder, week1",lower,10.95527621,monte_carlo,0.02537
+not shown,"Skew, responder, month1",lower,11.0411847,monte_carlo,0.04622
+not shown,"Skew, non-responder, month1",lower,11.03597264,monte_carlo,0.0168
+not shown,"Skew, responder, month3",lower,10.80814877,monte_carlo,0.02218
+not shown,"Skew, non-responder, month3",lower,10.95222596,monte_carlo,0.0354
+not shown,"Skew, responder, month6",lower,11.05827247,monte_carlo,0.02848
+not shown,"Skew, non-responder, month6",lower,10.899934,monte_carlo,0.03859
+not shown,"BOS, responder, baseline",lower,74.75318623,monte_carlo,0.0904
+not shown,"BOS, non-responder, baseline",lower,75.84906497,monte_carlo,0.1236
+not shown,"BOS, responder, week1",lower,74.507001,monte_carlo,0.08229
+not shown,"BOS, non-responder, week1",lower,76.26521215,monte_carlo,0.1057
+not shown,"BOS, responder, month1",lower,74.79269389,monte_carlo,0.07922
+not shown,"BOS, non-responder, month1",lower,75.46711486,monte_carlo,0.0661
+not shown,"BOS, responder, month3",lower,74.78411071,monte_carlo,0.06317
+not shown,"BOS, non-responder, month3",lower,75.52845789,monte_carlo,0.1287
+not shown,"BOS, responder, month6",lower,75.32190653,monte_carlo,0.05962
+not shown,"BOS, non-responder, month6",lower,75.10599362,monte_carlo,0.07631
+not shown,"BOT, responder, baseline",lower,49.68955125,monte_carlo,0.07003
+not shown,"BOT, non-responder, baseline",lower,49.34849426,monte_carlo,0.05966
+not shown,"BOT, responder, week1",lower,49.27691853,monte_carlo,0.07922
+not shown,"BOT, non-responder, week1",lower,49.29270713,monte_carlo,0.08668
+not shown,"BOT, responder, month1",lower,49.85610744,monte_carlo,0.04456
+not shown,"BOT, non-responder, month1",lower,48.97636711,monte_carlo,0.03933
+not shown,"BOT, responder, month3",lower,49.60465471,monte_carlo,0.05772
+not shown,"BOT, non-responder, month3",lower,49.66378893,monte_carlo,0.06674
+not shown,"BOT, responder, month6",lower,49.84135697,monte_carlo,0.06132
+not shown,"BOT, non-responder, month6",lower,48.3209225,monte_carlo,0.08041
+not shown,"RR, responder, baseline",lower,12.54216963,monte_carlo,0.01291
+not shown,"RR, non-responder, baseline",lower,12.27223827,monte_carlo,0.02056
+not shown,"RR, responder, week1",lower,12.4191673,monte_carlo,0.01181
+not shown,"RR, non-responder, week1",lower,12.25652545,monte_carlo,0.0109
+not shown,"RR, responder, month1",lower,12.3602744,monte_carlo,0.01743
+not shown,"RR, non-responder, month1",lower,12.23047833,monte_carlo,0.01875
+not shown,"RR, responder, month3",lower,12.56248166,monte_carlo,0.02271
+not shown,"RR, non-responder, month3",lower,12.28169349,monte_carlo,0.008727
+not shown,"RR, responder, month6",lower,12.34054248,monte_carlo,0.01259
+not shown,"RR, non-responder, month6",lower,12.15768551,monte_carlo,0.01642
+not shown,"FR, responder, baseline",lower,12.86548437,monte_carlo,0.0187
+not shown,"FR, non-responder, baseline",lower,12.74424531,monte_carlo,0.0228
+not shown,"FR, responder, week1",lower,13.08432763,monte_carlo,0.01115
+not shown,"FR, non-responder, week1",lower,12.86004083,monte_carlo,0.01514
+not shown,"FR, responder, month1",lower,12.94816784,monte_carlo,0.01465
+not shown,"FR, non-responder, month1",lower,12.77961365,monte_carlo,0.01386
+not shown,"FR, responder, month3",lower,12.79407881,monte_carlo,0.01136
+not shown,"FR, non-responder, month3",lower,12.60128251,monte_carlo,0.01552
+not shown,"FR, responder, month6",lower,12.95610087,monte_carlo,0.008042
+not shown,"FR, non-responder, month6",lower,12.50795617,monte_carlo,0.01416
+not shown,"FAI, responder, baseline",lower,2.14068919,monte_carlo,0.01481
+not shown,"FAI, non-responder, baseline",lower,2.385192086,monte_carlo,0.02157
+not shown,"FAI, responder, week1",lower,2.216901744,monte_carlo,0.01241
+not shown,"FAI, non-responder, week1",lower,2.260370596,monte_carlo,0.0172
+not shown,"FAI, responder, month1",lower,2.215240225,monte_carlo,0.02029
+not shown,"FAI, non-responder, month1",lower,2.251076782,monte_carlo,0.01674
+not shown,"FAI, responder, month3",lower,2.112469896,monte_carlo,0.01343
+not shown,"FAI, non-responder, month3",lower,2.405884124,monte_carlo,0.02874
+not shown,"FAI, responder, month6",lower,2.208793395,monte_carlo,0.01751
+not shown,"FAI, non-responder, month6",lower,2.233744982,monte_carlo,0.01454
+not shown,"ATI, responder, baseline",lower,29.04264106,monte_carlo,0.0669
+not shown,"ATI, non-responder, baseline",lower,29.93041655,monte_carlo,0.04034
+not shown,"ATI, responder, week1",lower,28.58080296,monte_carlo,0.07415
+not shown,"ATI, non-responder, week1",lower,29.02911594,monte_carlo,0.05255
+not shown,"ATI, responder, month1",lower,28.6313593,monte_carlo,0.07827
+not shown,"ATI, non-responder, month1",lower,28.9458033,monte_carlo,0.0535
+not shown,"ATI, responder, month3",lower,29.15244007,monte_carlo,0.08558
+not shown,"ATI, non-responder, month3",lower,28.45893503,monte_carlo,0.03926
+not shown,"ATI, responder, month6",lower,28.70253763,monte_carlo,0.07957
+not shown,"ATI, non-responder, month6",lower,29.87074489,monte_carlo,0.03515
+not shown,"RI, responder, baseline",lower,0.3208400906,monte_carlo,0.001118
+not shown,"RI, non-responder, baseline",lower,0.3202561621,monte_carlo,0.002151
+not shown,"RI, responder, week1",lower,0.3182010335,monte_carlo,0.001731
+not shown,"RI, non-responder, week1",lower,0.3093733516,monte_carlo,0.001727
+not shown,"RI, responder, month1",lower,0.3224797107,monte_carlo,0.001147
+not shown,"RI, non-responder, month1",lower,0.3155098979,monte_carlo,0.001737
+not shown,"RI, responder, month3",lower,0.3241096097,monte_carlo,6.196e-4
+not shown,"RI, non-responder, month3",lower,0.324391043,monte_carlo,0.001993
+not shown,"RI, responder, month6",lower,0.3154988564,monte_carlo,0.001758
+not shown,"RI, non-responder, month6",lower,0.3090816462,monte_carlo,0.001699
+not shown,"MV − MT, responder, baseline",upper,12.2127275,monte_carlo,0.04412
+not shown,"MV − MT, non-responder, baseline",upper,12.28899152,monte_carlo,0.059520000000000003
+not shown,"MV − MT, responder, week1",upper,12.35600891,monte_carlo,0.0622
+not shown,"MV − MT, non-responder, week1",upper,11.72263198,monte_carlo,0.04402
+not shown,"MV − MT, responder, month1",upper,12.04078268,monte_carlo,0.07335
+not shown,"MV − MT, non-responder, month1",upper,11.97633612,monte_carlo,0.06449
+not shown,"MV − MT, responder, month3",upper,11.95106533,monte_carlo,0.04825
+not shown,"MV − MT, non-responder, month3",upper,11.68594845,monte_carlo,0.06256
+not shown,"MV − MT, responder, month6",upper,11.92750749,monte_carlo,0.06329
+not shown,"MV − MT, non-responder, month6",upper,11.58763568,monte_carlo,0.04381
+not shown,"Fluctuation, responder, baseline",upper,13.67773582,monte_carlo,0.05749
+not shown,"Fluctuation, non-responder, baseline",upper,13.75424313,monte_carlo,0.04477
+not shown,"Fluctuation, responder, week1",upper,13.93511772,monte_carlo,0.052
+not shown,"Fluctuation, non-responder, week1",upper,13.49214442,monte_carlo,0.03871
+not shown,"Fluctuation, responder, month1",upper,13.55308035,monte_carlo,0.03728
+not shown,"Fluctuation, non-responder, month1",upper,13.67360831,monte_carlo,0.0434
+not shown,"Fluctuation, responder, month3",upper,13.81815009,monte_carlo,0.04432
+not shown,"Fluctuation, non-responder, month3",upper,14.00480798,monte_carlo,0.05565
+not shown,"Fluctuation, responder, month6",upper,13.81908277,monte_carlo,0.04672
+not shown,"Fluctuation, non-responder, month6",upper,13.39937078,monte_carlo,0.05085
+not shown,"Skew, responder, baseline",upper,11.54175635,monte_carlo,0.02027
+not shown,"Skew, non-responder, baseline",upper,11.92259107,monte_carlo,0.04096
+not shown,"Skew, responder, week1",upper,11.7610489,monte_carlo,0.0161
+not shown,"Skew, non-responder, week1",upper,11.96487204,monte_carlo,0.02496
+not shown,"Skew, responder, month1",upper,11.96995298,monte_carlo,0.02042
+not shown,"Skew, non-responder, month1",upper,12.10600633,monte_carlo,0.01395
+not shown,"Skew, responder, month3",upper,11.73172196,monte_carlo,0.02542
+not shown,"Skew, non-responder, month3",upper,11.98178984,monte_carlo,0.01525
+not shown,"Skew, responder, month6",upper,11.96581077,monte_carlo,0.02424
+not shown,"Skew, non-responder, month6",upper,11.96871991,monte_carlo,0.04072
+not shown,"BOS, responder, baseline",upper,77.4908863,monte_carlo,0.07089
+not shown,"BOS, non-responder, baseline",upper,78.87347885,monte_carlo,0.05077
+not shown,"BOS, responder, week1",upper,77.25514297,monte_carlo,0.06248
+not shown,"BOS, non-responder, week1",upper,79.2130861,monte_carlo,0.06283
+not shown,"BOS, responder, month1",upper,77.6959336,monte_carlo,0.1073
+not shown,"BOS, non-responder, month1",upper,78.66207156,monte_carlo,0.08856
+not shown,"BOS, responder, month3",upper,77.44616607,monte_carlo,0.07886
+not shown,"BOS, non-responder, month3",upper,78.54361075,monte_carlo,0.1003
+not shown,"BOS, responder, month6",upper,78.08047538,monte_carlo,0.07927
+not shown,"BOS, non-responder, month6",upper,78.29783007,monte_carlo,0.1122
+not shown,"BOT, responder, baseline",upper,52.12104695,monte_carlo,0.1487
+not shown,"BOT, non-responder, baseline",upper,51.63270834,monte_carlo,0.0921
+not shown,"BOT, responder, week1",upper,51.5912572,monte_carlo,0.03403
+not shown,"BOT, non-responder, week1",upper,51.77635949,monte_carlo,0.1308
+not shown,"BOT, responder, month1",upper,52.1987516,monte_carlo,0.1064
+not shown,"BOT, non-responder, month1",upper,51.36454774,monte_carlo,0.09718
+not shown,"BOT, responder, month3",upper,51.80512325,monte_carlo,0.08955
+not shown,"BOT, non-responder, month3",upper,52.08933995,monte_carlo,0.07708
+not shown,"BOT, responder, month6",upper,52.13337848,monte_carlo,0.09901
+not shown,"BOT, non-responder, month6",upper,50.74035273,monte_carlo,0.07543
+not shown,"RR, responder, baseline",upper,13.10856069,monte_carlo,0.02106
+not shown,"RR, non-responder, baseline",upper,12.96430418,monte_carlo,0.02516
+not shown,"RR, responder, week1",upper,13.01863386,monte_carlo,0.01278
+not shown,"RR, non-responder, week1",upper,12.91968581,monte_carlo,0.02213
+not shown,"RR, responder, month1",upper,12.96521894,monte_carlo,0.01749
+not shown,"RR, non-responder, month1",upper,12.93315598,monte_carlo,0.02324
+not shown,"RR, responder, month3",upper,13.13672318,monte_carlo,0.01404
+not shown,"RR, non-responder, month3",upper,12.99139385,monte_carlo,0.01566
+not shown,"RR, responder, month6",upper,12.93906138,monte_carlo,0.012
+not shown,"RR, non-responder, month6",upper,12.82792011,monte_carlo,0.009074
+not shown,"FR, responder, baseline",upper,13.46153626,monte_carlo,0.01338
+not shown,"FR, non-responder, baseline",upper,13.36313009,monte_carlo,0.01457
+not shown,"FR, responder, week1",upper,13.68620007,monte_carlo,0.01915
+not shown,"FR, non-responder, week1",upper,13.4868766,monte_carlo,0.01052
+not shown,"FR, responder, month1",upper,13.507678780000001,monte_carlo,0.01519
+not shown,"FR, non-responder, month1",upper,13.40769194,monte_carlo,0.01088
+not shown,"FR, responder, month3",upper,13.37452331,monte_carlo,0.01284
+not shown,"FR, non-responder, month3",upper,13.22175828,monte_carlo,0.01802
+not shown,"FR, responder, month6",upper,13.54781133,monte_carlo,0.02079
+not shown,"FR, non-responder, month6",upper,13.17619951,monte_carlo,0.01608
+not shown,"FAI, responder, baseline",upper,2.571161162,monte_carlo,0.009685
+not shown,"FAI, non-responder, baseline",upper,2.865989078,monte_carlo,0.007391
+not shown,"FAI, responder, week1",upper,2.687978359,monte_carlo,0.0125
+not shown,"FAI, non-responder, week1",upper,2.738558614,monte_carlo,0.006068
+not shown,"FAI, responder, month1",upper,2.666704298,monte_carlo,0.01393
+not shown,"FAI, non-responder, month1",upper,2.735971498,monte_carlo,0.01597
+not shown,"FAI, responder, month3",upper,2.561582465,monte_carlo,0.01344
+not shown,"FAI, non-responder, month3",upper,2.900032124,monte_carlo,0.01316
+not shown,"FAI, responder, month6",upper,2.672543279,monte_carlo,0.01405
+not shown,"FAI, non-responder, month6",upper,2.717124311,monte_carlo,0.009337
+not shown,"ATI, responder, baseline",upper,30.87810919,monte_carlo,0.04103
+not shown,"ATI, non-responder, baseline",upper,31.89236794,monte_carlo,0.03663
+not shown,"ATI, responder, week1",upper,30.4335072,monte_carlo,0.0605
+not shown,"ATI, non-responder, week1",upper,31.07097244,monte_carlo,0.04281
+not shown,"ATI, responder, month1",upper,30.50631583,monte_carlo,0.05004
+not shown,"ATI, non-responder, month1",upper,31.08255298,monte_carlo,0.05218
+not shown,"ATI, responder, month3",upper,30.96392938,monte_carlo,0.04709
+not shown,"ATI, non-responder, month3",upper,30.63013733,monte_carlo,0.04868
+not shown,"ATI, responder, month6",upper,30.71424785,monte_carlo,0.03346
+not shown,"ATI, non-responder, month6",upper,31.96353715,monte_carlo,0.01663
+not shown,"RI, responder, baseline",upper,0.3566957776,monte_carlo,0.001343
+not shown,"RI, non-responder, baseline",upper,0.3600941043,monte_carlo,0.001149
+not shown,"RI, responder, week1",upper,0.3553053063,monte_carlo,0.001134
+not shown,"RI, non-responder, week1",upper,0.3501263819,monte_carlo,0.001098
+not shown,"RI, responder, month1",upper,0.3587624758,monte_carlo,7.086e-4
+not shown,"RI, non-responder, month1",upper,0.3574666023,monte_carlo,0.001235
+not shown,"RI, responder, month3",upper,0.3602712991,monte_carlo,0.00119
+not shown,"RI, non-responder, month3",upper,0.3658527163,monte_carlo,0.001498
+not shown,"RI, responder, month6",upper,0.3513916042,monte_carlo,6.151e-4
+not shown,"RI, non-responder, month6",upper,0.3520946951,monte_carlo,0.001371
+A,"MV, responder, baseline",median,21.87032258,monte_carlo,0.05638
+A,"MV, non-responder, baseline",median,22.40501784,monte_carlo,0.05988
+A,"MV, responder, week1",median,20.93495689,monte_carlo,0.04394
+A,"MV, non-responder, week1",median,20.72079061,monte_carlo,0.06576
+A,"MV, responder, month1",median,20.40743341,monte_carlo,0.048280000000000003
+A,"MV, non-responder, month1",median,20.59585369,monte_carlo,0.06363
+A,"MV, responder, month3",median,20.02064982,monte_carlo,0.04776
+A,"MV, non-responder, month3",median,20.50949534,monte_carlo,0.08109
+A,"MV, responder, month6",median,19.79352844,monte_carlo,0.06144
+A,"MV, non-responder, month6",median,20.17001176,monte_carlo,0.07685
+A,"MT, responder, baseline",median,10.35384204,monte_carlo,0.03059
+A,"MT, non-responder, baseline",median,11.07996025,monte_carlo,0.03456
+A,"MT, responder, week1",median,9.314988823,monte_carlo,0.02868
+A,"MT, non-responder, week1",median,9.936918683,monte_carlo,0.04539
+A,"MT, responder, month1",median,9.158287748,monte_carlo,0.02683
+A,"MT, non-responder, month1",median,9.631912054,monte_carlo,0.03904
+A,"MT, responder, month3",median,8.788491811,monte_carlo,0.02617
+A,"MT, non-responder, month3",median,9.743763468,monte_carlo,0.03759
+A,"MT, responder, month6",median,8.668334549,monte_carlo,0.02979
+A,"MT, non-responder, month6",median,9.564666647,monte_carlo,0.03727
+A,"MBR, responder, baseline",median,12.70006963,monte_carlo,0.1197
+A,"MBR, non-responder, baseline",median,12.72446208,monte_carlo,0.03866
+A,"MBR, responder, week1",median,11.47483926,monte_carlo,0.1176
+A,"MBR, non-responder, week1",median,12.13392068,monte_carlo,0.03548
+A,"MBR, responder, month1",median,11.55002798,monte_carlo,0.1072
+A,"MBR, non-responder, month1",median,11.88345578,monte_carlo,0.03722
+A,"MBR, responder, month3",median,11.30690268,monte_carlo,0.1018
+A,"MBR, non-responder, month3",median,11.53547067,monte_carlo,0.04068
+A,"MBR, responder, month6",median,11.03413428,monte_carlo,0.1188
+A,"MBR, non-responder, month6",median,11.33873361,monte_carlo,0.03704
+A,"ONH MBR, responder, baseline",median,24.35207667,monte_carlo,0.1232
+A,"ONH MBR, non-responder, baseline",median,24.01604839,monte_carlo,0.0798
+A,"ONH MBR, responder, week1",median,23.83149747,monte_carlo,0.09887
+A,"ONH MBR, non-responder, week1",median,23.78641778,monte_carlo,0.07631
+A,"ONH MBR, responder, month1",median,23.8799733,monte_carlo,0.09877
+A,"ONH MBR, non-responder, month1",median,22.96539558,monte_carlo,0.08142
+A,"ONH MBR, responder, month3",median,23.44883085,monte_carlo,0.1204
+A,"ONH MBR, non-responder, month3",median,23.6558464,monte_carlo,0.09888
+A,"ONH MBR, responder, month6",median,23.66022969,monte_carlo,0.08439
+A,"ONH MBR, non-responder, month6",median,22.99678702,monte_carlo,0.08491
+A,"MV, responder, baseline",lower,20.79407851,monte_carlo,0.05466
+A,"MV, non-responder, baseline",lower,21.1204663,monte_carlo,0.09158
+A,"MV, responder, week1",lower,19.81844327,monte_carlo,0.1069
+A,"MV, non-responder, week1",lower,19.41024696,monte_carlo,0.1124
+A,"MV, responder, month1",lower,19.29347137,monte_carlo,0.09624
+A,"MV, non-responder, month1",lower,19.36516796,monte_carlo,0.1123
+A,"MV, responder, month3",lower,18.9354713,monte_carlo,0.07883
+A,"MV, non-responder, month3",lower,19.17929901,monte_carlo,0.08946
+A,"MV, responder, month6",lower,18.67814424,monte_carlo,0.08726
+A,"MV, non-responder, month6",lower,18.87712638,monte_carlo,0.1193
+A,"MT, responder, baseline",lower,9.719071016,monte_carlo,0.03661
+A,"MT, non-responder, baseline",lower,10.2628713,monte_carlo,0.06199
+A,"MT, responder, week1",lower,8.654828087,monte_carlo,0.03757
+A,"MT, non-responder, week1",lower,9.164169575,monte_carlo,0.053
+A,"MT, responder, month1",lower,8.505191819,monte_carlo,0.04846
+A,"MT, non-responder, month1",lower,8.795670091,monte_carlo,0.04494
+A,"MT, responder, month3",lower,8.148598508,monte_carlo,0.04486
+A,"MT, non-responder, month3",lower,8.906787403,monte_carlo,0.05777
+A,"MT, responder, month6",lower,7.999138118,monte_carlo,0.02989
+A,"MT, non-responder, month6",lower,8.749883306,monte_carlo,0.06921
+A,"MBR, responder, baseline",lower,11.90799064,monte_carlo,0.03762
+A,"MBR, non-responder, baseline",lower,11.89733082,monte_carlo,0.1122
+A,"MBR, responder, week1",lower,10.69638204,monte_carlo,0.04626
+A,"MBR, non-responder, week1",lower,11.31272188,monte_carlo,0.06824
+A,"MBR, responder, month1",lower,10.78846995,monte_carlo,0.07989
+A,"MBR, non-responder, month1",lower,10.99604758,monte_carlo,0.111
+A,"MBR, responder, month3",lower,10.55485201,monte_carlo,0.04522
+A,"MBR, non-responder, month3",lower,10.66558123,monte_carlo,0.0906
+A,"MBR, responder, month6",lower,10.2450183,monte_carlo,0.07226
+A,"MBR, non-responder, month6",lower,10.4958266,monte_carlo,0.07651
+A,"ONH MBR, responder, baseline",lower,23.07771729,monte_carlo,0.08752
+A,"ONH MBR, non-responder, baseline",lower,22.49881456,monte_carlo,0.2112
+A,"ONH MBR, responder, week1",lower,22.49346224,monte_carlo,0.1172
+A,"ONH MBR, non-responder, week1",lower,22.2551068,monte_carlo,0.1957
+A,"ONH MBR, responder, month1",lower,22.54102883,monte_carlo,0.1305
+A,"ONH MBR, non-responder, month1",lower,21.55028873,monte_carlo,0.2106
+A,"ONH MBR, responder, month3",lower,22.15984651,monte_carlo,0.09509
+A,"ONH MBR, non-responder, month3",lower,22.11858193,monte_carlo,0.3574
+A,"ONH MBR, responder, month6",lower,22.42049214,monte_carlo,0.1283
+A,"ONH MBR, non-responder, month6",lower,21.57391392,monte_carlo,0.1504
+A,"MV, responder, baseline",upper,22.95433188,monte_carlo,0.09299
+A,"MV, non-responder, baseline",upper,23.74711301,monte_carlo,0.175
+A,"MV, responder, week1",upper,22.00403027,monte_carlo,0.1071
+A,"MV, non-responder, week1",upper,22.14647355,monte_carlo,0.2238
+A,"MV, responder, month1",upper,21.49207735,monte_carlo,0.0927
+A,"MV, non-responder, month1",upper,22.04680407,monte_carlo,0.2847
+A,"MV, responder, month3",upper,21.1031895,monte_carlo,0.1166
+A,"MV, non-responder, month3",upper,21.89151094,monte_carlo,0.236
+A,"MV, responder, month6",upper,20.86517372,monte_carlo,0.113
+A,"MV, non-responder, month6",upper,21.58565955,monte_carlo,0.1975
+A,"MT, responder, baseline",upper,11.03142944,monte_carlo,0.06639
+A,"MT, non-responder, baseline",upper,11.83107566,monte_carlo,0.04838
+A,"MT, responder, week1",upper,9.983920046,monte_carlo,0.04964
+A,"MT, non-responder, week1",upper,10.71585918,monte_carlo,0.03123
+A,"MT, responder, month1",upper,9.817722702,monte_carlo,0.0723
+A,"MT, non-responder, month1",upper,10.43937119,monte_carlo,0.02826
+A,"MT, responder, month3",upper,9.407395634,monte_carlo,0.05194
+A,"MT, non-responder, month3",upper,10.52124353,monte_carlo,0.04339
+A,"MT, responder, month6",upper,9.363316956,monte_carlo,0.04958
+A,"MT, non-responder, month6",upper,10.35358877,monte_carlo,0.03838
+A,"MBR, responder, baseline",upper,13.64713589,monte_carlo,0.1702
+A,"MBR, non-responder, baseline",upper,13.4869917,monte_carlo,0.07305
+A,"MBR, responder, week1",upper,12.45529336,monte_carlo,0.08421
+A,"MBR, non-responder, week1",upper,12.92172508,monte_carlo,0.04054
+A,"MBR, responder, month1",upper,12.47411551,monte_carlo,0.1034
+A,"MBR, non-responder, month1",upper,12.70746572,monte_carlo,0.07202
+A,"MBR, responder, month3",upper,12.26182728,monte_carlo,0.1187
+A,"MBR, non-responder, month3",upper,12.3272694,monte_carlo,0.04519
+A,"MBR, responder, month6",upper,11.93348215,monte_carlo,0.07582
+A,"MBR, non-responder, month6",upper,12.13565371,monte_carlo,0.06699
+A,"ONH MBR, responder, baseline",upper,25.54599464,monte_carlo,0.1579
+A,"ONH MBR, non-responder, baseline",upper,25.45388246,monte_carlo,0.09096
+A,"ONH MBR, responder, week1",upper,25.06056483,monte_carlo,0.08262
+A,"ONH MBR, non-responder, week1",upper,25.19080573,monte_carlo,0.1749
+A,"ONH MBR, responder, month1",upper,25.14410015,monte_carlo,0.07223
+A,"ONH MBR, non-responder, month1",upper,24.40771188,monte_carlo,0.1342
+A,"ONH MBR, responder, month3",upper,24.60188931,monte_carlo,0.06023
+A,"ONH MBR, non-responder, month3",upper,25.10182037,monte_carlo,0.1035
+A,"ONH MBR, responder, month6",upper,24.8330895,monte_carlo,0.08056
+A,"ONH MBR, non-responder, month6",upper,24.5127728,monte_carlo,0.1285
+B,MV,visits,334,exact,NA
+B,MT,visits,334,exact,NA
+B,MV − MT,visits,334,exact,NA
+B,MBR,visits,334,exact,NA
+B,Fluctuation,visits,334,exact,NA
+B,Skew,visits,334,exact,NA
+B,BOS,visits,334,exact,NA
+B,BOT,visits,334,exact,NA
+B,RR,visits,334,exact,NA
+B,FR,visits,334,exact,NA
+B,FAI,visits,334,exact,NA
+B,ATI,visits,334,exact,NA
+B,RI,visits,334,exact,NA
+B,ONH MBR,visits,334,exact,NA
+B,"MV change to month6, responders minus non-responders",median,0.03905126544,monte_carlo,0.006054
+B,"MT change to month6, responders minus non-responders",median,-0.07710675449,monte_carlo,0.007671
+B,"MV − MT change to month6, responders minus non-responders",median,0.1352163441,monte_carlo,0.006525
+B,"MBR change to month6, responders minus non-responders",median,-0.09115086109,monte_carlo,0.006483
+B,"Fluctuation change to month6, responders minus non-responders",median,0.1961630247,monte_carlo,0.008998
+B,"Skew change to month6, responders minus non-responders",median,0.2674859912,monte_carlo,0.006255
+B,"BOS change to month6, responders minus non-responders",median,0.2757278173,monte_carlo,0.007275
+B,"BOT change to month6, responders minus non-responders",median,0.3169891526,monte_carlo,0.009375
+B,"RR change to month6, responders minus non-responders",median,-0.01998610853,monte_carlo,0.009275
+B,"FR change to month6, responders minus non-responders",median,0.3298520773,monte_carlo,0.01077
+B,"FAI change to month6, responders minus non-responders",median,0.3257534758,monte_carlo,0.0088940000000000009
+B,"ATI change to month6, responders minus non-responders",median,-0.09200833256,monte_carlo,0.01035
+B,"RI change to month6, responders minus non-responders",median,0.07287892247,monte_carlo,0.009185
+B,"ONH MBR change to month6, responders minus non-responders",median,0.07698221796,monte_carlo,0.006983
+B,"MV change to month6, responders minus non-responders",lower,-0.2420836084,monte_carlo,0.01051
+B,"MT change to month6, responders minus non-responders",lower,-0.3461543236,monte_carlo,0.01226
+B,"MV − MT change to month6, responders minus non-responders",lower,-0.2045347637,monte_carlo,0.021329999999999998
+B,"MBR change to month6, responders minus non-responders",lower,-0.3260711822,monte_carlo,0.006199
+B,"Fluctuation change to month6, responders minus non-responders",lower,-0.2425162587,monte_carlo,0.02068
+B,"Skew change to month6, responders minus non-responders",lower,-0.03033988147,monte_carlo,0.0152
+B,"BOS change to month6, responders minus non-responders",lower,-0.04567226435,monte_carlo,0.0131
+B,"BOT change to month6, responders minus non-responders",lower,-0.04620931505,monte_carlo,0.01623
+B,"RR change to month6, responders minus non-responders",lower,-0.4255736931,monte_carlo,0.01839
+B,"FR change to month6, responders minus non-responders",lower,-0.09396808422,monte_carlo,0.03114
+B,"FAI change to month6, responders minus non-responders",lower,-0.0509072094,monte_carlo,0.02766
+B,"ATI change to month6, responders minus non-responders",lower,-0.4691991585,monte_carlo,0.01146
+B,"RI change to month6, responders minus non-responders",lower,-0.2934556954,monte_carlo,0.01156
+B,"ONH MBR change to month6, responders minus non-responders",lower,-0.1591010053,monte_carlo,0.01586
+B,"MV change to month6, responders minus non-responders",upper,0.322647313,monte_carlo,0.01697
+B,"MT change to month6, responders minus non-responders",upper,0.1786626541,monte_carlo,0.005949
+B,"MV − MT change to month6, responders minus non-responders",upper,0.4521938653,monte_carlo,0.01214
+B,"MBR change to month6, responders minus non-responders",upper,0.1145561405,monte_carlo,0.008252
+B,"Fluctuation change to month6, responders minus non-responders",upper,0.5939680664,monte_carlo,0.02002
+B,"Skew change to month6, responders minus non-responders",upper,0.6004094707,monte_carlo,0.0104
+B,"BOS change to month6, responders minus non-responders",upper,0.6020859754,monte_carlo,0.0198
+B,"BOT change to month6, responders minus non-responders",upper,0.6980811946,monte_carlo,0.006922
+B,"RR change to month6, responders minus non-responders",upper,0.4225083137,monte_carlo,0.01933
+B,"FR change to month6, responders minus non-responders",upper,0.79115432510000006,monte_carlo,0.01956
+B,"FAI change to month6, responders minus non-responders",upper,0.6881138666,monte_carlo,0.01454
+B,"ATI change to month6, responders minus non-responders",upper,0.3057422999,monte_carlo,0.02205
+B,"RI change to month6, responders minus non-responders",upper,0.4229601065,monte_carlo,0.01953
+B,"ONH MBR change to month6, responders minus non-responders",upper,0.3296546169,monte_carlo,0.02027
+not shown,"MV change to week1, responders minus non-responders",median,0.2059547883,monte_carlo,0.006562
+not shown,"MV change to month1, responders minus non-responders",median,0.08408004072,monte_carlo,0.007283
+not shown,"MV change to month3, responders minus non-responders",median,0.01258407453,monte_carlo,0.005896
+not shown,"MT change to week1, responders minus non-responders",median,0.03582586257,monte_carlo,0.005292
+not shown,"MT change to month1, responders minus non-responders",median,0.108335312,monte_carlo,0.005216
+not shown,"MT change to month3, responders minus non-responders",median,-0.1000726521,monte_carlo,0.008803
+not shown,"MV − MT change to week1, responders minus non-responders",median,0.2658721163,monte_carlo,0.00663
+not shown,"MV − MT change to month1, responders minus non-responders",median,0.01632428831,monte_carlo,0.007619
+not shown,"MV − MT change to month3, responders minus non-responders",median,0.118476906,monte_carlo,0.008633
+not shown,"MBR change to week1, responders minus non-responders",median,-0.2216644459,monte_carlo,0.006945
+not shown,"MBR change to month1, responders minus non-responders",median,-0.1052460917,monte_carlo,0.005666
+not shown,"MBR change to month3, responders minus non-responders",median,-0.06198293625,monte_carlo,0.007565
+not shown,"Fluctuation change to week1, responders minus non-responders",median,0.1723800103,monte_carlo,0.01071
+not shown,"Fluctuation change to month1, responders minus non-responders",median,-0.03222032155,monte_carlo,0.01048
+not shown,"Fluctuation change to month3, responders minus non-responders",median,-0.03475391234,monte_carlo,0.009484
+not shown,"Skew change to week1, responders minus non-responders",median,0.1132200148,monte_carlo,0.004417
+not shown,"Skew change to month1, responders minus non-responders",median,0.1804088667,monte_carlo,0.007708
+not shown,"Skew change to month3, responders minus non-responders",median,0.1096115823,monte_carlo,0.007739
+not shown,"BOS change to week1, responders minus non-responders",median,-0.1187234902,monte_carlo,0.005206
+not shown,"BOS change to month1, responders minus non-responders",median,0.07577890563,monte_carlo,0.007389
+not shown,"BOS change to month3, responders minus non-responders",median,0.0718016879,monte_carlo,0.006964
+not shown,"BOT change to week1, responders minus non-responders",median,-0.1376566897,monte_carlo,0.01007
+not shown,"BOT change to month1, responders minus non-responders",median,0.1520198622,monte_carlo,0.01012
+not shown,"BOT change to month3, responders minus non-responders",median,-0.1531723462,monte_carlo,0.0101
+not shown,"RR change to week1, responders minus non-responders",median,-0.05912098409,monte_carlo,0.01105
+not shown,"RR change to month1, responders minus non-responders",median,-0.0976127438,monte_carlo,0.00964
+not shown,"RR change to month3, responders minus non-responders",median,0.01171264687,monte_carlo,0.008644
+not shown,"FR change to week1, responders minus non-responders",median,0.1282112246,monte_carlo,0.008647
+not shown,"FR change to month1, responders minus non-responders",median,0.02678940856,monte_carlo,0.009949
+not shown,"FR change to month3, responders minus non-responders",median,0.07417996856,monte_carlo,0.00759
+not shown,"FAI change to week1, responders minus non-responders",median,0.3069276925,monte_carlo,0.007756
+not shown,"FAI change to month1, responders minus non-responders",median,0.2913854406,monte_carlo,0.006378
+not shown,"FAI change to month3, responders minus non-responders",median,-0.0983985633,monte_carlo,0.007545
+not shown,"ATI change to week1, responders minus non-responders",median,0.1191322309,monte_carlo,0.01013
+not shown,"ATI change to month1, responders minus non-responders",median,0.1485634781,monte_carlo,0.009708
+not shown,"ATI change to month3, responders minus non-responders",median,0.4801967879,monte_carlo,0.009215
+not shown,"RI change to week1, responders minus non-responders",median,0.1616940656,monte_carlo,0.007978
+not shown,"RI change to month1, responders minus non-responders",median,0.09160934723,monte_carlo,0.00799
+not shown,"RI change to month3, responders minus non-responders",median,-0.02060058177,monte_carlo,0.008272
+not shown,"ONH MBR change to week1, responders minus non-responders",median,-0.06233918424,monte_carlo,0.00526
+not shown,"ONH MBR change to month1, responders minus non-responders",median,0.1387633421,monte_carlo,0.006252
+not shown,"ONH MBR change to month3, responders minus non-responders",median,-0.1232975893,monte_carlo,0.00464
+not shown,"MV change to week1, responders minus non-responders",lower,-0.04325075863,monte_carlo,0.01061
+not shown,"MV change to month1, responders minus non-responders",lower,-0.1919155512,monte_carlo,0.009784
+not shown,"MV change to month3, responders minus non-responders",lower,-0.2665382418,monte_carlo,0.01885
+not shown,"MT change to week1, responders minus non-responders",lower,-0.2097974386,monte_carlo,0.01014
+not shown,"MT change to month1, responders minus non-responders",lower,-0.1541944533,monte_carlo,0.01473
+not shown,"MT change to month3, responders minus non-responders",lower,-0.3657894198,monte_carlo,0.01426
+not shown,"MV − MT change to week1, responders minus non-responders",lower,-0.04716545249,monte_carlo,0.01589
+not shown,"MV − MT change to month1, responders minus non-responders",lower,-0.2969781635,monte_carlo,0.009536
+not shown,"MV − MT change to month3, responders minus non-responders",lower,-0.2008564849,monte_carlo,0.009728
+not shown,"MBR change to week1, responders minus non-responders",lower,-0.4334661633,monte_carlo,0.008428
+not shown,"MBR change to month1, responders minus non-responders",lower,-0.3311942499,monte_carlo,0.01002
+not shown,"MBR change to month3, responders minus non-responders",lower,-0.275219742,monte_carlo,0.009576
+not shown,"Fluctuation change to week1, responders minus non-responders",lower,-0.1984762176,monte_carlo,0.0189
+not shown,"Fluctuation change to month1, responders minus non-responders",lower,-0.4728612072,monte_carlo,0.02755
+not shown,"Fluctuation change to month3, responders minus non-responders",lower,-0.481008048,monte_carlo,0.02117
+not shown,"Skew change to week1, responders minus non-responders",lower,-0.2021790685,monte_carlo,0.01274
+not shown,"Skew change to month1, responders minus non-responders",lower,-0.1363864129,monte_carlo,0.02049
+not shown,"Skew change to month3, responders minus non-responders",lower,-0.2258023818,monte_carlo,0.009477
+not shown,"BOS change to week1, responders minus non-responders",lower,-0.4161096874,monte_carlo,0.007651
+not shown,"BOS change to month1, responders minus non-responders",lower,-0.2376891865,monte_carlo,0.01318
+not shown,"BOS change to month3, responders minus non-responders",lower,-0.2721526478,monte_carlo,0.02225
+not shown,"BOT change to week1, responders minus non-responders",lower,-0.5173311146,monte_carlo,0.01874
+not shown,"BOT change to month1, responders minus non-responders",lower,-0.2234242988,monte_carlo,0.01462
+not shown,"BOT change to month3, responders minus non-responders",lower,-0.5427273648,monte_carlo,0.02738
+not shown,"RR change to week1, responders minus non-responders",lower,-0.4215215479,monte_carlo,0.01499
+not shown,"RR change to month1, responders minus non-responders",lower,-0.5137046702,monte_carlo,0.014
+not shown,"RR change to month3, responders minus non-responders",lower,-0.3674414915,monte_carlo,0.01615
+not shown,"FR change to week1, responders minus non-responders",lower,-0.2870873997,monte_carlo,0.01526
+not shown,"FR change to month1, responders minus non-responders",lower,-0.3891585453,monte_carlo,0.01127
+not shown,"FR change to month3, responders minus non-responders",lower,-0.3742702036,monte_carlo,0.0231
+not shown,"FAI change to week1, responders minus non-responders",lower,-0.04613205888,monte_carlo,0.01186
+not shown,"FAI change to month1, responders minus non-responders",lower,-0.0817660411,monte_carlo,0.01298
+not shown,"FAI change to month3, responders minus non-responders",lower,-0.4404701682,monte_carlo,0.0193
+not shown,"ATI change to week1, responders minus non-responders",lower,-0.2686357714,monte_carlo,0.01162
+not shown,"ATI change to month1, responders minus non-responders",lower,-0.2507358674,monte_carlo,0.01506
+not shown,"ATI change to month3, responders minus non-responders",lower,0.06681457477,monte_carlo,0.02366
+not shown,"RI change to week1, responders minus non-responders",lower,-0.2028062649,monte_carlo,0.009432
+not shown,"RI change to month1, responders minus non-responders",lower,-0.2572243786,monte_carlo,0.01428
+not shown,"RI change to month3, responders minus non-responders",lower,-0.3433049856,monte_carlo,0.01093
+not shown,"ONH MBR change to week1, responders minus non-responders",lower,-0.2800304133,monte_carlo,0.01142
+not shown,"ONH MBR change to month1, responders minus non-responders",lower,-0.1061798857,monte_carlo,0.01281
+not shown,"ONH MBR change to month3, responders minus non-responders",lower,-0.3633081412,monte_carlo,0.01405
+not shown,"MV change to week1, responders minus non-responders",upper,0.4669461447,monte_carlo,0.01479
+not shown,"MV change to month1, responders minus non-responders",upper,0.354176107,monte_carlo,0.01223
+not shown,"MV change to month3, responders minus non-responders",upper,0.275110183,monte_carlo,0.01042
+not shown,"MT change to week1, responders minus non-responders",upper,0.2905129229,monte_carlo,0.01323
+not shown,"MT change to month1, responders minus non-responders",upper,0.3557370093,monte_carlo,0.009019
+not shown,"MT change to month3, responders minus non-responders",upper,0.158777014,monte_carlo,0.01513
+not shown,"MV − MT change to week1, responders minus non-responders",upper,0.5698744836,monte_carlo,0.01281
+not shown,"MV − MT change to month1, responders minus non-responders",upper,0.3404049609,monte_carlo,0.01445
+not shown,"MV − MT change to month3, responders minus non-responders",upper,0.4309667526,monte_carlo,0.01686
+not shown,"MBR change to week1, responders minus non-responders",upper,0.006154801584,monte_carlo,0.01671
+not shown,"MBR change to month1, responders minus non-responders",upper,0.1189708366,monte_carlo,0.01273
+not shown,"MBR change to month3, responders minus non-responders",upper,0.1457764976,monte_carlo,0.006665
+not shown,"Fluctuation change to week1, responders minus non-responders",upper,0.6186719252,monte_carlo,0.02516
+not shown,"Fluctuation change to month1, responders minus non-responders",upper,0.368168418,monte_carlo,0.01479
+not shown,"Fluctuation change to month3, responders minus non-responders",upper,0.3854826961,monte_carlo,0.01577
+not shown,"Skew change to week1, responders minus non-responders",upper,0.4355077515,monte_carlo,0.01431
+not shown,"Skew change to month1, responders minus non-responders",upper,0.4883572634,monte_carlo,0.01004
+not shown,"Skew change to month3, responders minus non-responders",upper,0.4252341437,monte_carlo,0.02082
+not shown,"BOS change to week1, responders minus non-responders",upper,0.1850778303,monte_carlo,0.007939
+not shown,"BOS change to month1, responders minus non-responders",upper,0.3841220421,monte_carlo,0.014880000000000001
+not shown,"BOS change to month3, responders minus non-responders",upper,0.3780808503,monte_carlo,0.01337
+not shown,"BOT change to week1, responders minus non-responders",upper,0.2156704118,monte_carlo,0.01663
+not shown,"BOT change to month1, responders minus non-responders",upper,0.5077221525,monte_carlo,0.009748
+not shown,"BOT change to month3, responders minus non-responders",upper,0.2067928164,monte_carlo,0.01788
+not shown,"RR change to week1, responders minus non-responders",upper,0.3526478478,monte_carlo,0.02964
+not shown,"RR change to month1, responders minus non-responders",upper,0.3396009197,monte_carlo,0.02528
+not shown,"RR change to month3, responders minus non-responders",upper,0.4643035713,monte_carlo,0.01264
+not shown,"FR change to week1, responders minus non-responders",upper,0.5797564203,monte_carlo,0.01517
+not shown,"FR change to month1, responders minus non-responders",upper,0.4778757485,monte_carlo,0.01695
+not shown,"FR change to month3, responders minus non-responders",upper,0.4935924578,monte_carlo,0.01268
+not shown,"FAI change to week1, responders minus non-responders",upper,0.6871357624,monte_carlo,0.02352
+not shown,"FAI change to month1, responders minus non-responders",upper,0.65163667,monte_carlo,0.01539
+not shown,"FAI change to month3, responders minus non-responders",upper,0.2907231224,monte_carlo,0.01191
+not shown,"ATI change to week1, responders minus non-responders",upper,0.5131153633,monte_carlo,0.0176
+not shown,"ATI change to month1, responders minus non-responders",upper,0.5740787919,monte_carlo,0.01439
+not shown,"ATI change to month3, responders minus non-responders",upper,0.8628922317,monte_carlo,0.02411
+not shown,"RI change to week1, responders minus non-responders",upper,0.5226439077,monte_carlo,0.02504
+not shown,"RI change to month1, responders minus non-responders",upper,0.4351386825,monte_carlo,0.008254
+not shown,"RI change to month3, responders minus non-responders",upper,0.3269272491,monte_carlo,0.01322
+not shown,"ONH MBR change to week1, responders minus non-responders",upper,0.1850689621,monte_carlo,0.01138
+not shown,"ONH MBR change to month1, responders minus non-responders",upper,0.3732555123,monte_carlo,0.009365
+not shown,"ONH MBR change to month3, responders minus non-responders",upper,0.125931091,monte_carlo,0.008671
+not shown,"MV change to month6, eyes with a certain group",median,0.1067789162,monte_carlo,0.007312
+not shown,"MT change to month6, eyes with a certain group",median,0.01026004457,monte_carlo,0.009379
+not shown,"MV − MT change to month6, eyes with a certain group",median,0.1383320642,monte_carlo,0.009932
+not shown,"MBR change to month6, eyes with a certain group",median,-0.09710923108,monte_carlo,0.008108
+not shown,"Fluctuation change to month6, eyes with a certain group",median,0.2142564504,monte_carlo,0.01032
+not shown,"Skew change to month6, eyes with a certain group",median,0.2841493253,monte_carlo,0.008639
+not shown,"BOS change to month6, eyes with a certain group",median,0.3453633196,monte_carlo,0.007393
+not shown,"BOT change to month6, eyes with a certain group",median,0.3506527608,monte_carlo,0.007842
+not shown,"RR change to month6, eyes with a certain group",median,-0.1051238782,monte_carlo,0.007281
+not shown,"FR change to month6, eyes with a certain group",median,0.2933272901,monte_carlo,0.008645
+not shown,"FAI change to month6, eyes with a certain group",median,0.289937544,monte_carlo,0.01126
+not shown,"ATI change to month6, eyes with a certain group",median,-0.05406208336,monte_carlo,0.01163
+not shown,"RI change to month6, eyes with a certain group",median,0.02232635907,monte_carlo,0.009976
+not shown,"ONH MBR change to month6, eyes with a certain group",median,0.01612782643,monte_carlo,0.007582
+not shown,"MV change to month6, eyes with a certain group",lower,-0.1865244389,monte_carlo,0.0208
+not shown,"MT change to month6, eyes with a certain group",lower,-0.2586265849,monte_carlo,0.01749
+not shown,"MV − MT change to month6, eyes with a certain group",lower,-0.2205330997,monte_carlo,0.02277
+not shown,"MBR change to month6, eyes with a certain group",lower,-0.3548141999,monte_carlo,0.01274
+not shown,"Fluctuation change to month6, eyes with a certain group",lower,-0.2491972221,monte_carlo,0.0188
+not shown,"Skew change to month6, eyes with a certain group",lower,-0.05082804502,monte_carlo,0.0135
+not shown,"BOS change to month6, eyes with a certain group",lower,0.009177698263,monte_carlo,0.02371
+not shown,"BOT change to month6, eyes with a certain group",lower,-0.08543066288,monte_carlo,0.02697
+not shown,"RR change to month6, eyes with a certain group",lower,-0.521990126,monte_carlo,0.01692
+not shown,"FR change to month6, eyes with a certain group",lower,-0.21406029,monte_carlo,0.02756
+not shown,"FAI change to month6, eyes with a certain group",lower,-0.07689994524,monte_carlo,0.01442
+not shown,"ATI change to month6, eyes with a certain group",lower,-0.4415299179,monte_carlo,0.02372
+not shown,"RI change to month6, eyes with a certain group",lower,-0.3572288535,monte_carlo,0.01837
+not shown,"ONH MBR change to month6, eyes with a certain group",lower,-0.2509810839,monte_carlo,0.01973
+not shown,"MV change to month6, eyes with a certain group",upper,0.3800093146,monte_carlo,0.01151
+not shown,"MT change to month6, eyes with a certain group",upper,0.2771658081,monte_carlo,0.01628
+not shown,"MV − MT change to month6, eyes with a certain group",upper,0.5213874159,monte_carlo,0.02091
+not shown,"MBR change to month6, eyes with a certain group",upper,0.1327013792,monte_carlo,0.008503
+not shown,"Fluctuation change to month6, eyes with a certain group",upper,0.6613911111,monte_carlo,0.02784
+not shown,"Skew change to month6, eyes with a certain group",upper,0.626120925,monte_carlo,0.01191
+not shown,"BOS change to month6, eyes with a certain group",upper,0.7070503219,monte_carlo,0.02077
+not shown,"BOT change to month6, eyes with a certain group",upper,0.7706246133,monte_carlo,0.01814
+not shown,"RR change to month6, eyes with a certain group",upper,0.3570746721,monte_carlo,0.01193
+not shown,"FR change to month6, eyes with a certain group",upper,0.7619566657,monte_carlo,0.02641
+not shown,"FAI change to month6, eyes with a certain group",upper,0.6464118428,monte_carlo,0.01632
+not shown,"ATI change to month6, eyes with a certain group",upper,0.349939043,monte_carlo,0.01172
+not shown,"RI change to month6, eyes with a certain group",upper,0.4003470653,monte_carlo,0.02941
+not shown,"ONH MBR change to month6, eyes with a certain group",upper,0.2923405473,monte_carlo,0.01112
+C,MV,follow-up visits,255,exact,NA
+C,MT,follow-up visits,255,exact,NA
+C,MV − MT,follow-up visits,255,exact,NA
+C,MBR,follow-up visits,255,exact,NA
+C,Fluctuation,follow-up visits,255,exact,NA
+C,Skew,follow-up visits,255,exact,NA
+C,BOS,follow-up visits,255,exact,NA
+C,BOT,follow-up visits,255,exact,NA
+C,RR,follow-up visits,255,exact,NA
+C,FR,follow-up visits,255,exact,NA
+C,FAI,follow-up visits,255,exact,NA
+C,ATI,follow-up visits,255,exact,NA
+C,RI,follow-up visits,255,exact,NA
+C,ONH MBR,follow-up visits,255,exact,NA
+C,MV per SRF grade step within the eye,median,-0.01625373274,monte_carlo,0.002319
+C,MT per SRF grade step within the eye,median,-0.06095508272,monte_carlo,0.00144
+C,MV − MT per SRF grade step within the eye,median,0.02691487183,monte_carlo,0.001673
+C,MBR per SRF grade step within the eye,median,0.0742176814,monte_carlo,0.001984
+C,Fluctuation per SRF grade step within the eye,median,0.05122537378,monte_carlo,0.002408
+C,Skew per SRF grade step within the eye,median,-0.07541933857,monte_carlo,0.002528
+C,BOS per SRF grade step within the eye,median,-0.08458067167,monte_carlo,0.002902
+C,BOT per SRF grade step within the eye,median,-0.09509639978,monte_carlo,0.00274
+C,RR per SRF grade step within the eye,median,0.02860149897,monte_carlo,0.004265
+C,FR per SRF grade step within the eye,median,-0.09885117327,monte_carlo,0.004437
+C,FAI per SRF grade step within the eye,median,0.1041779678,monte_carlo,0.002704
+C,ATI per SRF grade step within the eye,median,-0.0474445485,monte_carlo,0.002583
+C,RI per SRF grade step within the eye,median,-0.02168982208,monte_carlo,0.003068
+C,ONH MBR per SRF grade step within the eye,median,-0.001469314926,monte_carlo,0.001327
+C,MV per SRF grade step within the eye,lower,-0.1021514923,monte_carlo,0.002095
+C,MT per SRF grade step within the eye,lower,-0.1448814764,monte_carlo,0.007635
+C,MV − MT per SRF grade step within the eye,lower,-0.07191407829,monte_carlo,0.004212
+C,MBR per SRF grade step within the eye,lower,0.008833660995,monte_carlo,0.00244
+C,Fluctuation per SRF grade step within the eye,lower,-0.08689999345,monte_carlo,0.003826
+C,Skew per SRF grade step within the eye,lower,-0.2006193745,monte_carlo,0.004686
+C,BOS per SRF grade step within the eye,lower,-0.1932560245,monte_carlo,0.005523
+C,BOT per SRF grade step within the eye,lower,-0.2115185892,monte_carlo,0.004819
+C,RR per SRF grade step within the eye,lower,-0.1173366129,monte_carlo,0.01075
+C,FR per SRF grade step within the eye,lower,-0.2855096582,monte_carlo,0.006257
+C,FAI per SRF grade step within the eye,lower,-0.02041316091,monte_carlo,0.004888
+C,ATI per SRF grade step within the eye,lower,-0.1996139547,monte_carlo,0.006965
+C,RI per SRF grade step within the eye,lower,-0.1348028734,monte_carlo,0.004755
+C,ONH MBR per SRF grade step within the eye,lower,-0.07802902249,monte_carlo,0.001612
+C,MV per SRF grade step within the eye,upper,0.07568650471,monte_carlo,0.003559
+C,MT per SRF grade step within the eye,upper,0.0356944424,monte_carlo,0.008767
+C,MV − MT per SRF grade step within the eye,upper,0.1258937968,monte_carlo,0.005569
+C,MBR per SRF grade step within the eye,upper,0.1562699372,monte_carlo,0.006235
+C,Fluctuation per SRF grade step within the eye,upper,0.2094576299,monte_carlo,0.005322
+C,Skew per SRF grade step within the eye,upper,0.02856307157,monte_carlo,0.005162
+C,BOS per SRF grade step within the eye,upper,0.02893710283,monte_carlo,0.006542
+C,BOT per SRF grade step within the eye,upper,0.03872224838,monte_carlo,0.00545
+C,RR per SRF grade step within the eye,upper,0.1712507713,monte_carlo,0.005907
+C,FR per SRF grade step within the eye,upper,0.0580092625,monte_carlo,0.007026
+C,FAI per SRF grade step within the eye,upper,0.2644398888,monte_carlo,0.008253
+C,ATI per SRF grade step within the eye,upper,0.0727856186,monte_carlo,0.00445
+C,RI per SRF grade step within the eye,upper,0.1213703821,monte_carlo,0.008434
+C,ONH MBR per SRF grade step within the eye,upper,0.07857634922,monte_carlo,0.002163
+not shown,MV per mean SRF grade between eyes,median,0.02776740395,monte_carlo,0.009592
+not shown,MT per mean SRF grade between eyes,median,0.1821465587,monte_carlo,0.01378
+not shown,MV − MT per mean SRF grade between eyes,median,-0.1312773565,monte_carlo,0.009826
+not shown,MBR per mean SRF grade between eyes,median,-0.05426968375,monte_carlo,0.02061
+not shown,Fluctuation per mean SRF grade between eyes,median,-0.08727233312,monte_carlo,0.007464
+not shown,Skew per mean SRF grade between eyes,median,0.1131435402,monte_carlo,0.009382
+not shown,BOS per mean SRF grade between eyes,median,0.1345065269,monte_carlo,0.01092
+not shown,BOT per mean SRF grade between eyes,median,-0.1089184218,monte_carlo,0.007554
+not shown,RR per mean SRF grade between eyes,median,-0.1158113138,monte_carlo,0.008281
+not shown,FR per mean SRF grade between eyes,median,0.03326502282,monte_carlo,0.007557
+not shown,FAI per mean SRF grade between eyes,median,0.0676783041,monte_carlo,0.007175
+not shown,ATI per mean SRF grade between eyes,median,0.1554087598,monte_carlo,0.01073
+not shown,RI per mean SRF grade between eyes,median,0.1067928484,monte_carlo,0.01561
+not shown,ONH MBR per mean SRF grade between eyes,median,0.08866954107,monte_carlo,0.01714
+not shown,MV per mean SRF grade between eyes,lower,-0.2559517323,monte_carlo,0.01636
+not shown,MT per mean SRF grade between eyes,lower,-0.08399337924,monte_carlo,0.01544
+not shown,MV − MT per mean SRF grade between eyes,lower,-0.4082435364,monte_carlo,0.02044
+not shown,MBR per mean SRF grade between eyes,lower,-0.3253443464,monte_carlo,0.01837
+not shown,Fluctuation per mean SRF grade between eyes,lower,-0.3641895393,monte_carlo,0.01419
+not shown,Skew per mean SRF grade between eyes,lower,-0.1391185033,monte_carlo,0.01193
+not shown,BOS per mean SRF grade between eyes,lower,-0.1568470583,monte_carlo,0.01715
+not shown,BOT per mean SRF grade between eyes,lower,-0.4032463733,monte_carlo,0.009348
+not shown,RR per mean SRF grade between eyes,lower,-0.377266289,monte_carlo,0.01285
+not shown,FR per mean SRF grade between eyes,lower,-0.2311361745,monte_carlo,0.0102
+not shown,FAI per mean SRF grade between eyes,lower,-0.1874672069,monte_carlo,0.01446
+not shown,ATI per mean SRF grade between eyes,lower,-0.1004318819,monte_carlo,0.01777
+not shown,RI per mean SRF grade between eyes,lower,-0.2105954818,monte_carlo,0.02094
+not shown,ONH MBR per mean SRF grade between eyes,lower,-0.1939076621,monte_carlo,0.02102
+not shown,MV per mean SRF grade between eyes,upper,0.2912764692,monte_carlo,0.02901
+not shown,MT per mean SRF grade between eyes,upper,0.4897826177,monte_carlo,0.02558
+not shown,MV − MT per mean SRF grade between eyes,upper,0.1158325742,monte_carlo,0.02164
+not shown,MBR per mean SRF grade between eyes,upper,0.2243025393,monte_carlo,0.02077
+not shown,Fluctuation per mean SRF grade between eyes,upper,0.1877327885,monte_carlo,0.01454
+not shown,Skew per mean SRF grade between eyes,upper,0.3661803485,monte_carlo,0.01354
+not shown,BOS per mean SRF grade between eyes,upper,0.4443678964,monte_carlo,0.03143
+not shown,BOT per mean SRF grade between eyes,upper,0.1365679509,monte_carlo,0.009592
+not shown,RR per mean SRF grade between eyes,upper,0.1670056412,monte_carlo,0.01788
+not shown,FR per mean SRF grade between eyes,upper,0.334629741,monte_carlo,0.01149
+not shown,FAI per mean SRF grade between eyes,upper,0.3405749064,monte_carlo,0.01294
+not shown,ATI per mean SRF grade between eyes,upper,0.4093716919,monte_carlo,0.01221
+not shown,RI per mean SRF grade between eyes,upper,0.3988108602,monte_carlo,0.02007
+not shown,ONH MBR per mean SRF grade between eyes,upper,0.3774456781,monte_carlo,0.01789
+not shown,MV,"Student-t minus Gaussian, elpd",-0.1101736138,monte_carlo,0.6389
+not shown,MV,"Student-t minus Gaussian, SE",1.383858057,monte_carlo,0.07351
+not shown,MV,"course minus additive, elpd",-1.731642046,monte_carlo,0.7032
+not shown,MV,"course minus additive, SE",2.155964836,monte_carlo,0.1129
+not shown,MV,"course minus additive, certain group, elpd",-0.7721497977,monte_carlo,0.5976
+not shown,MV,"course minus additive, certain group, SE",2.488434124,monte_carlo,0.05784
+not shown,MT,"Student-t minus Gaussian, elpd",-1.167674464,monte_carlo,0.61
+not shown,MT,"Student-t minus Gaussian, SE",0.8005159614,monte_carlo,0.05698
+not shown,MT,"course minus additive, elpd",-3.341107745,monte_carlo,0.6163
+not shown,MT,"course minus additive, SE",2.235838304,monte_carlo,0.06028
+not shown,MT,"course minus additive, certain group, elpd",-3.88189614,monte_carlo,0.6115
+not shown,MT,"course minus additive, certain group, SE",1.58831952,monte_carlo,0.05814
+not shown,MV − MT,"Student-t minus Gaussian, elpd",0.8865607936,monte_carlo,0.6141
+not shown,MV − MT,"Student-t minus Gaussian, SE",1.082734518,monte_carlo,0.09422
+not shown,MV − MT,"course minus additive, elpd",-0.1516929382,monte_carlo,0.7305
+not shown,MV − MT,"course minus additive, SE",2.355323484,monte_carlo,0.1049
+not shown,MV − MT,"course minus additive, certain group, elpd",-0.909178483,monte_carlo,0.5897
+not shown,MV − MT,"course minus additive, certain group, SE",2.783521058,monte_carlo,0.06908
+not shown,MBR,"Student-t minus Gaussian, elpd",-2.602157065,monte_carlo,0.5953
+not shown,MBR,"Student-t minus Gaussian, SE",0.9428892686,monte_carlo,0.05375
+not shown,MBR,"course minus additive, elpd",-3.036021607,monte_carlo,0.5986
+not shown,MBR,"course minus additive, SE",2.395750368,monte_carlo,0.0587
+not shown,MBR,"course minus additive, certain group, elpd",-2.780015271,monte_carlo,0.589
+not shown,MBR,"course minus additive, certain group, SE",2.512934934,monte_carlo,0.05537
+not shown,Fluctuation,"Student-t minus Gaussian, elpd",-3.217584015,monte_carlo,0.5548
+not shown,Fluctuation,"Student-t minus Gaussian, SE",0.8227899027,monte_carlo,0.05592
+not shown,Fluctuation,"course minus additive, elpd",-3.963274101,monte_carlo,0.5435
+not shown,Fluctuation,"course minus additive, SE",1.776558605,monte_carlo,0.05386
+not shown,Fluctuation,"course minus additive, certain group, elpd",-4.209006214,monte_carlo,0.5107
+not shown,Fluctuation,"course minus additive, certain group, SE",1.236138747,monte_carlo,0.04834
+not shown,Skew,"Student-t minus Gaussian, elpd",-1.322086116,monte_carlo,0.5656
+not shown,Skew,"Student-t minus Gaussian, SE",1.019695982,monte_carlo,0.06388
+not shown,Skew,"course minus additive, elpd",-1.942033983,monte_carlo,0.5804
+not shown,Skew,"course minus additive, SE",1.978228693,monte_carlo,0.05932
+not shown,Skew,"course minus additive, certain group, elpd",-2.139969532,monte_carlo,0.5829
+not shown,Skew,"course minus additive, certain group, SE",2.06997679,monte_carlo,0.07254
+not shown,BOS,"Student-t minus Gaussian, elpd",-0.1036327901,monte_carlo,0.5678
+not shown,BOS,"Student-t minus Gaussian, SE",1.269224207,monte_carlo,0.05261
+not shown,BOS,"course minus additive, elpd",-1.551197607,monte_carlo,0.5887
+not shown,BOS,"course minus additive, SE",2.654576856,monte_carlo,0.0726
+not shown,BOS,"course minus additive, certain group, elpd",-1.403856804,monte_carlo,0.6245
+not shown,BOS,"course minus additive, certain group, SE",2.535428733,monte_carlo,0.06659
+not shown,BOT,"Student-t minus Gaussian, elpd",-2.33931136,monte_carlo,0.5572
+not shown,BOT,"Student-t minus Gaussian, SE",0.9503588605,monte_carlo,0.05299
+not shown,BOT,"course minus additive, elpd",1.313373973,monte_carlo,0.5756
+not shown,BOT,"course minus additive, SE",3.00958454,monte_carlo,0.05631
+not shown,BOT,"course minus additive, certain group, elpd",-1.91541063,monte_carlo,0.5292
+not shown,BOT,"course minus additive, certain group, SE",2.616282382,monte_carlo,0.0514
+not shown,RR,"Student-t minus Gaussian, elpd",-0.4550604908,monte_carlo,0.5178
+not shown,RR,"Student-t minus Gaussian, SE",0.9098051004,monte_carlo,0.05331
+not shown,RR,"course minus additive, elpd",-4.660494088,monte_carlo,0.5295
+not shown,RR,"course minus additive, SE",0.9524394028,monte_carlo,0.05243
+not shown,RR,"course minus additive, certain group, elpd",-4.453312775,monte_carlo,0.5169
+not shown,RR,"course minus additive, certain group, SE",0.9508866378,monte_carlo,0.05891
+not shown,FR,"Student-t minus Gaussian, elpd",1.47523,monte_carlo,0.7544
+not shown,FR,"Student-t minus Gaussian, SE",1.707714853,monte_carlo,0.215
+not shown,FR,"course minus additive, elpd",-3.430420568,monte_carlo,0.7987
+not shown,FR,"course minus additive, SE",2.352711458,monte_carlo,0.2125
+not shown,FR,"course minus additive, certain group, elpd",-3.341996038,monte_carlo,0.6101
+not shown,FR,"course minus additive, certain group, SE",1.550028761,monte_carlo,0.09995
+not shown,FAI,"Student-t minus Gaussian, elpd",0.7533887045,monte_carlo,0.6105
+not shown,FAI,"Student-t minus Gaussian, SE",1.63556653,monte_carlo,0.1637
+not shown,FAI,"course minus additive, elpd",0.5209313131,monte_carlo,0.6554
+not shown,FAI,"course minus additive, SE",3.385511859,monte_carlo,0.08621
+not shown,FAI,"course minus additive, certain group, elpd",0.9707404888,monte_carlo,0.6358
+not shown,FAI,"course minus additive, certain group, SE",3.293396658,monte_carlo,0.1499
+not shown,ATI,"Student-t minus Gaussian, elpd",-3.709576176,monte_carlo,0.5288
+not shown,ATI,"Student-t minus Gaussian, SE",0.6528686442,monte_carlo,0.0425
+not shown,ATI,"course minus additive, elpd",2.819274818,monte_carlo,0.5373
+not shown,ATI,"course minus additive, SE",2.832939362,monte_carlo,0.04892
+not shown,ATI,"course minus additive, certain group, elpd",-0.3205952992,monte_carlo,0.5204
+not shown,ATI,"course minus additive, certain group, SE",2.182653277,monte_carlo,0.05103
+not shown,RI,"Student-t minus Gaussian, elpd",-2.537577055,monte_carlo,0.572
+not shown,RI,"Student-t minus Gaussian, SE",1.085266886,monte_carlo,0.06549
+not shown,RI,"course minus additive, elpd",-2.542870432,monte_carlo,0.5788
+not shown,RI,"course minus additive, SE",1.383246298,monte_carlo,0.06051
+not shown,RI,"course minus additive, certain group, elpd",-3.331970918,monte_carlo,0.5332
+not shown,RI,"course minus additive, certain group, SE",1.595375909,monte_carlo,0.05511
+not shown,ONH MBR,"Student-t minus Gaussian, elpd",-1.884173071,monte_carlo,0.593
+not shown,ONH MBR,"Student-t minus Gaussian, SE",1.081377436,monte_carlo,0.07577
+not shown,ONH MBR,"course minus additive, elpd",-0.5567004149,monte_carlo,0.5742
+not shown,ONH MBR,"course minus additive, SE",2.742303726,monte_carlo,0.07063
+not shown,ONH MBR,"course minus additive, certain group, elpd",-0.8528834464,monte_carlo,0.5544
+not shown,ONH MBR,"course minus additive, certain group, SE",2.750261586,monte_carlo,0.07833

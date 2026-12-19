@@ -1,0 +1,67 @@
+panel,label,statistic,value,type,mcse
+table,"SRF, K = 1",loglik,-336.5918306,optimiser,NA
+table,"SRF, K = 2",loglik,-286.4100222,optimiser,NA
+table,"SRF, K = 3",loglik,-280.8919387,optimiser,NA
+table,"SRF, K = 4",loglik,-278.8692363,optimiser,NA
+table,"SRF, K = 5",loglik,-274.9406319,optimiser,NA
+table,"SRF, K = 1",n_par,6,exact,NA
+table,"SRF, K = 2",n_par,11,exact,NA
+table,"SRF, K = 3",n_par,16,exact,NA
+table,"SRF, K = 4",n_par,21,exact,NA
+table,"SRF, K = 5",n_par,26,exact,NA
+table,"SRF, K = 1",BIC,699.3239141,optimiser,NA
+table,"SRF, K = 2",BIC,620.7438415,optimiser,NA
+table,"SRF, K = 3",BIC,631.4912187,optimiser,NA
+table,"SRF, K = 4",BIC,649.229358,optimiser,NA
+table,"SRF, K = 5",BIC,663.1556933,optimiser,NA
+table,"SRF, K = 2",entropy,0.8488650685,optimiser,NA
+table,"SRF, K = 3",entropy,0.7701583691,optimiser,NA
+table,"SRF, K = 4",entropy,0.7852547256,optimiser,NA
+table,"SRF, K = 5",entropy,0.8215505584,optimiser,NA
+table,"SRF, K = 2",min_prob,0.9227718966,optimiser,NA
+table,"SRF, K = 3",min_prob,0.8311534618,optimiser,NA
+table,"SRF, K = 4",min_prob,0.774699757,optimiser,NA
+table,"SRF, K = 5",min_prob,0.8125437185,optimiser,NA
+table,"CST, K = 1",loglik,81.72768354,optimiser,NA
+table,"CST, K = 2",loglik,185.6197654,optimiser,NA
+table,"CST, K = 3",loglik,230.4348433,optimiser,NA
+table,"CST, K = 4",loglik,248.1240181,optimiser,NA
+table,"CST, K = 5",loglik,262.3961169,optimiser,NA
+table,"CST, K = 1",n_par,10,exact,NA
+table,"CST, K = 2",n_par,16,exact,NA
+table,"CST, K = 3",n_par,22,exact,NA
+table,"CST, K = 4",n_par,28,exact,NA
+table,"CST, K = 5",n_par,34,exact,NA
+table,"CST, K = 1",BIC,-119.8882788,optimiser,NA
+table,"CST, K = 2",BIC,-301.5321896,optimiser,NA
+table,"CST, K = 3",BIC,-365.0220925,optimiser,NA
+table,"CST, K = 4",BIC,-374.2601891,optimiser,NA
+table,"CST, K = 5",BIC,-376.6641336,optimiser,NA
+table,"CST, K = 2",entropy,0.9296525907,optimiser,NA
+table,"CST, K = 3",entropy,0.9159822595,optimiser,NA
+table,"CST, K = 4",entropy,0.8959671305,optimiser,NA
+table,"CST, K = 5",entropy,0.91150501,optimiser,NA
+table,"CST, K = 2",min_prob,0.9829647882,optimiser,NA
+table,"CST, K = 3",min_prob,0.9413760315,optimiser,NA
+table,"CST, K = 4",min_prob,0.925775956,optimiser,NA
+table,"CST, K = 5",min_prob,0.9160412055,optimiser,NA
+not shown,"SRF, random intercept, K = 1",loglik,-297.9203253,optimiser,NA
+not shown,"SRF, random intercept, K = 2",loglik,-282.980798,optimiser,NA
+not shown,"SRF, random intercept, K = 3",loglik,-280.5253146,optimiser,NA
+not shown,"SRF, random intercept, K = 1",n_par,7,exact,NA
+not shown,"SRF, random intercept, K = 2",n_par,12,exact,NA
+not shown,"SRF, random intercept, K = 3",n_par,17,exact,NA
+not shown,"SRF, random intercept, K = 1",BIC,626.3376123,optimiser,NA
+not shown,"SRF, random intercept, K = 2",BIC,618.242102,optimiser,NA
+not shown,"SRF, random intercept, K = 3",BIC,635.1146792,optimiser,NA
+not shown,"SRF, random intercept, K = 2",entropy,0.7958880687,optimiser,NA
+not shown,"SRF, random intercept, K = 3",entropy,0.8693078267,optimiser,NA
+not shown,"SRF, random intercept, K = 2",min_prob,0.9380382021,optimiser,NA
+not shown,"SRF, random intercept, K = 3",min_prob,0.8796785342,optimiser,NA
+table,"selected in bootstrap, K = 1",resamples,0,exact,NA
+table,"selected in bootstrap, K = 2",resamples,7,exact,NA
+table,"selected in bootstrap, K = 3",resamples,1,exact,NA
+legend,bootstrap fits not converged,fits,3,exact,NA
+legend,adjusted Rand index,median,0.8744558712,optimiser,NA
+legend,adjusted Rand index,Q1,0.850143818,optimiser,NA
+legend,adjusted Rand index,Q3,0.9112568399,optimiser,NA

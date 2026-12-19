@@ -1,0 +1,191 @@
+panel,label,statistic,value,type,mcse
+A,"Responders, Baseline, Baseline: SRF present",eyes,44,exact,NA
+A,"Responders, Week 1, No fluid (0)",eyes,5,exact,NA
+A,"Responders, Week 1, Trace fluid (+)",eyes,17,exact,NA
+A,"Responders, Week 1, Moderate fluid (++)",eyes,17,exact,NA
+A,"Responders, Week 1, No data",eyes,5,exact,NA
+A,"Responders, Month 1, No fluid (0)",eyes,21,exact,NA
+A,"Responders, Month 1, Trace fluid (+)",eyes,13,exact,NA
+A,"Responders, Month 1, Moderate fluid (++)",eyes,5,exact,NA
+A,"Responders, Month 1, No data",eyes,5,exact,NA
+A,"Responders, Month 3, No fluid (0)",eyes,36,exact,NA
+A,"Responders, Month 3, Trace fluid (+)",eyes,5,exact,NA
+A,"Responders, Month 3, No data",eyes,3,exact,NA
+A,"Responders, Month 6, No fluid (0)",eyes,38,exact,NA
+A,"Responders, Month 6, Trace fluid (+)",eyes,2,exact,NA
+A,"Responders, Month 6, No data",eyes,4,exact,NA
+A,"Non-responders, Baseline, Baseline: SRF present",eyes,34,exact,NA
+A,"Non-responders, Week 1, No fluid (0)",eyes,1,exact,NA
+A,"Non-responders, Week 1, Trace fluid (+)",eyes,6,exact,NA
+A,"Non-responders, Week 1, Moderate fluid (++)",eyes,17,exact,NA
+A,"Non-responders, Week 1, Extensive fluid (+++)",eyes,8,exact,NA
+A,"Non-responders, Week 1, No data",eyes,2,exact,NA
+A,"Non-responders, Month 1, No fluid (0)",eyes,3,exact,NA
+A,"Non-responders, Month 1, Trace fluid (+)",eyes,3,exact,NA
+A,"Non-responders, Month 1, Moderate fluid (++)",eyes,17,exact,NA
+A,"Non-responders, Month 1, Extensive fluid (+++)",eyes,7,exact,NA
+A,"Non-responders, Month 1, No data",eyes,4,exact,NA
+A,"Non-responders, Month 3, No fluid (0)",eyes,3,exact,NA
+A,"Non-responders, Month 3, Trace fluid (+)",eyes,6,exact,NA
+A,"Non-responders, Month 3, Moderate fluid (++)",eyes,17,exact,NA
+A,"Non-responders, Month 3, Extensive fluid (+++)",eyes,4,exact,NA
+A,"Non-responders, Month 3, No data",eyes,4,exact,NA
+A,"Non-responders, Month 6, No fluid (0)",eyes,1,exact,NA
+A,"Non-responders, Month 6, Trace fluid (+)",eyes,7,exact,NA
+A,"Non-responders, Month 6, Moderate fluid (++)",eyes,18,exact,NA
+A,"Non-responders, Month 6, Extensive fluid (+++)",eyes,3,exact,NA
+A,"Non-responders, Month 6, No data",eyes,5,exact,NA
+B,"Responders, baseline",eyes with CST,44,exact,NA
+B,"Responders, week1",eyes with CST,39,exact,NA
+B,"Responders, month1",eyes with CST,39,exact,NA
+B,"Responders, month3",eyes with CST,41,exact,NA
+B,"Responders, month6",eyes with CST,40,exact,NA
+B,"Non-responders, baseline",eyes with CST,34,exact,NA
+B,"Non-responders, week1",eyes with CST,32,exact,NA
+B,"Non-responders, month1",eyes with CST,31,exact,NA
+B,"Non-responders, month3",eyes with CST,30,exact,NA
+B,"Non-responders, month6",eyes with CST,29,exact,NA
+B,"Thin, baseline",eyes with CST,26,exact,NA
+B,"Thin, week1",eyes with CST,22,exact,NA
+B,"Thin, month1",eyes with CST,23,exact,NA
+B,"Thin, month3",eyes with CST,25,exact,NA
+B,"Thin, month6",eyes with CST,25,exact,NA
+B,"Thick, baseline",eyes with CST,17,exact,NA
+B,"Thick, week1",eyes with CST,16,exact,NA
+B,"Thick, month1",eyes with CST,16,exact,NA
+B,"Thick, month3",eyes with CST,13,exact,NA
+B,"Thick, month6",eyes with CST,16,exact,NA
+B,"Medium, baseline",eyes with CST,35,exact,NA
+B,"Medium, week1",eyes with CST,33,exact,NA
+B,"Medium, month1",eyes with CST,31,exact,NA
+B,"Medium, month3",eyes with CST,33,exact,NA
+B,"Medium, month6",eyes with CST,28,exact,NA
+B,"Responders, baseline",mean CST,341.2095682,exact,NA
+B,"Responders, week1",mean CST,315.7342308,exact,NA
+B,"Responders, month1",mean CST,287.8791795,exact,NA
+B,"Responders, month3",mean CST,265.7453659,exact,NA
+B,"Responders, month6",mean CST,263.06885,exact,NA
+B,"Non-responders, baseline",mean CST,335.4082059,exact,NA
+B,"Non-responders, week1",mean CST,344.736875,exact,NA
+B,"Non-responders, month1",mean CST,341.9620968,exact,NA
+B,"Non-responders, month3",mean CST,322.2219667,exact,NA
+B,"Non-responders, month6",mean CST,334.0876207,exact,NA
+B,"Thin, baseline",mean CST,305.7887308,exact,NA
+B,"Thin, week1",mean CST,272.1525909,exact,NA
+B,"Thin, month1",mean CST,242.6846522,exact,NA
+B,"Thin, month3",mean CST,228.04184,exact,NA
+B,"Thin, month6",mean CST,229.26892,exact,NA
+B,"Thick, baseline",mean CST,426.5404706,exact,NA
+B,"Thick, week1",mean CST,411.0160625,exact,NA
+B,"Thick, month1",mean CST,393.024375,exact,NA
+B,"Thick, month3",mean CST,380.1539231,exact,NA
+B,"Thick, month6",mean CST,373.3533125,exact,NA
+B,"Medium, baseline",mean CST,320.4401429,exact,NA
+B,"Medium, week1",mean CST,326.7151818,exact,NA
+B,"Medium, month1",mean CST,321.2250323,exact,NA
+B,"Medium, month3",mean CST,300.5809697,exact,NA
+B,"Medium, month6",mean CST,303.7828214,exact,NA
+C,"Responders, baseline",eyes with an SRF grade,44,exact,NA
+C,"Responders, week1",eyes with an SRF grade,39,exact,NA
+C,"Responders, month1",eyes with an SRF grade,39,exact,NA
+C,"Responders, month3",eyes with an SRF grade,41,exact,NA
+C,"Responders, month6",eyes with an SRF grade,40,exact,NA
+C,"Non-responders, baseline",eyes with an SRF grade,34,exact,NA
+C,"Non-responders, week1",eyes with an SRF grade,32,exact,NA
+C,"Non-responders, month1",eyes with an SRF grade,30,exact,NA
+C,"Non-responders, month3",eyes with an SRF grade,30,exact,NA
+C,"Non-responders, month6",eyes with an SRF grade,29,exact,NA
+C,"Thin, baseline",eyes with an SRF grade,26,exact,NA
+C,"Thin, week1",eyes with an SRF grade,22,exact,NA
+C,"Thin, month1",eyes with an SRF grade,23,exact,NA
+C,"Thin, month3",eyes with an SRF grade,25,exact,NA
+C,"Thin, month6",eyes with an SRF grade,25,exact,NA
+C,"Thick, baseline",eyes with an SRF grade,17,exact,NA
+C,"Thick, week1",eyes with an SRF grade,16,exact,NA
+C,"Thick, month1",eyes with an SRF grade,16,exact,NA
+C,"Thick, month3",eyes with an SRF grade,13,exact,NA
+C,"Thick, month6",eyes with an SRF grade,16,exact,NA
+C,"Medium, baseline",eyes with an SRF grade,35,exact,NA
+C,"Medium, week1",eyes with an SRF grade,33,exact,NA
+C,"Medium, month1",eyes with an SRF grade,30,exact,NA
+C,"Medium, month3",eyes with an SRF grade,33,exact,NA
+C,"Medium, month6",eyes with an SRF grade,28,exact,NA
+C,"Responders, baseline",% dry,0,exact,NA
+C,"Responders, week1",% dry,12.82051282,exact,NA
+C,"Responders, month1",% dry,53.84615385,exact,NA
+C,"Responders, month3",% dry,87.80487805,exact,NA
+C,"Responders, month6",% dry,95,exact,NA
+C,"Non-responders, baseline",% dry,0,exact,NA
+C,"Non-responders, week1",% dry,3.125,exact,NA
+C,"Non-responders, month1",% dry,10,exact,NA
+C,"Non-responders, month3",% dry,10,exact,NA
+C,"Non-responders, month6",% dry,3.448275862,exact,NA
+C,"Thin, baseline",% dry,0,exact,NA
+C,"Thin, week1",% dry,13.63636364,exact,NA
+C,"Thin, month1",% dry,60.86956522,exact,NA
+C,"Thin, month3",% dry,88,exact,NA
+C,"Thin, month6",% dry,84,exact,NA
+C,"Thick, baseline",% dry,0,exact,NA
+C,"Thick, week1",% dry,12.5,exact,NA
+C,"Thick, month1",% dry,37.5,exact,NA
+C,"Thick, month3",% dry,61.53846154,exact,NA
+C,"Thick, month6",% dry,68.75,exact,NA
+C,"Medium, baseline",% dry,0,exact,NA
+C,"Medium, week1",% dry,3.03030303,exact,NA
+C,"Medium, month1",% dry,13.33333333,exact,NA
+C,"Medium, month3",% dry,27.27272727,exact,NA
+C,"Medium, month6",% dry,25,exact,NA
+D,"Non-responders, week1, dry",%,2.915712359,optimiser,NA
+D,"Responders, week1, dry",%,18.04173018,optimiser,NA
+D,"Non-responders, month1, dry",%,3.065612348,optimiser,NA
+D,"Responders, month1, dry",%,53.29818641,optimiser,NA
+D,"Non-responders, month3, dry",%,6.487651982,optimiser,NA
+D,"Responders, month3, dry",%,87.30188661,optimiser,NA
+D,"Non-responders, month6, dry",%,5.572542554,optimiser,NA
+D,"Responders, month6, dry",%,91.9565523,optimiser,NA
+D,"Non-responders, week1, moderate",%,81.24689908,optimiser,NA
+D,"Responders, week1, moderate",%,46.31421126,optimiser,NA
+D,"Non-responders, month1, moderate",%,80.6464186,optimiser,NA
+D,"Responders, month1, moderate",%,13.8062734,optimiser,NA
+D,"Non-responders, month3, moderate",%,69.45466758,optimiser,NA
+D,"Responders, month3, moderate",%,1.589366006,optimiser,NA
+D,"Non-responders, month6, moderate",%,72.08636017,optimiser,NA
+D,"Responders, month6, moderate",%,0.8010170597,optimiser,NA
+D,"Non-responders, week1, dry",lower,0.9245568273,monte_carlo,0.03023
+D,"Responders, week1, dry",lower,9.522626883,monte_carlo,0.3282
+D,"Non-responders, month1, dry",lower,0.8120675549,monte_carlo,0.07026
+D,"Responders, month1, dry",lower,37.71107158,monte_carlo,0.6085
+D,"Non-responders, month3, dry",lower,2.009296814,monte_carlo,0.14
+D,"Responders, month3, dry",lower,70.53367759,monte_carlo,0.7016
+D,"Non-responders, month6, dry",lower,1.638418013,monte_carlo,0.154
+D,"Responders, month6, dry",lower,76.21512351,monte_carlo,1.082
+D,"Non-responders, week1, moderate",lower,67.75239248,monte_carlo,0.6734
+D,"Responders, week1, moderate",lower,31.71752965,monte_carlo,0.7289
+D,"Non-responders, month1, moderate",lower,64.01679064,monte_carlo,0.8419
+D,"Responders, month1, moderate",lower,6.429650264,monte_carlo,0.2978
+D,"Non-responders, month3, moderate",lower,50.92831491,monte_carlo,0.7498
+D,"Responders, month3, moderate",lower,0.258794122,monte_carlo,0.02032
+D,"Non-responders, month6, moderate",lower,52.60633919,monte_carlo,0.7385
+D,"Responders, month6, moderate",lower,0.0684289212,monte_carlo,0.007869
+D,"Non-responders, week1, dry",upper,8.046808968,monte_carlo,0.5516
+D,"Responders, week1, dry",upper,29.21583063,monte_carlo,0.4781
+D,"Non-responders, month1, dry",upper,8.524241006,monte_carlo,0.5418
+D,"Responders, month1, dry",upper,68.86143271,monte_carlo,1.259
+D,"Non-responders, month3, dry",upper,15.74415444,monte_carlo,0.4059
+D,"Responders, month3, dry",upper,95.97698345,monte_carlo,0.2671
+D,"Non-responders, month6, dry",upper,14.55595543,monte_carlo,0.3157
+D,"Responders, month6, dry",upper,98.317685,monte_carlo,0.1729
+D,"Non-responders, week1, moderate",upper,90.49359559,monte_carlo,0.1603
+D,"Responders, week1, moderate",upper,60.11663774,monte_carlo,0.5523
+D,"Non-responders, month1, moderate",upper,91.63537017,monte_carlo,0.404
+D,"Responders, month1, moderate",upper,25.12022057,monte_carlo,0.7608
+D,"Non-responders, month3, moderate",upper,83.48819314,monte_carlo,0.5768
+D,"Responders, month3, moderate",upper,6.586619774,monte_carlo,0.3376
+D,"Non-responders, month6, moderate",upper,86.08348098,monte_carlo,0.7773
+D,"Responders, month6, moderate",upper,4.679977778,monte_carlo,0.2999
+not shown,"Medium CST, Non-responders",eyes,26,exact,NA
+not shown,"Medium CST, Responders",eyes,9,exact,NA
+not shown,"Thick CST, Non-responders",eyes,6,exact,NA
+not shown,"Thick CST, Responders",eyes,11,exact,NA
+not shown,"Thin CST, Non-responders",eyes,2,exact,NA
+not shown,"Thin CST, Responders",eyes,24,exact,NA

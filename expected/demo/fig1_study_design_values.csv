@@ -1,0 +1,15 @@
+panel,label,statistic,value,type,mcse
+B,included,eyes,79,exact,NA
+B,included,patients,74,exact,NA
+B,week1,eyes with an SRF grade,71,exact,NA
+B,month1,eyes with an SRF grade,69,exact,NA
+B,month3,eyes with an SRF grade,71,exact,NA
+B,month6,eyes with an SRF grade,69,exact,NA
+B,week1,eyes with a BCVA,74,exact,NA
+B,month1,eyes with a BCVA,72,exact,NA
+B,month3,eyes with a BCVA,72,exact,NA
+B,month6,eyes with a BCVA,71,exact,NA
+B,response groups,eyes,78,exact,NA
+B,transitions,eyes,76,exact,NA
+B,transitions,pairs of visits,189,exact,NA
+B,BCVA model,eyes,75,exact,NA

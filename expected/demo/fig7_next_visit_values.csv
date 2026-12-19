@@ -1,0 +1,231 @@
+panel,label,statistic,value,type,mcse
+A,BCVA,pairs of visits,257,exact,NA
+A,CST,pairs of visits,260,exact,NA
+A,CST min,pairs of visits,260,exact,NA
+A,WMV,pairs of visits,260,exact,NA
+A,CCT,pairs of visits,260,exact,NA
+A,MV,pairs of visits,237,exact,NA
+A,MT,pairs of visits,237,exact,NA
+A,MV − MT,pairs of visits,237,exact,NA
+A,MBR,pairs of visits,237,exact,NA
+A,Fluctuation,pairs of visits,237,exact,NA
+A,Skew,pairs of visits,237,exact,NA
+A,BOS,pairs of visits,237,exact,NA
+A,BOT,pairs of visits,237,exact,NA
+A,RR,pairs of visits,237,exact,NA
+A,FR,pairs of visits,237,exact,NA
+A,FAI,pairs of visits,237,exact,NA
+A,ATI,pairs of visits,237,exact,NA
+A,RI,pairs of visits,237,exact,NA
+A,ONH MBR,pairs of visits,237,exact,NA
+A,BCVA,median,1.463865303,monte_carlo,0.0151
+A,CST,median,1.052206786,monte_carlo,0.01111
+A,CST min,median,1.107421081,monte_carlo,0.01171
+A,WMV,median,0.9377973384,monte_carlo,0.007665
+A,CCT,median,1.204999343,monte_carlo,0.01149
+A,MV,median,1.232175116,monte_carlo,0.008023
+A,MT,median,1.416047743,monte_carlo,0.01308
+A,MV − MT,median,0.9722254716,monte_carlo,0.007126
+A,MBR,median,0.8460943684,monte_carlo,0.004795
+A,Fluctuation,median,0.7956653565,monte_carlo,0.004893
+A,Skew,median,1.033995994,monte_carlo,0.004728
+A,BOS,median,1.208889328,monte_carlo,0.00819
+A,BOT,median,0.842497076,monte_carlo,0.007309
+A,RR,median,0.8005436675,monte_carlo,0.006582
+A,FR,median,1.155272057,monte_carlo,0.008094
+A,FAI,median,1.142278303,monte_carlo,0.00747
+A,ATI,median,1.12306356,monte_carlo,0.009066
+A,RI,median,1.247908049,monte_carlo,0.01158
+A,ONH MBR,median,1.125671886,monte_carlo,0.00974
+A,BCVA,lower,0.9894186729,monte_carlo,0.02213
+A,CST,lower,0.6666679297,monte_carlo,0.01229
+A,CST min,lower,0.7151503064,monte_carlo,0.02711
+A,WMV,lower,0.6570091498,monte_carlo,0.008285
+A,CCT,lower,0.8348592149,monte_carlo,0.01257
+A,MV,lower,0.8404233982,monte_carlo,0.01603
+A,MT,lower,0.9893014265,monte_carlo,0.0241
+A,MV − MT,lower,0.6855980532,monte_carlo,0.006905
+A,MBR,lower,0.5386101014,monte_carlo,0.01958
+A,Fluctuation,lower,0.5578202214,monte_carlo,0.01153
+A,Skew,lower,0.7342904826,monte_carlo,0.01114
+A,BOS,lower,0.8457229305,monte_carlo,0.01076
+A,BOT,lower,0.5865870873,monte_carlo,0.01036
+A,RR,lower,0.5420629274,monte_carlo,0.0129
+A,FR,lower,0.80622044,monte_carlo,0.02273
+A,FAI,lower,0.8042112768,monte_carlo,0.008345
+A,ATI,lower,0.7930300898,monte_carlo,0.01139
+A,RI,lower,0.8802909385,monte_carlo,0.01222
+A,ONH MBR,lower,0.7835562144,monte_carlo,0.01618
+A,BCVA,upper,2.227803185,monte_carlo,0.04812
+A,CST,upper,1.712568157,monte_carlo,0.05478
+A,CST min,upper,1.824137618,monte_carlo,0.04719
+A,WMV,upper,1.387119658,monte_carlo,0.0171
+A,CCT,upper,1.85960474,monte_carlo,0.07006
+A,MV,upper,1.757659521,monte_carlo,0.01672
+A,MT,upper,2.188610979,monte_carlo,0.07133
+A,MV − MT,upper,1.401910253,monte_carlo,0.02052
+A,MBR,upper,1.200859077,monte_carlo,0.01034
+A,Fluctuation,upper,1.074123162,monte_carlo,0.009188
+A,Skew,upper,1.487603841,monte_carlo,0.02571
+A,BOS,upper,1.74443536,monte_carlo,0.02586
+A,BOT,upper,1.170020982,monte_carlo,0.009742
+A,RR,upper,1.123079814,monte_carlo,0.03742
+A,FR,upper,1.663147913,monte_carlo,0.03125
+A,FAI,upper,1.645478316,monte_carlo,0.03178
+A,ATI,upper,1.603889796,monte_carlo,0.01811
+A,RI,upper,1.782020805,monte_carlo,0.03539
+A,ONH MBR,upper,1.641531527,monte_carlo,0.03692
+A,BCVA,lower 50%,1.280885234,monte_carlo,0.01208
+A,CST,lower 50%,0.9147911106,monte_carlo,0.006856
+A,CST min,lower 50%,0.9466513144,monte_carlo,0.01321
+A,WMV,lower 50%,0.8243286318,monte_carlo,0.008693
+A,CCT,lower 50%,1.045956156,monte_carlo,0.01548
+A,MV,lower 50%,1.08463216,monte_carlo,0.008991
+A,MT,lower 50%,1.250564168,monte_carlo,0.01109
+A,MV − MT,lower 50%,0.8684278909,monte_carlo,0.007515
+A,MBR,lower 50%,0.7432288652,monte_carlo,0.007655
+A,Fluctuation,lower 50%,0.708495287,monte_carlo,0.006568
+A,Skew,lower 50%,0.9156812743,monte_carlo,0.006868
+A,BOS,lower 50%,1.075829956,monte_carlo,0.008747
+A,BOT,lower 50%,0.7458544412,monte_carlo,0.008199
+A,RR,lower 50%,0.7066488162,monte_carlo,0.006014
+A,FR,lower 50%,1.033071214,monte_carlo,0.009362
+A,FAI,lower 50%,1.013981588,monte_carlo,0.007802
+A,ATI,lower 50%,0.9965081979,monte_carlo,0.009615
+A,RI,lower 50%,1.097393669,monte_carlo,0.007465
+A,ONH MBR,lower 50%,0.98366700520000006,monte_carlo,0.008185
+A,BCVA,upper 50%,1.663146384,monte_carlo,0.01865
+A,CST,upper 50%,1.231217685,monte_carlo,0.01744
+A,CST min,upper 50%,1.310471576,monte_carlo,0.01328
+A,WMV,upper 50%,1.079024532,monte_carlo,0.01046
+A,CCT,upper 50%,1.376660422,monte_carlo,0.01251
+A,MV,upper 50%,1.3925475410000001,monte_carlo,0.01144
+A,MT,upper 50%,1.637194122,monte_carlo,0.01938
+A,MV − MT,upper 50%,1.099530536,monte_carlo,0.006817
+A,MBR,upper 50%,0.9637044807,monte_carlo,0.007519
+A,Fluctuation,upper 50%,0.8896475852,monte_carlo,0.007874
+A,Skew,upper 50%,1.157736905,monte_carlo,0.007972
+A,BOS,upper 50%,1.362567264,monte_carlo,0.01381
+A,BOT,upper 50%,0.9529514595,monte_carlo,0.007083
+A,RR,upper 50%,0.8867296451,monte_carlo,0.006306
+A,FR,upper 50%,1.304593559,monte_carlo,0.01098
+A,FAI,upper 50%,1.297067502,monte_carlo,0.01106
+A,ATI,upper 50%,1.26569064,monte_carlo,0.007484
+A,RI,upper 50%,1.406367575,monte_carlo,0.009519
+A,ONH MBR,upper 50%,1.276096335,monte_carlo,0.01157
+"B, C",All Pairs of Visits (n = 257),eyes,77,exact,NA
+"B, C",Follow-up Pairs (n = 187),eyes,75,exact,NA
+"B, C","Interval Only, all, accuracy",estimate,0.4824902724,monte_carlo,0.003026
+"B, C","Interval Only, all, auc_dry",estimate,0.6481958763,monte_carlo,0.004578
+"B, C","SRF, all, accuracy",estimate,0.5214007782,monte_carlo,0.002696
+"B, C","SRF, all, auc_dry",estimate,0.8102448454,monte_carlo,0.001529
+"B, C","SRF + CST, all, accuracy",estimate,0.5214007782,monte_carlo,0.003283
+"B, C","SRF + CST, all, auc_dry",estimate,0.7967139175,monte_carlo,0.00141
+"B, C","SRF + BCVA, all, accuracy",estimate,0.5097276265,monte_carlo,0.003429
+"B, C","SRF + BCVA, all, auc_dry",estimate,0.812628866,monte_carlo,0.001914
+"B, C","SRF + CST + BCVA, all, accuracy",estimate,0.5019455253,monte_carlo,0.002651
+"B, C","SRF + CST + BCVA, all, auc_dry",estimate,0.799806701,monte_carlo,0.002263
+"B, C","Interval Only, follow_up, accuracy",estimate,0.4812834225,monte_carlo,0.004159
+"B, C","Interval Only, follow_up, auc_dry",estimate,0.4752747253,monte_carlo,0.008117
+"B, C","SRF, follow_up, accuracy",estimate,0.5347593583,monte_carlo,0.003705
+"B, C","SRF, follow_up, auc_dry",estimate,0.7597298535,monte_carlo,0.002961
+"B, C","SRF + CST, follow_up, accuracy",estimate,0.5347593583,monte_carlo,0.004512
+"B, C","SRF + CST, follow_up, auc_dry",estimate,0.7395833333,monte_carlo,0.002332
+"B, C","SRF + BCVA, follow_up, accuracy",estimate,0.5187165775,monte_carlo,0.004713
+"B, C","SRF + BCVA, follow_up, auc_dry",estimate,0.7522893773,monte_carlo,0.003084
+"B, C","SRF + CST + BCVA, follow_up, accuracy",estimate,0.5080213904,monte_carlo,0.003644
+"B, C","SRF + CST + BCVA, follow_up, auc_dry",estimate,0.7371794872,monte_carlo,0.003583
+"B, C","No Change, follow_up, accuracy",estimate,0.4812834225,monte_carlo,0.002674
+"B, C","No Change, follow_up, auc_dry",estimate,0.7177197802,monte_carlo,0.001
+"B, C","Interval Only, all, accuracy",lower,0.4165553435,monte_carlo,0.003026
+"B, C","Interval Only, all, auc_dry",lower,0.5845806293,monte_carlo,0.004578
+"B, C","SRF, all, accuracy",lower,0.4587165775,monte_carlo,0.002696
+"B, C","SRF, all, auc_dry",lower,0.7642986604,monte_carlo,0.001529
+"B, C","SRF + CST, all, accuracy",lower,0.4582299618,monte_carlo,0.003283
+"B, C","SRF + CST, all, auc_dry",lower,0.7486556523,monte_carlo,0.00141
+"B, C","SRF + BCVA, all, accuracy",lower,0.4482894541,monte_carlo,0.003429
+"B, C","SRF + BCVA, all, auc_dry",lower,0.7709889905,monte_carlo,0.001914
+"B, C","SRF + CST + BCVA, all, accuracy",lower,0.4381342101,monte_carlo,0.002651
+"B, C","SRF + CST + BCVA, all, auc_dry",lower,0.7565560999,monte_carlo,0.002263
+"B, C","Interval Only, follow_up, accuracy",lower,0.4165592784,monte_carlo,0.004159
+"B, C","Interval Only, follow_up, auc_dry",lower,0.4009420701,monte_carlo,0.008117
+"B, C","SRF, follow_up, accuracy",lower,0.463898535,monte_carlo,0.003705
+"B, C","SRF, follow_up, auc_dry",lower,0.6997560971,monte_carlo,0.002961
+"B, C","SRF + CST, follow_up, accuracy",lower,0.4631503759,monte_carlo,0.004512
+"B, C","SRF + CST, follow_up, auc_dry",lower,0.6776726899,monte_carlo,0.002332
+"B, C","SRF + BCVA, follow_up, accuracy",lower,0.4381483538,monte_carlo,0.004713
+"B, C","SRF + BCVA, follow_up, auc_dry",lower,0.6884723464,monte_carlo,0.003084
+"B, C","SRF + CST + BCVA, follow_up, accuracy",lower,0.436754386,monte_carlo,0.003644
+"B, C","SRF + CST + BCVA, follow_up, auc_dry",lower,0.6735648694,monte_carlo,0.003583
+"B, C","No Change, follow_up, accuracy",lower,0.4187615787,monte_carlo,0.002674
+"B, C","No Change, follow_up, auc_dry",lower,0.6662169855,monte_carlo,0.001
+"B, C","Interval Only, all, accuracy",upper,0.5383137405,monte_carlo,0.003026
+"B, C","Interval Only, all, auc_dry",upper,0.7034055166,monte_carlo,0.004578
+"B, C","SRF, all, accuracy",upper,0.5853868797,monte_carlo,0.002696
+"B, C","SRF, all, auc_dry",upper,0.8563386254,monte_carlo,0.001529
+"B, C","SRF + CST, all, accuracy",upper,0.5843610548,monte_carlo,0.003283
+"B, C","SRF + CST, all, auc_dry",upper,0.84510072,monte_carlo,0.00141
+"B, C","SRF + BCVA, all, accuracy",upper,0.5675179956,monte_carlo,0.003429
+"B, C","SRF + BCVA, all, auc_dry",upper,0.8524790458,monte_carlo,0.001914
+"B, C","SRF + CST + BCVA, all, accuracy",upper,0.5652342433,monte_carlo,0.002651
+"B, C","SRF + CST + BCVA, all, auc_dry",upper,0.8415295956,monte_carlo,0.002263
+"B, C","Interval Only, follow_up, accuracy",upper,0.5484660791,monte_carlo,0.004159
+"B, C","Interval Only, follow_up, auc_dry",upper,0.5563180102,monte_carlo,0.008117
+"B, C","SRF, follow_up, accuracy",upper,0.6193615431,monte_carlo,0.003705
+"B, C","SRF, follow_up, auc_dry",upper,0.817906763,monte_carlo,0.002961
+"B, C","SRF + CST, follow_up, accuracy",upper,0.6158776914,monte_carlo,0.004512
+"B, C","SRF + CST, follow_up, auc_dry",upper,0.7989505414,monte_carlo,0.002332
+"B, C","SRF + BCVA, follow_up, accuracy",upper,0.5946261028,monte_carlo,0.004713
+"B, C","SRF + BCVA, follow_up, auc_dry",upper,0.8190532782,monte_carlo,0.003084
+"B, C","SRF + CST + BCVA, follow_up, accuracy",upper,0.5916520484,monte_carlo,0.003644
+"B, C","SRF + CST + BCVA, follow_up, auc_dry",upper,0.8025443611,monte_carlo,0.003583
+"B, C","No Change, follow_up, accuracy",upper,0.5506866417,monte_carlo,0.002674
+"B, C","No Change, follow_up, auc_dry",upper,0.7735461066,monte_carlo,0.001
+legend,"SRF + CST + BCVA minus SRF, accuracy",estimate,-0.01945525292,monte_carlo,0.002981
+legend,"SRF + CST + BCVA minus SRF, auc_dry",estimate,-0.01043814433,monte_carlo,0.002087
+legend,"SRF + CST + BCVA minus SRF, accuracy",lower,-0.05073103154,monte_carlo,0.002981
+legend,"SRF + CST + BCVA minus SRF, auc_dry",lower,-0.034890516,monte_carlo,0.002087
+legend,"SRF + CST + BCVA minus SRF, accuracy",upper,0.01167429171,monte_carlo,0.002981
+legend,"SRF + CST + BCVA minus SRF, auc_dry",upper,0.01505488727,monte_carlo,0.002087
+not shown,"Interval Only, marginal R2",median,0.11154919,monte_carlo,0.001272
+not shown,"Interval Only, conditional R2",median,0.600800841,monte_carlo,0.00377
+not shown,"SRF, marginal R2",median,0.2282049454,monte_carlo,0.004469
+not shown,"SRF, conditional R2",median,0.4769001011,monte_carlo,0.006191
+not shown,"SRF + CST, marginal R2",median,0.2227599336,monte_carlo,0.003595
+not shown,"SRF + CST, conditional R2",median,0.4882735774,monte_carlo,0.005346
+not shown,"SRF + BCVA, marginal R2",median,0.245097394,monte_carlo,0.003767
+not shown,"SRF + BCVA, conditional R2",median,0.5104417542,monte_carlo,0.004372
+not shown,"SRF + CST + BCVA, marginal R2",median,0.2426467829,monte_carlo,0.003363
+not shown,"SRF + CST + BCVA, conditional R2",median,0.5238772339,monte_carlo,0.005641
+not shown,"Interval Only, marginal R2",lower,0.06247354577,monte_carlo,0.001563
+not shown,"Interval Only, conditional R2",lower,0.4690140764,monte_carlo,0.006759
+not shown,"SRF, marginal R2",lower,0.1184638391,monte_carlo,0.003539
+not shown,"SRF, conditional R2",lower,0.3273411291,monte_carlo,0.006825
+not shown,"SRF + CST, marginal R2",lower,0.1284049898,monte_carlo,0.003436
+not shown,"SRF + CST, conditional R2",lower,0.3527811936,monte_carlo,0.007078
+not shown,"SRF + BCVA, marginal R2",lower,0.1280228446,monte_carlo,0.003659
+not shown,"SRF + BCVA, conditional R2",lower,0.3578476309,monte_carlo,0.007356
+not shown,"SRF + CST + BCVA, marginal R2",lower,0.148490386,monte_carlo,0.003676
+not shown,"SRF + CST + BCVA, conditional R2",lower,0.378770022,monte_carlo,0.00618
+not shown,"Interval Only, marginal R2",upper,0.1752612596,monte_carlo,0.003199
+not shown,"Interval Only, conditional R2",upper,0.7179637774,monte_carlo,0.005689
+not shown,"SRF, marginal R2",upper,0.3605008226,monte_carlo,0.003112
+not shown,"SRF, conditional R2",upper,0.6323718766,monte_carlo,0.008947
+not shown,"SRF + CST, marginal R2",upper,0.3528544463,monte_carlo,0.004528
+not shown,"SRF + CST, conditional R2",upper,0.6349826133,monte_carlo,0.008536
+not shown,"SRF + BCVA, marginal R2",upper,0.3617869375,monte_carlo,0.005577
+not shown,"SRF + BCVA, conditional R2",upper,0.658224524,monte_carlo,0.009815
+not shown,"SRF + CST + BCVA, marginal R2",upper,0.3616424863,monte_carlo,0.005658
+not shown,"SRF + CST + BCVA, conditional R2",upper,0.6674450446,monte_carlo,0.006825
+not shown,"SRF + CST, OR per SD of CST",median,1.004843947,monte_carlo,0.01183
+not shown,"SRF + BCVA, OR per SD of BCVA",median,1.463865303,monte_carlo,0.0151
+not shown,"SRF + CST + BCVA, OR per SD of CST",median,1.017380242,monte_carlo,0.01181
+not shown,"SRF + CST + BCVA, OR per SD of BCVA",median,1.504901547,monte_carlo,0.01037
+not shown,"SRF + CST, OR per SD of CST",lower,0.6387402597,monte_carlo,0.01629
+not shown,"SRF + BCVA, OR per SD of BCVA",lower,0.9894186729,monte_carlo,0.02213
+not shown,"SRF + CST + BCVA, OR per SD of CST",lower,0.6319858688,monte_carlo,0.01582
+not shown,"SRF + CST + BCVA, OR per SD of BCVA",lower,1.015253536,monte_carlo,0.03578
+not shown,"SRF + CST, OR per SD of CST",upper,1.616986313,monte_carlo,0.04925
+not shown,"SRF + BCVA, OR per SD of BCVA",upper,2.227803185,monte_carlo,0.04812
+not shown,"SRF + CST + BCVA, OR per SD of CST",upper,1.626887687,monte_carlo,0.04527
+not shown,"SRF + CST + BCVA, OR per SD of BCVA",upper,2.300171371,monte_carlo,0.06819

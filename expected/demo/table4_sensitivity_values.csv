@@ -1,0 +1,310 @@
+panel,label,statistic,value,type,mcse
+Fig. 3,main,eyes,78,exact,NA
+Fig. 3,known,eyes,75,exact,NA
+Fig. 3,group,eyes,75,exact,NA
+Fig. 3,grade,eyes,75,exact,NA
+Fig. 3,oneeye,eyes,73,exact,NA
+Fig. 3,main,responders,44,exact,NA
+Fig. 3,known,responders,46,exact,NA
+Fig. 3,group,responders,46,exact,NA
+Fig. 3,grade,responders,52,exact,NA
+Fig. 3,oneeye,responders,41,exact,NA
+Fig. 3,main,same group,78,exact,NA
+Fig. 3,known,same group,72,exact,NA
+Fig. 3,group,same group,72,exact,NA
+Fig. 3,grade,same group,66,exact,NA
+Fig. 3,oneeye,same group,73,exact,NA
+legend,"likelihood-ratio test, age and sex predict the group",chisq,0.09266290588,optimiser,NA
+legend,"likelihood-ratio test, age and sex predict the group",p,0.9547254632,optimiser,NA
+not shown,"group age, per decade",estimate,0.0329092802,optimiser,NA
+not shown,group men minus women,estimate,0.1540362605,optimiser,NA
+not shown,"group age, per decade",SE,0.2620892304,optimiser,NA
+not shown,group men minus women,SE,0.5869652545,optimiser,NA
+legend,"likelihood-ratio test, age and sex predict the grade",chisq,2.854663329,optimiser,NA
+legend,"likelihood-ratio test, age and sex predict the grade",p,0.2399483314,optimiser,NA
+not shown,"grade age, per decade",estimate,-0.01978803621,optimiser,NA
+not shown,grade men minus women,estimate,-0.5094350135,optimiser,NA
+not shown,"grade age, per decade",SE,0.09032566779,optimiser,NA
+not shown,grade men minus women,SE,0.2038539332,optimiser,NA
+Fig. 4A,narrower,eyes,76,exact,NA
+Fig. 4A,broader,eyes,76,exact,NA
+Fig. 4A,agesex,eyes,73,exact,NA
+Fig. 4A,oneeye,eyes,71,exact,NA
+Fig. 4B,narrower,eyes,63,exact,NA
+Fig. 4B,broader,eyes,63,exact,NA
+Fig. 4B,agesex,eyes,60,exact,NA
+Fig. 4B,oneeye,eyes,58,exact,NA
+Fig. 5A,narrower,eyes,75,exact,NA
+Fig. 5A,broader,eyes,75,exact,NA
+Fig. 5A,agesex,eyes,78,exact,NA
+Fig. 5A,oneeye,eyes,70,exact,NA
+Fig. 5A,lines,eyes,75,exact,NA
+Fig. 5B,narrower,eyes,74,exact,NA
+Fig. 5B,broader,eyes,74,exact,NA
+Fig. 5B,agesex,eyes,77,exact,NA
+Fig. 5B,oneeye,eyes,70,exact,NA
+Fig. 5B,modal,eyes,74,exact,NA
+Fig. 4A,main,eyes,76,exact,NA
+Fig. 4A,interval,eyes,76,exact,NA
+Fig. 4B,main,eyes,63,exact,NA
+Fig. 5A,main,eyes,75,exact,NA
+Fig. 5A,modal,eyes,75,exact,NA
+Fig. 5B,main,eyes,74,exact,NA
+Fig. 4A,"narrower, Week 1: 0",median,56.82310365,monte_carlo,0.4213
+Fig. 4A,"narrower, Week 1: +",median,54.82355078,monte_carlo,0.3182
+Fig. 4A,"narrower, Week 1: ++",median,52.18798829,monte_carlo,0.2821
+Fig. 4A,"narrower, Week 1: +++",median,50.15520411,monte_carlo,0.4328
+Fig. 4A,"broader, Week 1: 0",median,59.42658213,monte_carlo,0.5471
+Fig. 4A,"broader, Week 1: +",median,57.14810338,monte_carlo,0.2846
+Fig. 4A,"broader, Week 1: ++",median,55.36871344,monte_carlo,0.405
+Fig. 4A,"broader, Week 1: +++",median,53.62737214,monte_carlo,0.6253
+Fig. 4A,"agesex, Week 1: 0",median,58.19805886,monte_carlo,0.7404
+Fig. 4A,"agesex, Week 1: +",median,56.23549166,monte_carlo,0.4537
+Fig. 4A,"agesex, Week 1: ++",median,53.88032193,monte_carlo,0.2686
+Fig. 4A,"agesex, Week 1: +++",median,51.67480196,monte_carlo,0.5148
+Fig. 4A,"oneeye, Week 1: 0",median,58.42514029,monte_carlo,0.4248
+Fig. 4A,"oneeye, Week 1: +",median,56.53793943,monte_carlo,0.4139
+Fig. 4A,"oneeye, Week 1: ++",median,54.78765913,monte_carlo,0.463
+Fig. 4A,"oneeye, Week 1: +++",median,52.24654783,monte_carlo,0.7203
+Fig. 4A,"main, Week 1: 0",median,58.36334367,monte_carlo,0.5008
+Fig. 4A,"main, Week 1: +",median,56.35136045,monte_carlo,0.5131
+Fig. 4A,"main, Week 1: ++",median,53.84617863,monte_carlo,0.2961
+Fig. 4A,"main, Week 1: +++",median,51.48312706,monte_carlo,0.4768
+Fig. 4A,"interval, Week 1: 0",median,58.8369777,monte_carlo,0.5795
+Fig. 4A,"interval, Week 1: +",median,57.43286059,monte_carlo,0.4376
+Fig. 4A,"interval, Week 1: ++",median,53.79850643,monte_carlo,0.2846
+Fig. 4A,"interval, Week 1: +++",median,49.62047156,monte_carlo,0.8208
+Fig. 4A,"narrower, Week 1: 0",lower,45.46454962,monte_carlo,1.001
+Fig. 4A,"narrower, Week 1: +",lower,44.21409903,monte_carlo,0.8231
+Fig. 4A,"narrower, Week 1: ++",lower,42.76324565,monte_carlo,0.9464
+Fig. 4A,"narrower, Week 1: +++",lower,37.50820323,monte_carlo,1.172
+Fig. 4A,"broader, Week 1: 0",lower,47.5013839,monte_carlo,1.24
+Fig. 4A,"broader, Week 1: +",lower,45.53120651,monte_carlo,1.01
+Fig. 4A,"broader, Week 1: ++",lower,43.73696398,monte_carlo,1.276
+Fig. 4A,"broader, Week 1: +++",lower,36.85257564,monte_carlo,1.414
+Fig. 4A,"agesex, Week 1: 0",lower,46.08101925,monte_carlo,0.5044
+Fig. 4A,"agesex, Week 1: +",lower,45.58506072,monte_carlo,0.5042
+Fig. 4A,"agesex, Week 1: ++",lower,42.59134716,monte_carlo,0.5469
+Fig. 4A,"agesex, Week 1: +++",lower,36.1379684,monte_carlo,0.8203
+Fig. 4A,"oneeye, Week 1: 0",lower,45.15747722,monte_carlo,0.6644
+Fig. 4A,"oneeye, Week 1: +",lower,44.6526902,monte_carlo,0.3948
+Fig. 4A,"oneeye, Week 1: ++",lower,43.35678148,monte_carlo,0.6959
+Fig. 4A,"oneeye, Week 1: +++",lower,38.64816885,monte_carlo,1.791
+Fig. 4A,"main, Week 1: 0",lower,46.22199825,monte_carlo,1.035
+Fig. 4A,"main, Week 1: +",lower,44.37854685,monte_carlo,0.7789
+Fig. 4A,"main, Week 1: ++",lower,42.65468632,monte_carlo,0.6707
+Fig. 4A,"main, Week 1: +++",lower,36.79536219,monte_carlo,0.779
+Fig. 4A,"interval, Week 1: 0",lower,45.2124174,monte_carlo,0.97
+Fig. 4A,"interval, Week 1: +",lower,45.31660768,monte_carlo,0.4558
+Fig. 4A,"interval, Week 1: ++",lower,42.61744989,monte_carlo,0.6786
+Fig. 4A,"interval, Week 1: +++",lower,31.70888479,monte_carlo,1.722
+Fig. 4A,"narrower, Week 1: 0",upper,69.85256107,monte_carlo,0.8686
+Fig. 4A,"narrower, Week 1: +",upper,66.12440569,monte_carlo,0.8958
+Fig. 4A,"narrower, Week 1: ++",upper,62.30363563,monte_carlo,0.7036
+Fig. 4A,"narrower, Week 1: +++",upper,60.68906197,monte_carlo,0.9506
+Fig. 4A,"broader, Week 1: 0",upper,73.84415239,monte_carlo,1.002
+Fig. 4A,"broader, Week 1: +",upper,67.87158152,monte_carlo,0.8616
+Fig. 4A,"broader, Week 1: ++",upper,65.82815253,monte_carlo,1.057
+Fig. 4A,"broader, Week 1: +++",upper,65.12127197,monte_carlo,0.6475
+Fig. 4A,"agesex, Week 1: 0",upper,73.99980623,monte_carlo,0.8557
+Fig. 4A,"agesex, Week 1: +",upper,69.24207764,monte_carlo,0.5733
+Fig. 4A,"agesex, Week 1: ++",upper,64.6975201,monte_carlo,1.112
+Fig. 4A,"agesex, Week 1: +++",upper,63.32044005,monte_carlo,0.8845
+Fig. 4A,"oneeye, Week 1: 0",upper,71.98633176,monte_carlo,1.053
+Fig. 4A,"oneeye, Week 1: +",upper,68.07320848,monte_carlo,1.001
+Fig. 4A,"oneeye, Week 1: ++",upper,66.37702518,monte_carlo,0.3945
+Fig. 4A,"oneeye, Week 1: +++",upper,64.2957353,monte_carlo,0.3239
+Fig. 4A,"main, Week 1: 0",upper,72.6102057,monte_carlo,1.39
+Fig. 4A,"main, Week 1: +",upper,68.32145635,monte_carlo,0.6593
+Fig. 4A,"main, Week 1: ++",upper,64.47917394,monte_carlo,0.3318
+Fig. 4A,"main, Week 1: +++",upper,63.20592295,monte_carlo,0.8193
+Fig. 4A,"interval, Week 1: 0",upper,72.81468445,monte_carlo,0.7226
+Fig. 4A,"interval, Week 1: +",upper,70.06720199,monte_carlo,0.5682
+Fig. 4A,"interval, Week 1: ++",upper,66.44962265,monte_carlo,0.968
+Fig. 4A,"interval, Week 1: +++",upper,63.67306484,monte_carlo,0.3788
+Fig. 4B,"narrower, Week 1: 0",median,59.65307437,monte_carlo,0.7281
+Fig. 4B,"narrower, Week 1: +",median,60.235389,monte_carlo,0.333
+Fig. 4B,"narrower, Week 1: ++",median,49.55228281,monte_carlo,0.2822
+Fig. 4B,"narrower, Week 1: +++",median,26.30017375,monte_carlo,0.4216
+Fig. 4B,"broader, Week 1: 0",median,82.21448385,monte_carlo,0.9832
+Fig. 4B,"broader, Week 1: +",median,63.33004576,monte_carlo,0.2895
+Fig. 4B,"broader, Week 1: ++",median,50.28812987,monte_carlo,0.3189
+Fig. 4B,"broader, Week 1: +++",median,16.67559929,monte_carlo,0.3328
+Fig. 4B,"agesex, Week 1: 0",median,74.22400696,monte_carlo,0.5858
+Fig. 4B,"agesex, Week 1: +",median,71.02108713,monte_carlo,0.3847
+Fig. 4B,"agesex, Week 1: ++",median,48.96944538,monte_carlo,0.3343
+Fig. 4B,"agesex, Week 1: +++",median,12.75481522,monte_carlo,0.2563
+Fig. 4B,"oneeye, Week 1: 0",median,68.78624246,monte_carlo,1.137
+Fig. 4B,"oneeye, Week 1: +",median,58.41805208,monte_carlo,0.453
+Fig. 4B,"oneeye, Week 1: ++",median,54.12565281,monte_carlo,0.2682
+Fig. 4B,"oneeye, Week 1: +++",median,17.35551129,monte_carlo,0.4508
+Fig. 4B,"main, Week 1: 0",median,72.08480492,monte_carlo,0.7561
+Fig. 4B,"main, Week 1: +",median,62.65690657,monte_carlo,0.3573
+Fig. 4B,"main, Week 1: ++",median,50.287001,monte_carlo,0.3494
+Fig. 4B,"main, Week 1: +++",median,19.08942875,monte_carlo,0.349
+Fig. 4B,"narrower, Week 1: 0",lower,32.82923553,monte_carlo,2.097
+Fig. 4B,"narrower, Week 1: +",lower,41.77658079,monte_carlo,0.7327
+Fig. 4B,"narrower, Week 1: ++",lower,33.32515897,monte_carlo,0.6544
+Fig. 4B,"narrower, Week 1: +++",lower,7.274468888,monte_carlo,1.038
+Fig. 4B,"broader, Week 1: 0",lower,42.60365376,monte_carlo,1.591
+Fig. 4B,"broader, Week 1: +",lower,42.53623511,monte_carlo,0.6826
+Fig. 4B,"broader, Week 1: ++",lower,34.28371642,monte_carlo,0.6036
+Fig. 4B,"broader, Week 1: +++",lower,3.372012668,monte_carlo,0.3434
+Fig. 4B,"agesex, Week 1: 0",lower,42.61543664,monte_carlo,1.441
+Fig. 4B,"agesex, Week 1: +",lower,48.24172208,monte_carlo,1.157
+Fig. 4B,"agesex, Week 1: ++",lower,31.95096649,monte_carlo,0.5082
+Fig. 4B,"agesex, Week 1: +++",lower,3.305403703,monte_carlo,0.2153
+Fig. 4B,"oneeye, Week 1: 0",lower,33.22327647,monte_carlo,0.902
+Fig. 4B,"oneeye, Week 1: +",lower,36.78531452,monte_carlo,1.628
+Fig. 4B,"oneeye, Week 1: ++",lower,36.36624543,monte_carlo,0.7251
+Fig. 4B,"oneeye, Week 1: +++",lower,3.825722823,monte_carlo,0.3759
+Fig. 4B,"main, Week 1: 0",lower,34.71804242,monte_carlo,1.151
+Fig. 4B,"main, Week 1: +",lower,40.45829851,monte_carlo,1.028
+Fig. 4B,"main, Week 1: ++",lower,34.43487967,monte_carlo,0.5069
+Fig. 4B,"main, Week 1: +++",lower,4.478988212,monte_carlo,0.3347
+Fig. 4B,"narrower, Week 1: 0",upper,81.77511696,monte_carlo,0.6545
+Fig. 4B,"narrower, Week 1: +",upper,78.28877285,monte_carlo,0.8326
+Fig. 4B,"narrower, Week 1: ++",upper,66.59303009,monte_carlo,0.6581
+Fig. 4B,"narrower, Week 1: +++",upper,56.66043589,monte_carlo,2.105
+Fig. 4B,"broader, Week 1: 0",upper,98.73986546,monte_carlo,0.6356
+Fig. 4B,"broader, Week 1: +",upper,80.90237384,monte_carlo,0.5696
+Fig. 4B,"broader, Week 1: ++",upper,69.17732039,monte_carlo,0.5723
+Fig. 4B,"broader, Week 1: +++",upper,46.19036288,monte_carlo,1.947
+Fig. 4B,"agesex, Week 1: 0",upper,93.25543478,monte_carlo,0.7165
+Fig. 4B,"agesex, Week 1: +",upper,85.3792232,monte_carlo,0.6189
+Fig. 4B,"agesex, Week 1: ++",upper,65.60418437,monte_carlo,0.564
+Fig. 4B,"agesex, Week 1: +++",upper,36.77096385,monte_carlo,1.887
+Fig. 4B,"oneeye, Week 1: 0",upper,91.88496908,monte_carlo,0.798
+Fig. 4B,"oneeye, Week 1: +",upper,76.68511561,monte_carlo,0.5472
+Fig. 4B,"oneeye, Week 1: ++",upper,72.23456193,monte_carlo,0.6956
+Fig. 4B,"oneeye, Week 1: +++",upper,47.56868166,monte_carlo,1.752
+Fig. 4B,"main, Week 1: 0",upper,93.6587103,monte_carlo,0.5233
+Fig. 4B,"main, Week 1: +",upper,80.48289106,monte_carlo,0.6153
+Fig. 4B,"main, Week 1: ++",upper,67.28360547,monte_carlo,0.8549
+Fig. 4B,"main, Week 1: +++",upper,50.65358095,monte_carlo,1.696
+Fig. 5A,"narrower, Responders",median,-0.1167984369,monte_carlo,2.881e-4
+Fig. 5A,"narrower, Non-responders",median,-0.01826487905,monte_carlo,5.275e-4
+Fig. 5A,"narrower, Difference",median,-0.09880703004,monte_carlo,9.667e-4
+Fig. 5A,"broader, Responders",median,-0.1192229129,monte_carlo,3.496e-4
+Fig. 5A,"broader, Non-responders",median,-0.01698874878,monte_carlo,5.435e-4
+Fig. 5A,"broader, Difference",median,-0.101834464,monte_carlo,0.0013
+Fig. 5A,"agesex, Responders",median,-0.1196155013,monte_carlo,2.922e-4
+Fig. 5A,"agesex, Non-responders",median,-0.009903346774,monte_carlo,7.437e-4
+Fig. 5A,"agesex, Difference",median,-0.1093607241,monte_carlo,0.00136
+Fig. 5A,"oneeye, Responders",median,-0.118205055,monte_carlo,3.274e-4
+Fig. 5A,"oneeye, Non-responders",median,-0.01592110597,monte_carlo,3.959e-4
+Fig. 5A,"oneeye, Difference",median,-0.1021506475,monte_carlo,0.001183
+Fig. 5A,"lines, Responders",median,-0.09777510568,monte_carlo,5.067e-4
+Fig. 5A,"lines, Non-responders",median,-0.02962023597,monte_carlo,6.413e-4
+Fig. 5A,"lines, Difference",median,-0.06732920647,monte_carlo,0.001013
+Fig. 5A,"main, Responders",median,-0.1182649486,monte_carlo,3.656e-4
+Fig. 5A,"main, Non-responders",median,-0.0172033779,monte_carlo,4.568e-4
+Fig. 5A,"main, Difference",median,-0.101246073,monte_carlo,0.001399
+Fig. 5A,"modal, Responders",median,-0.1225379639,monte_carlo,5.443e-4
+Fig. 5A,"modal, Non-responders",median,-0.01647198211,monte_carlo,4.596e-4
+Fig. 5A,"modal, Difference",median,-0.105971057,monte_carlo,9.487e-4
+Fig. 5A,"narrower, Responders",lower,-0.1409589762,monte_carlo,8.494e-4
+Fig. 5A,"narrower, Non-responders",lower,-0.04710293772,monte_carlo,8.948e-4
+Fig. 5A,"narrower, Difference",lower,-0.13634616,monte_carlo,0.001087
+Fig. 5A,"broader, Responders",lower,-0.1439763189,monte_carlo,7.065e-4
+Fig. 5A,"broader, Non-responders",lower,-0.04724340781,monte_carlo,8.136e-4
+Fig. 5A,"broader, Difference",lower,-0.1419130219,monte_carlo,8.609e-4
+Fig. 5A,"agesex, Responders",lower,-0.1445739626,monte_carlo,7.637e-4
+Fig. 5A,"agesex, Non-responders",lower,-0.03871817294,monte_carlo,8.778e-4
+Fig. 5A,"agesex, Difference",lower,-0.1481646068,monte_carlo,9.903e-4
+Fig. 5A,"oneeye, Responders",lower,-0.1427567579,monte_carlo,6.926e-4
+Fig. 5A,"oneeye, Non-responders",lower,-0.04591281203,monte_carlo,6.985e-4
+Fig. 5A,"oneeye, Difference",lower,-0.1436184174,monte_carlo,8.878e-4
+Fig. 5A,"lines, Responders",lower,-0.119663674,monte_carlo,0.001657
+Fig. 5A,"lines, Non-responders",lower,-0.05824428647,monte_carlo,0.001321
+Fig. 5A,"lines, Difference",lower,-0.1048134279,monte_carlo,0.001208
+Fig. 5A,"main, Responders",lower,-0.143263478,monte_carlo,6.53e-4
+Fig. 5A,"main, Non-responders",lower,-0.04626832283,monte_carlo,9.659e-4
+Fig. 5A,"main, Difference",lower,-0.1412897854,monte_carlo,8.1e-4
+Fig. 5A,"modal, Responders",lower,-0.1473372774,monte_carlo,6.488e-4
+Fig. 5A,"modal, Non-responders",lower,-0.04424152033,monte_carlo,6.488e-4
+Fig. 5A,"modal, Difference",lower,-0.1430471458,monte_carlo,0.001388
+Fig. 5A,"narrower, Responders",upper,-0.09344668625,monte_carlo,5.679e-4
+Fig. 5A,"narrower, Non-responders",upper,0.01111103913,monte_carlo,6.424e-4
+Fig. 5A,"narrower, Difference",upper,-0.05970967678,monte_carlo,0.001106
+Fig. 5A,"broader, Responders",upper,-0.09452764032,monte_carlo,5.213e-4
+Fig. 5A,"broader, Non-responders",upper,0.0131858501,monte_carlo,8.232e-4
+Fig. 5A,"broader, Difference",upper,-0.06355279657,monte_carlo,0.001048
+Fig. 5A,"agesex, Responders",upper,-0.09517617922,monte_carlo,7.711e-4
+Fig. 5A,"agesex, Non-responders",upper,0.01904622809,monte_carlo,7.701e-4
+Fig. 5A,"agesex, Difference",upper,-0.07138605027,monte_carlo,0.001346
+Fig. 5A,"oneeye, Responders",upper,-0.09258787451,monte_carlo,7.743e-4
+Fig. 5A,"oneeye, Non-responders",upper,0.01691361035,monte_carlo,8.932e-4
+Fig. 5A,"oneeye, Difference",upper,-0.06225847954,monte_carlo,0.001455
+Fig. 5A,"lines, Responders",upper,-0.07511097001,monte_carlo,0.001326
+Fig. 5A,"lines, Non-responders",upper,-4.858279148e-4,monte_carlo,7.517e-4
+Fig. 5A,"lines, Difference",upper,-0.03287999576,monte_carlo,0.002688
+Fig. 5A,"main, Responders",upper,-0.09521006218,monte_carlo,3.886e-4
+Fig. 5A,"main, Non-responders",upper,0.01358730626,monte_carlo,7.443e-4
+Fig. 5A,"main, Difference",upper,-0.06302563033,monte_carlo,7.06e-4
+Fig. 5A,"modal, Responders",upper,-0.09885743955,monte_carlo,6.059e-4
+Fig. 5A,"modal, Non-responders",upper,0.009917559766,monte_carlo,9.948e-4
+Fig. 5A,"modal, Difference",upper,-0.07032363928,monte_carlo,0.002302
+Fig. 5B,"narrower, Responders",median,52.34228704,monte_carlo,0.161
+Fig. 5B,"narrower, Non-responders",median,31.21728963,monte_carlo,0.1806
+Fig. 5B,"narrower, Difference",median,20.82460471,monte_carlo,0.2517
+Fig. 5B,"broader, Responders",median,62.22119539,monte_carlo,0.192
+Fig. 5B,"broader, Non-responders",median,25.32259836,monte_carlo,0.2191
+Fig. 5B,"broader, Difference",median,36.40250317,monte_carlo,0.3297
+Fig. 5B,"agesex, Responders",median,59.93538462,monte_carlo,0.1828
+Fig. 5B,"agesex, Non-responders",median,26.043806880000002,monte_carlo,0.1888
+Fig. 5B,"agesex, Difference",median,33.58067631,monte_carlo,0.2786
+Fig. 5B,"oneeye, Responders",median,59.52082246,monte_carlo,0.1884
+Fig. 5B,"oneeye, Non-responders",median,29.64506404,monte_carlo,0.1938
+Fig. 5B,"oneeye, Difference",median,29.76900858,monte_carlo,0.2367
+Fig. 5B,"modal, Responders",median,60.30683571,monte_carlo,0.2417
+Fig. 5B,"modal, Non-responders",median,26.52849915,monte_carlo,0.3247
+Fig. 5B,"modal, Difference",median,33.21317289,monte_carlo,0.4445
+Fig. 5B,"main, Responders",median,58.52409029,monte_carlo,0.1769
+Fig. 5B,"main, Non-responders",median,27.33496298,monte_carlo,0.2109
+Fig. 5B,"main, Difference",median,30.78527016,monte_carlo,0.2968
+Fig. 5B,"narrower, Responders",lower,39.47398857,monte_carlo,0.3068
+Fig. 5B,"narrower, Non-responders",lower,17.77359492,monte_carlo,0.3625
+Fig. 5B,"narrower, Difference",lower,1.066782486,monte_carlo,0.5723
+Fig. 5B,"broader, Responders",lower,47.56480342,monte_carlo,0.3924
+Fig. 5B,"broader, Non-responders",lower,12.05255289,monte_carlo,0.188
+Fig. 5B,"broader, Difference",lower,14.31438503,monte_carlo,0.4692
+Fig. 5B,"agesex, Responders",lower,45.51486453,monte_carlo,0.2844
+Fig. 5B,"agesex, Non-responders",lower,13.13897464,monte_carlo,0.263
+Fig. 5B,"agesex, Difference",lower,13.03549566,monte_carlo,0.5792
+Fig. 5B,"oneeye, Responders",lower,44.89632106,monte_carlo,0.4569
+Fig. 5B,"oneeye, Non-responders",lower,14.82967733,monte_carlo,0.3274
+Fig. 5B,"oneeye, Difference",lower,8.09282955,monte_carlo,0.6658
+Fig. 5B,"modal, Responders",lower,45.61056971,monte_carlo,0.8936
+Fig. 5B,"modal, Non-responders",lower,13.32230843,monte_carlo,0.3575
+Fig. 5B,"modal, Difference",lower,11.91322713,monte_carlo,1.078
+Fig. 5B,"main, Responders",lower,44.68055129,monte_carlo,0.3378
+Fig. 5B,"main, Non-responders",lower,14.07080843,monte_carlo,0.2944
+Fig. 5B,"main, Difference",lower,9.652758186,monte_carlo,0.635
+Fig. 5B,"narrower, Responders",upper,65.96251694,monte_carlo,0.294
+Fig. 5B,"narrower, Non-responders",upper,47.7843378,monte_carlo,0.5092
+Fig. 5B,"narrower, Difference",upper,39.35138213,monte_carlo,0.3908
+Fig. 5B,"broader, Responders",upper,75.73985701,monte_carlo,0.4011
+Fig. 5B,"broader, Non-responders",upper,42.5983966,monte_carlo,0.5289
+Fig. 5B,"broader, Difference",upper,56.31325094,monte_carlo,0.3823
+Fig. 5B,"agesex, Responders",upper,73.52335492,monte_carlo,0.3364
+Fig. 5B,"agesex, Non-responders",upper,42.38702609,monte_carlo,0.5539
+Fig. 5B,"agesex, Difference",upper,52.3361195,monte_carlo,0.3144
+Fig. 5B,"oneeye, Responders",upper,72.71716702,monte_carlo,0.3189
+Fig. 5B,"oneeye, Non-responders",upper,47.4791684,monte_carlo,0.7401
+Fig. 5B,"oneeye, Difference",upper,49.85546398,monte_carlo,0.4165
+Fig. 5B,"modal, Responders",upper,73.29274647,monte_carlo,0.5707
+Fig. 5B,"modal, Non-responders",upper,43.09249353,monte_carlo,0.8427
+Fig. 5B,"modal, Difference",upper,52.21811672,monte_carlo,0.5365
+Fig. 5B,"main, Responders",upper,71.90081245,monte_carlo,0.3328
+Fig. 5B,"main, Non-responders",upper,45.00293754,monte_carlo,0.4918
+Fig. 5B,"main, Difference",upper,49.46464059,monte_carlo,0.3665
+legend,"odds ratio of a better line, Responders",median,31.65142879,monte_carlo,0.3539
+legend,"odds ratio of a better line, Non-responders",median,2.781715157,monte_carlo,0.03762
+legend,"odds ratio of a better line, ratio",median,11.41977207,monte_carlo,0.3585
+legend,"odds ratio of a better line, Responders",lower,13.4943161,monte_carlo,0.2685
+legend,"odds ratio of a better line, Non-responders",lower,1.009231703,monte_carlo,0.02008
+legend,"odds ratio of a better line, ratio",lower,3.124270121,monte_carlo,0.1275
+legend,"odds ratio of a better line, Responders",upper,73.749822,monte_carlo,2.724
+legend,"odds ratio of a better line, Non-responders",upper,7.600705699,monte_carlo,0.3601
+legend,"odds ratio of a better line, ratio",upper,38.5940863,monte_carlo,1.22

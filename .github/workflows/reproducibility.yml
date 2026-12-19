@@ -1,0 +1,43 @@
+# The container on two hosts: all values, figures and tables have to be identical (SHA-256) to expected/demo,
+# and therefore to each other.
+name: reproducible
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --tag analysis .
+      - run: docker save analysis | gzip > image.tar.gz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: image
+          path: image.tar.gz
+          retention-days: 1
+          compression-level: 0
+  run:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 180
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: image
+      - run: gunzip --stdout image.tar.gz | docker load
+      - run: grep --max-count=1 "model name" /proc/cpuinfo
+      - name: Run all scripts with the demo data
+        run: docker run --rm --volume "$PWD/results:/repo/results" analysis
+      - name: Compare with the expected results
+        run: docker run --rm --volume "$PWD/results:/repo/results" --entrypoint Rscript analysis tools/compare_results.R --exact

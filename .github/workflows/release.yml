@@ -1,0 +1,41 @@
+# A tag v1.0.0, v1.0.1, ... : all checks, then a GitHub release with the container, as a package of the
+# repository (ghcr.io) and as a file that still works if the package is gone.
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: read
+jobs:
+  runs:
+    uses: ./.github/workflows/run-demo.yml
+  reproducible:
+    uses: ./.github/workflows/reproducibility.yml
+  rules:
+    uses: ./.github/workflows/repo-rules.yml
+  release:
+    needs: [runs, reproducible, rules]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      packages: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: image
+      - run: gunzip --stdout image.tar.gz | docker load
+      - name: Push the image
+        run: |
+          image="ghcr.io/${GITHUB_REPOSITORY,,}:$TAG"
+          echo "$GH_TOKEN" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+          docker tag analysis "$image"
+          docker push "$image"
+      - name: Create the release
+        run: |
+          mv image.tar.gz "container-$TAG.tar.gz"
+          gh release create "$TAG" "container-$TAG.tar.gz" --repo "$GITHUB_REPOSITORY" --title "$TAG" \
+            --notes "Analysis code and container. How to run it: README.md."

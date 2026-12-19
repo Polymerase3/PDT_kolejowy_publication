@@ -1,0 +1,541 @@
+panel,label,statistic,value,type,mcse
+demographics,all,eyes,79,exact,NA
+demographics,all,patients,74,exact,NA
+demographics,all,patients with both eyes,5,exact,NA
+demographics,all,"age, n",71,exact,NA
+demographics,all,"sex, n",72,exact,NA
+demographics,all,men,49,exact,NA
+demographics,all,right eyes,36,exact,NA
+demographics,age,median,47.933,exact,NA
+demographics,age,Q1,41.961,exact,NA
+demographics,age,Q3,53.4145,exact,NA
+measurements,"logmar, baseline",n,78,exact,NA
+measurements,"logmar, baseline",median,0.3010299957,exact,NA
+measurements,"logmar, baseline",Q1,0.2218487496,exact,NA
+measurements,"logmar, baseline",Q3,0.3979400087,exact,NA
+measurements,"logmar, week1",n,74,exact,NA
+measurements,"logmar, week1",median,0.3010299957,exact,NA
+measurements,"logmar, week1",Q1,0.2218487496,exact,NA
+measurements,"logmar, week1",Q3,0.3979400087,exact,NA
+measurements,"logmar, month1",n,72,exact,NA
+measurements,"logmar, month1",median,0.2218487496,exact,NA
+measurements,"logmar, month1",Q1,0.15490196,exact,NA
+measurements,"logmar, month1",Q3,0.3010299957,exact,NA
+measurements,"logmar, month3",n,72,exact,NA
+measurements,"logmar, month3",median,0.2218487496,exact,NA
+measurements,"logmar, month3",Q1,0.15490196,exact,NA
+measurements,"logmar, month3",Q3,0.3010299957,exact,NA
+measurements,"logmar, month6",n,71,exact,NA
+measurements,"logmar, month6",median,0.2218487496,exact,NA
+measurements,"logmar, month6",Q1,0.15490196,exact,NA
+measurements,"logmar, month6",Q3,0.3010299957,exact,NA
+measurements,"cst, baseline",n,79,exact,NA
+measurements,"cst, baseline",median,320.484,exact,NA
+measurements,"cst, baseline",Q1,306.9265,exact,NA
+measurements,"cst, baseline",Q3,358.7785,exact,NA
+measurements,"cst, week1",n,72,exact,NA
+measurements,"cst, week1",median,324.1065,exact,NA
+measurements,"cst, week1",Q1,290.394,exact,NA
+measurements,"cst, week1",Q3,354.284,exact,NA
+measurements,"cst, month1",n,71,exact,NA
+measurements,"cst, month1",median,318.344,exact,NA
+measurements,"cst, month1",Q1,252.8585,exact,NA
+measurements,"cst, month1",Q3,360.7915,exact,NA
+measurements,"cst, month3",n,72,exact,NA
+measurements,"cst, month3",median,280.346,exact,NA
+measurements,"cst, month3",Q1,236.255,exact,NA
+measurements,"cst, month3",Q3,325.61475,exact,NA
+measurements,"cst, month6",n,70,exact,NA
+measurements,"cst, month6",median,281.735,exact,NA
+measurements,"cst, month6",Q1,234.832,exact,NA
+measurements,"cst, month6",Q3,336.559,exact,NA
+measurements,"cst_min, baseline",n,79,exact,NA
+measurements,"cst_min, baseline",median,293.868,exact,NA
+measurements,"cst_min, baseline",Q1,271.581,exact,NA
+measurements,"cst_min, baseline",Q3,324.316,exact,NA
+measurements,"cst_min, week1",n,72,exact,NA
+measurements,"cst_min, week1",median,292.717,exact,NA
+measurements,"cst_min, week1",Q1,259.03775,exact,NA
+measurements,"cst_min, week1",Q3,328.62275,exact,NA
+measurements,"cst_min, month1",n,71,exact,NA
+measurements,"cst_min, month1",median,294.295,exact,NA
+measurements,"cst_min, month1",Q1,221.7425,exact,NA
+measurements,"cst_min, month1",Q3,334.2745,exact,NA
+measurements,"cst_min, month3",n,72,exact,NA
+measurements,"cst_min, month3",median,254.094,exact,NA
+measurements,"cst_min, month3",Q1,213.01875,exact,NA
+measurements,"cst_min, month3",Q3,305.676,exact,NA
+measurements,"cst_min, month6",n,70,exact,NA
+measurements,"cst_min, month6",median,252.555,exact,NA
+measurements,"cst_min, month6",Q1,206.55175,exact,NA
+measurements,"cst_min, month6",Q3,307.795,exact,NA
+measurements,"wmv, baseline",n,79,exact,NA
+measurements,"wmv, baseline",median,8.453,exact,NA
+measurements,"wmv, baseline",Q1,8.176,exact,NA
+measurements,"wmv, baseline",Q3,8.643,exact,NA
+measurements,"wmv, week1",n,72,exact,NA
+measurements,"wmv, week1",median,8.399,exact,NA
+measurements,"wmv, week1",Q1,8.2045,exact,NA
+measurements,"wmv, week1",Q3,8.62075,exact,NA
+measurements,"wmv, month1",n,71,exact,NA
+measurements,"wmv, month1",median,8.311,exact,NA
+measurements,"wmv, month1",Q1,7.989,exact,NA
+measurements,"wmv, month1",Q3,8.6465,exact,NA
+measurements,"wmv, month3",n,72,exact,NA
+measurements,"wmv, month3",median,8.1965,exact,NA
+measurements,"wmv, month3",Q1,7.9815,exact,NA
+measurements,"wmv, month3",Q3,8.41825,exact,NA
+measurements,"wmv, month6",n,70,exact,NA
+measurements,"wmv, month6",median,8.2325,exact,NA
+measurements,"wmv, month6",Q1,7.91925,exact,NA
+measurements,"wmv, month6",Q3,8.49975,exact,NA
+measurements,"cct, baseline",n,79,exact,NA
+measurements,"cct, baseline",median,418.953,exact,NA
+measurements,"cct, baseline",Q1,376.0785,exact,NA
+measurements,"cct, baseline",Q3,463.121,exact,NA
+measurements,"cct, week1",n,72,exact,NA
+measurements,"cct, week1",median,402.9275,exact,NA
+measurements,"cct, week1",Q1,358.0685,exact,NA
+measurements,"cct, week1",Q3,441.2015,exact,NA
+measurements,"cct, month1",n,71,exact,NA
+measurements,"cct, month1",median,384.247,exact,NA
+measurements,"cct, month1",Q1,344.4265,exact,NA
+measurements,"cct, month1",Q3,433.828,exact,NA
+measurements,"cct, month3",n,72,exact,NA
+measurements,"cct, month3",median,380.086,exact,NA
+measurements,"cct, month3",Q1,334.654,exact,NA
+measurements,"cct, month3",Q3,418.9285,exact,NA
+measurements,"cct, month6",n,70,exact,NA
+measurements,"cct, month6",median,375.6955,exact,NA
+measurements,"cct, month6",Q1,332.898,exact,NA
+measurements,"cct, month6",Q3,416.36575,exact,NA
+measurements,"mv, baseline",n,72,exact,NA
+measurements,"mv, baseline",median,22.2675,exact,NA
+measurements,"mv, baseline",Q1,19.7535,exact,NA
+measurements,"mv, baseline",Q3,24.18425,exact,NA
+measurements,"mv, week1",n,68,exact,NA
+measurements,"mv, week1",median,20.702,exact,NA
+measurements,"mv, week1",Q1,17.933,exact,NA
+measurements,"mv, week1",Q3,23.363,exact,NA
+measurements,"mv, month1",n,67,exact,NA
+measurements,"mv, month1",median,20.515,exact,NA
+measurements,"mv, month1",Q1,17.592,exact,NA
+measurements,"mv, month1",Q3,23.302,exact,NA
+measurements,"mv, month3",n,67,exact,NA
+measurements,"mv, month3",median,19.262,exact,NA
+measurements,"mv, month3",Q1,17.8465,exact,NA
+measurements,"mv, month3",Q3,22.692,exact,NA
+measurements,"mv, month6",n,65,exact,NA
+measurements,"mv, month6",median,19.529,exact,NA
+measurements,"mv, month6",Q1,18.202,exact,NA
+measurements,"mv, month6",Q3,22.272,exact,NA
+measurements,"mt, baseline",n,72,exact,NA
+measurements,"mt, baseline",median,10.911,exact,NA
+measurements,"mt, baseline",Q1,9.26775,exact,NA
+measurements,"mt, baseline",Q3,12.19575,exact,NA
+measurements,"mt, week1",n,68,exact,NA
+measurements,"mt, week1",median,9.6435,exact,NA
+measurements,"mt, week1",Q1,7.82425,exact,NA
+measurements,"mt, week1",Q3,10.8185,exact,NA
+measurements,"mt, month1",n,67,exact,NA
+measurements,"mt, month1",median,9.714,exact,NA
+measurements,"mt, month1",Q1,7.946,exact,NA
+measurements,"mt, month1",Q3,11.232,exact,NA
+measurements,"mt, month3",n,67,exact,NA
+measurements,"mt, month3",median,9.323,exact,NA
+measurements,"mt, month3",Q1,7.415,exact,NA
+measurements,"mt, month3",Q3,10.465,exact,NA
+measurements,"mt, month6",n,65,exact,NA
+measurements,"mt, month6",median,8.844,exact,NA
+measurements,"mt, month6",Q1,7.485,exact,NA
+measurements,"mt, month6",Q3,10.648,exact,NA
+measurements,"mv_mt, baseline",n,72,exact,NA
+measurements,"mv_mt, baseline",median,11.569,exact,NA
+measurements,"mv_mt, baseline",Q1,10.02225,exact,NA
+measurements,"mv_mt, baseline",Q3,13.0515,exact,NA
+measurements,"mv_mt, week1",n,68,exact,NA
+measurements,"mv_mt, week1",median,11.535,exact,NA
+measurements,"mv_mt, week1",Q1,9.85825,exact,NA
+measurements,"mv_mt, week1",Q3,13.16475,exact,NA
+measurements,"mv_mt, month1",n,67,exact,NA
+measurements,"mv_mt, month1",median,11.441,exact,NA
+measurements,"mv_mt, month1",Q1,9.3105,exact,NA
+measurements,"mv_mt, month1",Q3,12.77,exact,NA
+measurements,"mv_mt, month3",n,67,exact,NA
+measurements,"mv_mt, month3",median,10.762,exact,NA
+measurements,"mv_mt, month3",Q1,9.0275,exact,NA
+measurements,"mv_mt, month3",Q3,12.2395,exact,NA
+measurements,"mv_mt, month6",n,65,exact,NA
+measurements,"mv_mt, month6",median,11.169,exact,NA
+measurements,"mv_mt, month6",Q1,9.105,exact,NA
+measurements,"mv_mt, month6",Q3,12.928,exact,NA
+measurements,"mbr, baseline",n,72,exact,NA
+measurements,"mbr, baseline",median,12.8515,exact,NA
+measurements,"mbr, baseline",Q1,10.9485,exact,NA
+measurements,"mbr, baseline",Q3,14.425,exact,NA
+measurements,"mbr, week1",n,68,exact,NA
+measurements,"mbr, week1",median,11.992,exact,NA
+measurements,"mbr, week1",Q1,9.64225,exact,NA
+measurements,"mbr, week1",Q3,13.6325,exact,NA
+measurements,"mbr, month1",n,67,exact,NA
+measurements,"mbr, month1",median,11.715,exact,NA
+measurements,"mbr, month1",Q1,9.853,exact,NA
+measurements,"mbr, month1",Q3,12.7615,exact,NA
+measurements,"mbr, month3",n,67,exact,NA
+measurements,"mbr, month3",median,11.185,exact,NA
+measurements,"mbr, month3",Q1,9.929,exact,NA
+measurements,"mbr, month3",Q3,13.2455,exact,NA
+measurements,"mbr, month6",n,65,exact,NA
+measurements,"mbr, month6",median,10.894,exact,NA
+measurements,"mbr, month6",Q1,9.686,exact,NA
+measurements,"mbr, month6",Q3,12.754,exact,NA
+measurements,"fluctuation, baseline",n,72,exact,NA
+measurements,"fluctuation, baseline",median,12.8315,exact,NA
+measurements,"fluctuation, baseline",Q1,11.6675,exact,NA
+measurements,"fluctuation, baseline",Q3,14.759,exact,NA
+measurements,"fluctuation, week1",n,68,exact,NA
+measurements,"fluctuation, week1",median,12.8405,exact,NA
+measurements,"fluctuation, week1",Q1,11.38725,exact,NA
+measurements,"fluctuation, week1",Q3,14.09,exact,NA
+measurements,"fluctuation, month1",n,67,exact,NA
+measurements,"fluctuation, month1",median,12.515,exact,NA
+measurements,"fluctuation, month1",Q1,11.063,exact,NA
+measurements,"fluctuation, month1",Q3,14.398,exact,NA
+measurements,"fluctuation, month3",n,67,exact,NA
+measurements,"fluctuation, month3",median,12.726,exact,NA
+measurements,"fluctuation, month3",Q1,11.458,exact,NA
+measurements,"fluctuation, month3",Q3,13.8415,exact,NA
+measurements,"fluctuation, month6",n,65,exact,NA
+measurements,"fluctuation, month6",median,12.209,exact,NA
+measurements,"fluctuation, month6",Q1,10.977,exact,NA
+measurements,"fluctuation, month6",Q3,14.451,exact,NA
+measurements,"skew, baseline",n,72,exact,NA
+measurements,"skew, baseline",median,11.1975,exact,NA
+measurements,"skew, baseline",Q1,10.4415,exact,NA
+measurements,"skew, baseline",Q3,12.258,exact,NA
+measurements,"skew, week1",n,68,exact,NA
+measurements,"skew, week1",median,11.339,exact,NA
+measurements,"skew, week1",Q1,10.24025,exact,NA
+measurements,"skew, week1",Q3,12.49875,exact,NA
+measurements,"skew, month1",n,67,exact,NA
+measurements,"skew, month1",median,11.622,exact,NA
+measurements,"skew, month1",Q1,10.393,exact,NA
+measurements,"skew, month1",Q3,12.482,exact,NA
+measurements,"skew, month3",n,67,exact,NA
+measurements,"skew, month3",median,11.233,exact,NA
+measurements,"skew, month3",Q1,10.4545,exact,NA
+measurements,"skew, month3",Q3,12.52,exact,NA
+measurements,"skew, month6",n,65,exact,NA
+measurements,"skew, month6",median,11.358,exact,NA
+measurements,"skew, month6",Q1,10.606,exact,NA
+measurements,"skew, month6",Q3,12.552,exact,NA
+measurements,"bos, baseline",n,72,exact,NA
+measurements,"bos, baseline",median,77.3165,exact,NA
+measurements,"bos, baseline",Q1,73.54775,exact,NA
+measurements,"bos, baseline",Q3,79.66025,exact,NA
+measurements,"bos, week1",n,68,exact,NA
+measurements,"bos, week1",median,77.0445,exact,NA
+measurements,"bos, week1",Q1,74.28975,exact,NA
+measurements,"bos, week1",Q3,79.62925,exact,NA
+measurements,"bos, month1",n,67,exact,NA
+measurements,"bos, month1",median,76.917,exact,NA
+measurements,"bos, month1",Q1,73.366,exact,NA
+measurements,"bos, month1",Q3,79.659,exact,NA
+measurements,"bos, month3",n,67,exact,NA
+measurements,"bos, month3",median,76.891,exact,NA
+measurements,"bos, month3",Q1,74.375,exact,NA
+measurements,"bos, month3",Q3,79.604,exact,NA
+measurements,"bos, month6",n,65,exact,NA
+measurements,"bos, month6",median,77.024,exact,NA
+measurements,"bos, month6",Q1,73.173,exact,NA
+measurements,"bos, month6",Q3,79.741,exact,NA
+measurements,"bot, baseline",n,72,exact,NA
+measurements,"bot, baseline",median,51.127,exact,NA
+measurements,"bot, baseline",Q1,48.21125,exact,NA
+measurements,"bot, baseline",Q3,52.9445,exact,NA
+measurements,"bot, week1",n,68,exact,NA
+measurements,"bot, week1",median,50.799,exact,NA
+measurements,"bot, week1",Q1,47.4105,exact,NA
+measurements,"bot, week1",Q3,52.778,exact,NA
+measurements,"bot, month1",n,67,exact,NA
+measurements,"bot, month1",median,50.019,exact,NA
+measurements,"bot, month1",Q1,48.243,exact,NA
+measurements,"bot, month1",Q3,52.738,exact,NA
+measurements,"bot, month3",n,67,exact,NA
+measurements,"bot, month3",median,51.745,exact,NA
+measurements,"bot, month3",Q1,47.94,exact,NA
+measurements,"bot, month3",Q3,53.2445,exact,NA
+measurements,"bot, month6",n,65,exact,NA
+measurements,"bot, month6",median,50.342,exact,NA
+measurements,"bot, month6",Q1,47.571,exact,NA
+measurements,"bot, month6",Q3,52.161,exact,NA
+measurements,"rr, baseline",n,72,exact,NA
+measurements,"rr, baseline",median,12.7945,exact,NA
+measurements,"rr, baseline",Q1,12.131,exact,NA
+measurements,"rr, baseline",Q3,13.38175,exact,NA
+measurements,"rr, week1",n,68,exact,NA
+measurements,"rr, week1",median,12.6125,exact,NA
+measurements,"rr, week1",Q1,12.17575,exact,NA
+measurements,"rr, week1",Q3,13.22175,exact,NA
+measurements,"rr, month1",n,67,exact,NA
+measurements,"rr, month1",median,12.644,exact,NA
+measurements,"rr, month1",Q1,11.9975,exact,NA
+measurements,"rr, month1",Q3,13.2085,exact,NA
+measurements,"rr, month3",n,67,exact,NA
+measurements,"rr, month3",median,12.719,exact,NA
+measurements,"rr, month3",Q1,12.0875,exact,NA
+measurements,"rr, month3",Q3,13.4335,exact,NA
+measurements,"rr, month6",n,65,exact,NA
+measurements,"rr, month6",median,12.623,exact,NA
+measurements,"rr, month6",Q1,12.108,exact,NA
+measurements,"rr, month6",Q3,13.293,exact,NA
+measurements,"fr, baseline",n,72,exact,NA
+measurements,"fr, baseline",median,13.147,exact,NA
+measurements,"fr, baseline",Q1,12.506,exact,NA
+measurements,"fr, baseline",Q3,13.6005,exact,NA
+measurements,"fr, week1",n,68,exact,NA
+measurements,"fr, week1",median,13.3635,exact,NA
+measurements,"fr, week1",Q1,12.66275,exact,NA
+measurements,"fr, week1",Q3,13.91575,exact,NA
+measurements,"fr, month1",n,67,exact,NA
+measurements,"fr, month1",median,13.168,exact,NA
+measurements,"fr, month1",Q1,12.4685,exact,NA
+measurements,"fr, month1",Q3,13.7685,exact,NA
+measurements,"fr, month3",n,67,exact,NA
+measurements,"fr, month3",median,12.942,exact,NA
+measurements,"fr, month3",Q1,12.419,exact,NA
+measurements,"fr, month3",Q3,13.5485,exact,NA
+measurements,"fr, month6",n,65,exact,NA
+measurements,"fr, month6",median,13.161,exact,NA
+measurements,"fr, month6",Q1,12.308,exact,NA
+measurements,"fr, month6",Q3,13.698,exact,NA
+measurements,"fai, baseline",n,72,exact,NA
+measurements,"fai, baseline",median,2.3925,exact,NA
+measurements,"fai, baseline",Q1,2.01225,exact,NA
+measurements,"fai, baseline",Q3,2.94275,exact,NA
+measurements,"fai, week1",n,68,exact,NA
+measurements,"fai, week1",median,2.5075,exact,NA
+measurements,"fai, week1",Q1,2.163,exact,NA
+measurements,"fai, week1",Q3,2.98875,exact,NA
+measurements,"fai, month1",n,67,exact,NA
+measurements,"fai, month1",median,2.328,exact,NA
+measurements,"fai, month1",Q1,1.801,exact,NA
+measurements,"fai, month1",Q3,3.0505,exact,NA
+measurements,"fai, month3",n,67,exact,NA
+measurements,"fai, month3",median,2.517,exact,NA
+measurements,"fai, month3",Q1,1.895,exact,NA
+measurements,"fai, month3",Q3,2.9985,exact,NA
+measurements,"fai, month6",n,65,exact,NA
+measurements,"fai, month6",median,2.461,exact,NA
+measurements,"fai, month6",Q1,2.067,exact,NA
+measurements,"fai, month6",Q3,2.978,exact,NA
+measurements,"ati, baseline",n,72,exact,NA
+measurements,"ati, baseline",median,30.793,exact,NA
+measurements,"ati, baseline",Q1,28.43225,exact,NA
+measurements,"ati, baseline",Q3,32.27675,exact,NA
+measurements,"ati, week1",n,68,exact,NA
+measurements,"ati, week1",median,30.054,exact,NA
+measurements,"ati, week1",Q1,27.90725,exact,NA
+measurements,"ati, week1",Q3,31.75225,exact,NA
+measurements,"ati, month1",n,67,exact,NA
+measurements,"ati, month1",median,29.516,exact,NA
+measurements,"ati, month1",Q1,27.121,exact,NA
+measurements,"ati, month1",Q3,32.218,exact,NA
+measurements,"ati, month3",n,67,exact,NA
+measurements,"ati, month3",median,29.728,exact,NA
+measurements,"ati, month3",Q1,27.9875,exact,NA
+measurements,"ati, month3",Q3,31.9335,exact,NA
+measurements,"ati, month6",n,65,exact,NA
+measurements,"ati, month6",median,30.506,exact,NA
+measurements,"ati, month6",Q1,28.452,exact,NA
+measurements,"ati, month6",Q3,32.506,exact,NA
+measurements,"ri, baseline",n,72,exact,NA
+measurements,"ri, baseline",median,0.3385,exact,NA
+measurements,"ri, baseline",Q1,0.301,exact,NA
+measurements,"ri, baseline",Q3,0.38225,exact,NA
+measurements,"ri, week1",n,68,exact,NA
+measurements,"ri, week1",median,0.338,exact,NA
+measurements,"ri, week1",Q1,0.28325,exact,NA
+measurements,"ri, week1",Q3,0.3765,exact,NA
+measurements,"ri, month1",n,67,exact,NA
+measurements,"ri, month1",median,0.348,exact,NA
+measurements,"ri, month1",Q1,0.298,exact,NA
+measurements,"ri, month1",Q3,0.3795,exact,NA
+measurements,"ri, month3",n,67,exact,NA
+measurements,"ri, month3",median,0.334,exact,NA
+measurements,"ri, month3",Q1,0.2955,exact,NA
+measurements,"ri, month3",Q3,0.3835,exact,NA
+measurements,"ri, month6",n,65,exact,NA
+measurements,"ri, month6",median,0.337,exact,NA
+measurements,"ri, month6",Q1,0.286,exact,NA
+measurements,"ri, month6",Q3,0.386,exact,NA
+measurements,"onh_mbr, baseline",n,72,exact,NA
+measurements,"onh_mbr, baseline",median,23.864,exact,NA
+measurements,"onh_mbr, baseline",Q1,21.34625,exact,NA
+measurements,"onh_mbr, baseline",Q3,27.12525,exact,NA
+measurements,"onh_mbr, week1",n,68,exact,NA
+measurements,"onh_mbr, week1",median,24.3145,exact,NA
+measurements,"onh_mbr, week1",Q1,20.61975,exact,NA
+measurements,"onh_mbr, week1",Q3,27.38825,exact,NA
+measurements,"onh_mbr, month1",n,67,exact,NA
+measurements,"onh_mbr, month1",median,23.728,exact,NA
+measurements,"onh_mbr, month1",Q1,20.8285,exact,NA
+measurements,"onh_mbr, month1",Q3,27.009,exact,NA
+measurements,"onh_mbr, month3",n,67,exact,NA
+measurements,"onh_mbr, month3",median,23.173,exact,NA
+measurements,"onh_mbr, month3",Q1,20.521,exact,NA
+measurements,"onh_mbr, month3",Q3,25.8385,exact,NA
+measurements,"onh_mbr, month6",n,65,exact,NA
+measurements,"onh_mbr, month6",median,22.839,exact,NA
+measurements,"onh_mbr, month6",Q1,20.629,exact,NA
+measurements,"onh_mbr, month6",Q3,26.556,exact,NA
+SRF,baseline,n,79,exact,NA
+SRF,week1,n,71,exact,NA
+SRF,month1,n,70,exact,NA
+SRF,month3,n,71,exact,NA
+SRF,month6,n,69,exact,NA
+SRF,baseline,SRF present,79,exact,NA
+SRF,week1,SRF present,65,exact,NA
+SRF,month1,SRF present,46,exact,NA
+SRF,month3,SRF present,32,exact,NA
+SRF,month6,SRF present,30,exact,NA
+SRF,"grade, 0, week1",eyes,6,exact,NA
+SRF,"grade, 0, month1",eyes,24,exact,NA
+SRF,"grade, 0, month3",eyes,39,exact,NA
+SRF,"grade, 0, month6",eyes,39,exact,NA
+SRF,"grade, +, week1",eyes,23,exact,NA
+SRF,"grade, +, month1",eyes,16,exact,NA
+SRF,"grade, +, month3",eyes,11,exact,NA
+SRF,"grade, +, month6",eyes,9,exact,NA
+SRF,"grade, ++, week1",eyes,34,exact,NA
+SRF,"grade, ++, month1",eyes,22,exact,NA
+SRF,"grade, ++, month3",eyes,17,exact,NA
+SRF,"grade, ++, month6",eyes,18,exact,NA
+SRF,"grade, +++, week1",eyes,8,exact,NA
+SRF,"grade, +++, month1",eyes,7,exact,NA
+SRF,"grade, +++, month3",eyes,4,exact,NA
+SRF,"grade, +++, month6",eyes,3,exact,NA
+tests,logmar,statistic,21.79065908,optimiser,NA
+tests,cst,statistic,30.58740537,optimiser,NA
+tests,cst_min,statistic,28.60925758,optimiser,NA
+tests,wmv,statistic,16.15074164,optimiser,NA
+tests,cct,statistic,63.26768757,optimiser,NA
+tests,mv,statistic,22.89243497,optimiser,NA
+tests,mt,statistic,36.21486023,optimiser,NA
+tests,mv_mt,statistic,2.410137194,optimiser,NA
+tests,mbr,statistic,24.45114133,optimiser,NA
+tests,fluctuation,statistic,0.4208925284,optimiser,NA
+tests,skew,statistic,1.08079414,optimiser,NA
+tests,bos,statistic,0.2830659276,optimiser,NA
+tests,bot,statistic,0.7055234052,optimiser,NA
+tests,rr,statistic,1.030845227,optimiser,NA
+tests,fr,statistic,1.895109758,optimiser,NA
+tests,fai,statistic,0.1715226617,optimiser,NA
+tests,ati,statistic,1.831579655,optimiser,NA
+tests,ri,statistic,1.016728156,optimiser,NA
+tests,onh_mbr,statistic,2.645936108,optimiser,NA
+tests,srf_any,statistic,71.5051547,optimiser,NA
+tests,srf_grade,statistic,57.87947365,optimiser,NA
+tests,logmar,df1,4,exact,NA
+tests,cst,df1,4,exact,NA
+tests,cst_min,df1,4,exact,NA
+tests,wmv,df1,4,exact,NA
+tests,cct,df1,4,exact,NA
+tests,mv,df1,4,exact,NA
+tests,mt,df1,4,exact,NA
+tests,mv_mt,df1,4,exact,NA
+tests,mbr,df1,4,exact,NA
+tests,fluctuation,df1,4,exact,NA
+tests,skew,df1,4,exact,NA
+tests,bos,df1,4,exact,NA
+tests,bot,df1,4,exact,NA
+tests,rr,df1,4,exact,NA
+tests,fr,df1,4,exact,NA
+tests,fai,df1,4,exact,NA
+tests,ati,df1,4,exact,NA
+tests,ri,df1,4,exact,NA
+tests,onh_mbr,df1,4,exact,NA
+tests,srf_any,df1,3,optimiser,NA
+tests,srf_grade,df1,3,optimiser,NA
+tests,logmar,df2,284.8182017,optimiser,NA
+tests,cst,df2,282.1548278,optimiser,NA
+tests,cst_min,df2,282.1317607,optimiser,NA
+tests,wmv,df2,281.9509253,optimiser,NA
+tests,cct,df2,281.3200138,optimiser,NA
+tests,mv,df2,257.1642959,optimiser,NA
+tests,mt,df2,257.1867143,optimiser,NA
+tests,mv_mt,df2,257.6033972,optimiser,NA
+tests,mbr,df2,256.9986196,optimiser,NA
+tests,fluctuation,df2,259.9063458,optimiser,NA
+tests,skew,df2,258.2041243,optimiser,NA
+tests,bos,df2,257.8132707,optimiser,NA
+tests,bot,df2,258.609243,optimiser,NA
+tests,rr,df2,259.9960697,optimiser,NA
+tests,fr,df2,259.4512423,optimiser,NA
+tests,fai,df2,258.3307168,optimiser,NA
+tests,ati,df2,259.3675722,optimiser,NA
+tests,ri,df2,258.0568143,optimiser,NA
+tests,onh_mbr,df2,256.8663118,optimiser,NA
+tests,logmar,p,1.05543884e-15,optimiser,NA
+tests,cst,p,3.720801493e-21,optimiser,NA
+tests,cst_min,p,5.771440551000001e-20,optimiser,NA
+tests,wmv,p,6.380130609e-12,optimiser,NA
+tests,cct,p,4.30471724e-38,optimiser,NA
+tests,mv,p,3.402491054e-16,optimiser,NA
+tests,mt,p,5.3031080389999994e-24,optimiser,NA
+tests,mv_mt,p,0.04972485344,optimiser,NA
+tests,mbr,p,3.665822345e-17,optimiser,NA
+tests,fluctuation,p,0.7935164429,optimiser,NA
+tests,skew,p,0.3664328463,optimiser,NA
+tests,bos,p,0.8888156827,optimiser,NA
+tests,bot,p,0.5887934263,optimiser,NA
+tests,rr,p,0.3917568684,optimiser,NA
+tests,fr,p,0.1116879366,optimiser,NA
+tests,fai,p,0.9528214729,optimiser,NA
+tests,ati,p,0.1231318029,optimiser,NA
+tests,ri,p,0.3991764861,optimiser,NA
+tests,onh_mbr,p,0.0340356401,optimiser,NA
+tests,srf_any,p,2.031948642e-15,optimiser,NA
+tests,srf_grade,p,1.66783208e-12,optimiser,NA
+tests,logmar,q,3.166316521e-15,optimiser,NA
+tests,cst,q,2.6045610450000002e-20,optimiser,NA
+tests,cst_min,q,3.0300062890000003e-19,optimiser,NA
+tests,wmv,q,1.339827428e-11,optimiser,NA
+tests,cct,q,9.039906205e-37,optimiser,NA
+tests,mv,q,1.1908718690000001e-15,optimiser,NA
+tests,mt,q,5.568263441e-23,optimiser,NA
+tests,mv_mt,q,0.08701849352,optimiser,NA
+tests,mbr,q,1.5396453849999998e-16,optimiser,NA
+tests,fluctuation,q,0.8770444895,optimiser,NA
+tests,skew,q,0.4931003652,optimiser,NA
+tests,bos,q,0.9332564668,optimiser,NA
+tests,bot,q,0.686925664,optimiser,NA
+tests,rr,q,0.4931003652,optimiser,NA
+tests,fr,q,0.1804189746,optimiser,NA
+tests,fai,q,0.9528214729,optimiser,NA
+tests,ati,q,0.1846977043,optimiser,NA
+tests,ri,q,0.4931003652,optimiser,NA
+tests,onh_mbr,q,0.0649771311,optimiser,NA
+tests,srf_any,q,5.333865185e-15,optimiser,NA
+tests,srf_grade,q,3.891608187e-12,optimiser,NA
+tests,logmar,r2,0.05340027685,optimiser,NA
+tests,cst,r2,0.08701746153,optimiser,NA
+tests,cst_min,r2,0.08062286562,optimiser,NA
+tests,wmv,r2,0.04118114197,optimiser,NA
+tests,cct,r2,0.05900881469,optimiser,NA
+tests,mv,r2,0.04282196625,optimiser,NA
+tests,mt,r2,0.06702616584,optimiser,NA
+tests,mv_mt,r2,0.006236661495,optimiser,NA
+tests,mbr,r2,0.04003117943,optimiser,NA
+tests,fluctuation,r2,0.002212578154,optimiser,NA
+tests,skew,r2,0.003624514402,optimiser,NA
+tests,bos,r2,8.202676169e-4,optimiser,NA
+tests,bot,r2,0.002762070352,optimiser,NA
+tests,rr,r2,0.005492339702,optimiser,NA
+tests,fr,r2,0.0090747817800000009,optimiser,NA
+tests,fai,r2,6.09094629e-4,optimiser,NA
+tests,ati,r2,0.008538510441,optimiser,NA
+tests,ri,r2,0.003283496302,optimiser,NA
+tests,onh_mbr,r2,0.003935944722,optimiser,NA
+tests,srf_any,r2,0.2713146031,optimiser,NA
+tests,srf_grade,r2,0.1227596154,optimiser,NA

@@ -1,0 +1,18 @@
+# data and results: nothing but the demo data is ever tracked
+/data/*
+!/data/README.md
+!/data/demo/
+/results/
+*.rds
+*.RData
+*.xlsx
+*.xls
+*.csv
+!/data/demo/demo_input.xlsx
+!/expected/demo/*.csv
+.Rhistory
+.Rproj.user/
+/renv/*
+!/renv/activate.R
+!/renv/settings.json
+.DS_Store
