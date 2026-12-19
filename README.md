@@ -7,8 +7,8 @@
 ![DOI](https://img.shields.io/badge/DOI-after_the_first_release-lightgrey)
 
 Code of the analysis in the article on subretinal fluid (SRF), visual acuity and ocular blood flow after half-dose
-photodynamic therapy (PDT). One script makes one figure or table. The patient data
-cannot be shared; the repository contains invented demo data in the same format, with which everything runs.
+photodynamic therapy (PDT). One script makes one figure or table. The patient data cannot be shared; the repository
+contains invented demo data in the same format, with which everything runs.
 
 ## Run it
 
@@ -37,7 +37,8 @@ Rscript -e 'renv::restore()'     # installs the package versions of renv.lock
 Rscript run_all.R                # demo data; with an input file: Rscript run_all.R input.xlsx
 ```
 
-The demo takes about 40 minutes with the default of 4 parallel processes (measured with 6 processor cores).
+The demo takes about 40 minutes with the default of 4 parallel processes. The full analysis took about 2.5 hours with 5 to
+16 processes and needs up to 16 GB of memory then (`-e N_WORKERS=16` in `docker run`, or the environment variable `N_WORKERS`).
 
 ## Scripts
 
