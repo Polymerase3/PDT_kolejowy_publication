@@ -37,6 +37,9 @@ Rscript -e 'renv::restore()'     # installs the package versions of renv.lock
 Rscript run_all.R                # demo data; with an input file: Rscript run_all.R input.xlsx
 ```
 
+On a Mac, first run `export RENV_CONFIG_PPM_ENABLED=FALSE`, so that `rstan` is built from source and fits the other packages; with
+Homebrew also `export LIBRARY_PATH="$(brew --prefix)/lib"`, so that the compiler finds the libraries for `gdtools`.
+
 The demo takes about 40 minutes with the default of 4 parallel processes. The full analysis took about 2.5 hours with 5 to
 16 processes and needs up to 16 GB of memory then (`-e N_WORKERS=16` in `docker run`, or the environment variable `N_WORKERS`).
 

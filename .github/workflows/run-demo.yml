@@ -23,6 +23,14 @@ jobs:
         with:
           r-version: "4.5.2"
           use-public-rspm: true
+      # later builds of the same version of rstan need a newer RcppParallel than the one in renv.lock;
+      # on macOS rstan and gdtools are built from source, the latter with the Homebrew libraries
+      - name: Take the packages only from the dated source in renv.lock
+        shell: bash
+        run: |
+          echo "RENV_CONFIG_REPOS_OVERRIDE=https://packagemanager.posit.co/cran/2025-11-15" >> "$GITHUB_ENV"
+          if [ "$RUNNER_OS" != Linux ]; then echo "RENV_CONFIG_PPM_ENABLED=FALSE" >> "$GITHUB_ENV"; fi
+          if [ "$RUNNER_OS" = macOS ]; then echo "LIBRARY_PATH=$(brew --prefix)/lib" >> "$GITHUB_ENV"; fi
       - uses: r-lib/actions/setup-renv@v2
       - name: Run all scripts with the demo data
         run: Rscript run_all.R
