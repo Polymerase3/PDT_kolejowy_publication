@@ -12,8 +12,8 @@ invented demo data in the same format, with which everything runs.
 
 ## Run it
 
-**Container** (needs only [Docker](https://docs.docker.com/get-docker/) and 8 GB of memory). The only argument is the input file; without
-it, the demo data are analysed. The results are written to the folder `results`.
+**Container** (needs only [Docker](https://docs.docker.com/get-docker/) and 12 GB of memory, or 8 GB with
+`-e N_WORKERS=1`). The only argument is the input file; without it, the demo data are analysed. The results are written to the folder `results`.
 
 ```bash
 # demo data
@@ -29,7 +29,7 @@ On Linux, add `--user "$(id -u):$(id -g)"` to own the result files.
 Each [release](https://github.com/Polymerase3/PDT_kolejowy_publication/releases) also has the container as a file:
 `docker load --input container-v1.0.0.tar.gz`, then use the image name `analysis`.
 
-**Without the container** (R 4.5.2, 8 GB of memory and a C++ compiler: Rtools on Windows, the Xcode command line tools on macOS), in the
+**Without the container** (R 4.5.2, the same memory and a C++ compiler: Rtools on Windows, the Xcode command line tools on macOS), in the
 folder of the repository:
 
 ```bash
