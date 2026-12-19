@@ -7,8 +7,8 @@
 ![DOI](https://img.shields.io/badge/DOI-after_the_first_release-lightgrey)
 
 Code of the analysis in the article on subretinal fluid (SRF), visual acuity and ocular blood flow after half-dose
-photodynamic therapy (PDT). One script makes one figure or table. The patient data cannot be shared; the repository
-contains invented demo data in the same format, with which everything runs.
+photodynamic therapy (PDT). One script makes one figure or table. The repository contains no patient data, only
+invented demo data in the same format, with which everything runs.
 
 ## Run it
 
@@ -90,8 +90,7 @@ Formulas, priors, number of iterations and seeds: head of each script and
 
 ## Data
 
-The data are patient data and are available only on request to the corresponding author of the article, as far as data
-protection allows. [`data/README.md`](data/README.md) describes the format.
+[`data/README.md`](data/README.md) describes the format of the input data.
 
 - **Cleaning in the code** (`00_clean_data.R`): names replaced by IDs, one row per eye and visit, logMAR from decimal
   visual acuity, eyes without SRF at baseline excluded.
@@ -121,8 +120,8 @@ Active until the article is published, then archived (read-only) with a DOI from
 
 ## License and citation
 
-Code: [MIT](LICENSE). Font in `fonts/`: [AGPL with font exception](fonts/LICENSE-NimbusSans.txt). Citation:
-[`CITATION.cff`](CITATION.cff).
+Code: © 2026 Mateusz F. Kolek, [GPL, version 3 or later](LICENSE). Font in `fonts/`:
+[AGPL with font exception](fonts/LICENSE-NimbusSans.txt). Citation: [`CITATION.cff`](CITATION.cff).
 
 ## System information
 

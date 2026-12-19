@@ -3,6 +3,8 @@ message: "Please cite the article and the archived version of this repository."
 title: "Analysis code: half-dose photodynamic therapy for central serous chorioretinopathy"
 type: software
 authors:
-  - name: "The authors of the article"
+  - family-names: "Kolek"
+    given-names: "Mateusz F."
+    orcid: "https://orcid.org/0000-0001-6470-4830"
 version: 1.0.0
-license: MIT
+license: GPL-3.0-or-later
